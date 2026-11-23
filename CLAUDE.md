@@ -25,6 +25,8 @@
 - 外部投稿的收錄原則在 `CONTRIBUTING.md`：事實要有出處、想像要標明、不放個人資料、兩種語言、用 AI 協助要註明、引句要是真的。外部投稿者用職業檔的 `credit` 欄掛名。
 - 用到外部資料一律附論文式腳註（報告寫 `[^研究摘錄id]`，其他頁用 `numberSources`），不要只放一個連結。改到國際勞工組織的曝露資料時，保留 `LICENSE-CONTENT.md` 要求的改作聲明。
 
+- `content/openings.json` 由 Mac Studio 的職缺雷達每週四維護（新增職缺、標截止、補 logo）。要手動加職缺可以，每筆都要打開原始頁確認還開著，填 `domain`（公司官網網域）後跑 `node scripts/fetch-logos.mjs`。公司 logo 是商標，只用來標示公司。
+
 ## 程式規則
 
 - React 19 + Vite 8 + TypeScript，建置時預渲染。頁面是靜態 HTML，互動元件在瀏覽器 hydrate。

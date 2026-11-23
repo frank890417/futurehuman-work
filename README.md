@@ -27,6 +27,7 @@
 | 介面文字（標題、按鈕、頁尾） | `content/ui.json`，`zh-TW` 和 `en` 兩段要對齊 |
 | 工程師的未來圖譜 | `content/engineer-map.json` |
 | 人名（提出者） | `content/ui.json` 的 `people` |
+| 職缺版 | `content/openings.json`（多半由職缺雷達每週維護，見下方） |
 
 每個職業頁會自動產生在 `/jobs/<代號>/` 與 `/en/jobs/<代號>/`，sitemap 也會自動更新。
 
@@ -69,6 +70,16 @@ src/
 public/                 favicon、robots.txt
 wrangler.toml           Cloudflare 設定：只公開 dist/，網域 futurehuman.work 與 www
 ```
+
+## 職缺雷達
+
+Mac Studio 每週四 03:30 自動跑一次（routine `futurehuman-jobradar-weekly`，定義在 muse-bot 的 `memory/system/routines/`）：
+1. 建置、用 `scripts/check-openings.mjs` 逐一檢查職缺還開著沒（只有明確截止才標截止，連不上的連續 3 次才請人看）。
+2. 找 3 到 8 個新的、真實、現在還開著的職缺，用 `scripts/fetch-logos.mjs` 補新公司的 logo。
+3. 資料更新建置綠了直接推 main；網站的改進一週最多開一個 PR，不會自己合併。
+4. 週報寫在哲宇的 Obsidian。
+
+手動跑：`npm run check:openings`（只看）、`node scripts/check-openings.mjs --apply`（寫回）、`node scripts/fetch-logos.mjs`（補 logo）。
 
 ## 部署
 
