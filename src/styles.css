@@ -4,7 +4,7 @@
   --mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
 }
 
-/* 深色（預設）。顏色只在這兩段定義，元件一律用變數。canvas 讀 --field-* 三個。 */
+/* 深色（預設）。顏色只在這兩段定義，元件一律用變數。canvas 讀 --field-* 這幾個。 */
 :root, [data-theme="dark"] {
   color-scheme: dark;
   --paper: #121110;
@@ -19,6 +19,8 @@
   --field-bg: 18,17,16;
   --field-ink: 236,230,218;
   --field-hot: 240,122,60;
+  --field-glitch: 255,36,56;
+  --field-glitch-core: 255,214,214;
   --lv-high: #f07a3c;
   --lv-medium: #d6a84a;
   --lv-low: #6fa59a;
@@ -40,6 +42,8 @@
   --field-bg: 244,241,234;
   --field-ink: 29,27,24;
   --field-hot: 194,65,12;
+  --field-glitch: 232,16,48;
+  --field-glitch-core: 168,0,28;
   --lv-high: #c2410c;
   --lv-medium: #b7791f;
   --lv-low: #3f7f73;
