@@ -1,7 +1,7 @@
 // 分析報告的圖表。資料在 content/report/charts.json，每張圖都綁一筆 findings.json 的研究摘錄當出處。
 // 全部用 HTML／SVG 畫，預渲染時就有完整內容，不靠 JavaScript 也看得到；顏色用主題變數。
 import { useState } from 'react'
-import { CHARTS, FINDINGS, type Chart, type LocaleCode } from '../content'
+import { CHARTS, FINDINGS, REPORT, type Chart, type LocaleCode } from '../content'
 
 const T = (o: Record<string, unknown>, l: LocaleCode) => String(o[l] ?? '')
 
@@ -14,7 +14,8 @@ function Frame({ c, l, children }: { c: Chart; l: LocaleCode; children: React.Re
       {children}
       <p className="viz-note">
         {c[l].note && <>{c[l].note}　</>}
-        <span className="viz-src">{l === 'en' ? 'Source: ' : '出處：'}<a href={f.source.url} target="_blank" rel="noopener noreferrer">{f.source.publisher}{sep}{f.source.year}</a></span>
+        <span className="viz-src">{l === 'en' ? 'Source: ' : '出處：'}<a href={f.source.url} target="_blank" rel="noopener noreferrer">{f.source.publisher}{sep}{f.source.year}</a>
+          {[c.finding, ...(c.also ?? [])].map(id => REPORT[l]?.refs.find(r => r.ids.includes(id))?.n).filter((n, i, a) => n && a.indexOf(n) === i).map(n => <sup className="fn" key={n}><a className="fn-ref" href={`#fn-${n}`}>{n}</a></sup>)}</span>
       </p>
     </figure>
   )

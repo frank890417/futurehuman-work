@@ -1,6 +1,7 @@
 import type { ReactNode } from 'react'
 import { BUILT, LOCALES, ROUTES, localePath, ui, type LocaleCode, type Route } from '../content'
 import { track } from '../analytics'
+import { FootnoteCard } from './FootnoteCard'
 
 const PAGES = ['home', 'atlas', 'emerging', 'future', 'report'] as const
 type PageKey = typeof PAGES[number]
@@ -41,6 +42,7 @@ export function Layout({ l, route, children }: { l: LocaleCode; route: Route | n
         </div>
       </header>
       {children}
+      <FootnoteCard l={l} />
       <footer className="foot">
         <p className="foot-mark" aria-hidden="true">futurehuman.work</p>
         <div className="foot-grid">

@@ -1,0 +1,1150 @@
+[
+ {
+  "id": "ai-engineer",
+  "zh": "AI 工程師",
+  "en": "AI Engineer",
+  "category": "build",
+  "since": 2022,
+  "status": "growing",
+  "what_zh": "把大型語言模型等 AI 模型做成能上線的功能，處理資料串接、檢索、評測與上線後的監控。LinkedIn 美國版連續兩年把它列為成長最快的職稱第一名。",
+  "what_en": "Turns large language models and other AI models into production features, handling data plumbing, retrieval, evaluation and post-launch monitoring. LinkedIn ranked it the fastest-growing US job title two years running.",
+  "from_zh": "多半從軟體工程師、機器學習工程師與資料科學家轉過來。",
+  "from_en": "Mostly software engineers, machine learning engineers and data scientists.",
+  "evidence": [
+   {
+    "title": "LinkedIn Reveals 25 Fastest-Growing Jobs For 2026 (LinkedIn Jobs on the Rise 2026)",
+    "publisher": "Allwork.Space",
+    "url": "https://allwork.space/2026/01/linkedin-reveals-25-fastest-growing-jobs-for-2026",
+    "year": 2026
+   },
+   {
+    "title": "Artificial intelligence engineers compute their way to the top of LinkedIn's job list",
+    "publisher": "WJLA / The National News Desk",
+    "url": "https://wjla.com/news/nation-world/ai-makes-its-mark-in-linkedins-jobs-on-the-rise-report-artificial-intelligence-job-market-workplace-trends-technology",
+    "year": 2025
+   },
+   {
+    "title": "The Future of Jobs Report 2025",
+    "publisher": "World Economic Forum",
+    "url": "https://reports.weforum.org/docs/WEF_Future_of_Jobs_Report_2025.pdf",
+    "year": 2025
+   }
+  ],
+  "fromOccupations": [
+   "software-developer"
+  ]
+ },
+ {
+  "id": "ai-ml-researcher",
+  "zh": "AI 與機器學習研究員",
+  "en": "AI / Machine Learning Researcher",
+  "category": "build",
+  "since": 2022,
+  "status": "growing",
+  "what_zh": "研究新的模型架構、訓練方法與推理技術，並把成果交給工程團隊做成產品。這個職務在 AI 熱潮前就存在，但近年人數成長快，2026 年排進 LinkedIn 美國成長職缺第五名。",
+  "what_en": "Researches new model architectures, training methods and reasoning techniques and hands results to engineering teams. The role predates the boom but grew fast enough to rank fifth on LinkedIn's 2026 US list.",
+  "from_zh": "多半來自博士生、學術界研究人員與量化研究背景的人。",
+  "from_en": "Mostly PhD graduates, academic researchers and people from quantitative research.",
+  "evidence": [
+   {
+    "title": "LinkedIn Reveals 25 Fastest-Growing Jobs For 2026 (LinkedIn Jobs on the Rise 2026)",
+    "publisher": "Allwork.Space",
+    "url": "https://allwork.space/2026/01/linkedin-reveals-25-fastest-growing-jobs-for-2026",
+    "year": 2026
+   },
+   {
+    "title": "Artificial intelligence engineers compute their way to the top of LinkedIn's job list",
+    "publisher": "WJLA / The National News Desk",
+    "url": "https://wjla.com/news/nation-world/ai-makes-its-mark-in-linkedins-jobs-on-the-rise-report-artificial-intelligence-job-market-workplace-trends-technology",
+    "year": 2025
+   }
+  ],
+  "fromOccupations": [
+   "software-developer"
+  ]
+ },
+ {
+  "id": "forward-deployed-engineer",
+  "zh": "駐點部署工程師",
+  "en": "Forward Deployed Engineer",
+  "category": "build",
+  "since": 2023,
+  "status": "growing",
+  "what_zh": "直接進駐客戶公司，把 AI 工具接進對方的系統與流程，從需求、整合到上線一手包辦。Lightcast 統計 2026 年 1 到 8 月的職缺比前一年同期多了十倍以上。",
+  "what_en": "Embeds at customer sites to wire AI tools into their systems and workflows, owning the job from requirements to go-live. Lightcast counted postings up more than 1,000% in January to August 2026 versus a year earlier.",
+  "from_zh": "多半從軟體工程師、解決方案工程師與技術顧問轉過來。",
+  "from_en": "Mostly software engineers, solutions engineers and technical consultants.",
+  "evidence": [
+   {
+    "title": "One of the fastest-growing jobs in Silicon Valley sends engineers straight to customers' offices to get AI up and running",
+    "publisher": "Fortune",
+    "url": "https://www.fortune.com/2026/09/03/forward-deployed-engineers-fast-growing-six-figure-silicon-valley-job-integrate-ai-with-customers-tech-careers-palantir/",
+    "year": 2026
+   },
+   {
+    "title": "Forward Deployed Engineer Job Postings in India Grew Nearly 19x in a Year: Report",
+    "publisher": "Analytics India Magazine",
+    "url": "https://analyticsindiamag.com/ai-news/forward-deployed-engineer-job-postings-in-india-grew-nearly-19x-in-a-year-report",
+    "year": 2026
+   }
+  ],
+  "fromOccupations": [
+   "software-developer",
+   "it-support"
+  ]
+ },
+ {
+  "id": "ai-agent-engineer",
+  "zh": "AI 代理開發工程師",
+  "en": "AI Agent (Agentic AI) Engineer",
+  "category": "build",
+  "since": 2025,
+  "status": "growing",
+  "what_zh": "打造能自己拆解步驟、呼叫工具並完成多步驟任務的 AI 代理，同時設計權限、錯誤處理與監控。Lightcast 統計 2025 年有超過 8.6 萬筆職缺提到代理式 AI 技能，但多數仍掛著 AI 工程師或軟體工程師的職稱。",
+  "what_en": "Builds AI agents that plan steps, call tools and finish multi-step tasks, along with permissions, error handling and monitoring. Lightcast counted over 86,000 postings mentioning agentic AI skills in 2025, though most still carry AI engineer or software developer titles.",
+  "from_zh": "多半從軟體工程師、機器學習工程師與自然語言處理工程師轉過來。",
+  "from_en": "Mostly software developers, machine learning engineers and NLP engineers.",
+  "evidence": [
+   {
+    "title": "Tracking the Agentic AI Explosion in Jobs",
+    "publisher": "Lightcast",
+    "url": "https://lightcast.io/blog/tracking-the-agentic-ai-explosion-in-jobs",
+    "year": 2026
+   }
+  ],
+  "fromOccupations": [
+   "software-developer",
+   "web-developer"
+  ]
+ },
+ {
+  "id": "ai-evaluation-engineer",
+  "zh": "AI 評測工程師",
+  "en": "AI Evaluation (Evals) Engineer",
+  "category": "build",
+  "since": 2023,
+  "status": "growing",
+  "what_zh": "建立測試題庫與自動評分機制，判斷模型或 AI 功能改版後是變好還是變壞，並在上線前把關。英國 AI 安全研究所會在前沿模型發布前做測試，中國也在 2025 年正式新增「生成式 AI 系統測試員」這個職類。",
+  "what_en": "Builds test sets and automated graders that show whether a model or AI feature got better or worse, and gates releases. The UK AI Security Institute runs pre-deployment tests of frontier models, and China formally added a generative AI system tester work type in 2025.",
+  "from_zh": "多半從軟體測試工程師、資料科學家與研究工程師轉過來。",
+  "from_en": "Mostly QA and test engineers, data scientists and research engineers.",
+  "evidence": [
+   {
+    "title": "Expression of Interest - Cyber & Autonomous Systems Team (job posting)",
+    "publisher": "UK AI Security Institute",
+    "url": "https://job-boards.greenhouse.io/aisi/jobs/4941583101",
+    "year": 2026
+   },
+   {
+    "title": "17个新职业、42个新工种，正式发布！",
+    "publisher": "新華網",
+    "url": "https://www.xinhuanet.com/edu/20250722/875f221f084f47c0a9790d75f26d73a6/c.html",
+    "year": 2025
+   },
+   {
+    "title": "新赛道涌现 新职业勃发（大数据观察）",
+    "publisher": "人民網",
+    "url": "https://cpc.people.com.cn/n1/2025/0723/c64387-40527542.html",
+    "year": 2025
+   }
+  ],
+  "fromOccupations": [
+   "software-developer"
+  ]
+ },
+ {
+  "id": "ai-red-teamer",
+  "zh": "AI 紅隊測試員",
+  "en": "AI Red Teamer",
+  "category": "build",
+  "since": 2023,
+  "status": "growing",
+  "what_zh": "扮演有心人士，設法讓模型說出或做出不該做的事，找出風險交給開發團隊修補。OpenAI 在 2023 年公開招募各領域專家付費參與，2026 年 SANS 追蹤到近百筆 AI 紅隊職缺。",
+  "what_en": "Plays the adversary, trying to make models say or do what they should not, then hands the risks to developers to fix. OpenAI opened a paid network for outside experts in 2023, and SANS tracked nearly 100 AI red-team openings in 2026.",
+  "from_zh": "多半來自資安滲透測試人員，以及化學、生物、法律、語言學等領域專家。",
+  "from_en": "Mostly penetration testers plus domain experts in chemistry, biology, law, linguistics and similar fields.",
+  "evidence": [
+   {
+    "title": "OpenAI Red Teaming Network",
+    "publisher": "OpenAI",
+    "url": "https://openai.com/index/red-teaming-network/",
+    "year": 2023
+   },
+   {
+    "title": "OpenAI launches a red teaming network to make its models more robust",
+    "publisher": "TechCrunch",
+    "url": "https://techcrunch.com/2023/09/19/openai-launches-a-red-teaming-network-to-make-its-models-more-robust/",
+    "year": 2023
+   },
+   {
+    "title": "AI security hiring focuses on red-teaming, SOC orchestration and governance",
+    "publisher": "Cybersecurity Dive",
+    "url": "https://www.cybersecuritydive.com/news/ai-security-jobs-hiring-sans-tracker/833465/",
+    "year": 2026
+   }
+  ],
+  "fromOccupations": [
+   "software-developer"
+  ]
+ },
+ {
+  "id": "ai-security-engineer",
+  "zh": "AI 資安工程師",
+  "en": "AI Security Engineer",
+  "category": "build",
+  "since": 2025,
+  "status": "growing",
+  "what_zh": "防範提示注入、資料外洩、模型與供應鏈被竄改等 AI 特有的資安風險。SANS 在 2026 年 9 月統計到超過 850 筆 AI 與機器學習資安工程師職缺。",
+  "what_en": "Defends against AI-specific risks such as prompt injection, data leakage and tampering with models or their supply chain. SANS counted more than 850 AI/ML security engineer openings in September 2026.",
+  "from_zh": "多半從資安工程師、應用程式安全與雲端安全人員轉過來。",
+  "from_en": "Mostly security engineers and application or cloud security specialists.",
+  "evidence": [
+   {
+    "title": "AI security hiring focuses on red-teaming, SOC orchestration and governance",
+    "publisher": "Cybersecurity Dive",
+    "url": "https://www.cybersecuritydive.com/news/ai-security-jobs-hiring-sans-tracker/833465/",
+    "year": 2026
+   },
+   {
+    "title": "Forget Prompt Engineering: Companies Are Now Hiring These AI Specialists",
+    "publisher": "TechRepublic",
+    "url": "https://www.techrepublic.com/article/news-prompt-engineering-ai-jobs-obsolete/",
+    "year": 2025
+   }
+  ],
+  "fromOccupations": [
+   "software-developer",
+   "it-manager"
+  ]
+ },
+ {
+  "id": "ai-integration-specialist",
+  "zh": "AI 整合自動化接案師",
+  "en": "AI Integration / Automation Specialist",
+  "category": "build",
+  "since": 2025,
+  "status": "growing",
+  "what_zh": "幫企業把 AI 模型接進既有的網站、系統與工作流程，多半以接案或專案形式進行。Upwork 的 2026 技能需求報告顯示，AI 整合類工作在 2025 年成長 178%。",
+  "what_en": "Connects AI models to a client's existing websites, systems and workflows, often as freelance or project work. Upwork's In-Demand Skills 2026 report showed AI integration work up 178% year over year in 2025.",
+  "from_zh": "多半從網頁與後端工程師、流程自動化人員與接案開發者轉過來。",
+  "from_en": "Mostly web and back-end developers, process-automation staff and freelance developers.",
+  "evidence": [
+   {
+    "title": "Fastest-growing work categories include coding and web development (Upwork In-Demand Skills 2026)",
+    "publisher": "Staffing Industry Analysts",
+    "url": "https://www.staffingindustry.com/news/global-daily-news/fastest-growing-work-categories-include-coding-and-web-development",
+    "year": 2026
+   }
+  ],
+  "fromOccupations": [
+   "web-developer",
+   "it-support"
+  ]
+ },
+ {
+  "id": "genai-system-application-specialist",
+  "zh": "生成式 AI 系統應用員",
+  "en": "Generative AI System Application Specialist (China national occupation)",
+  "category": "build",
+  "since": 2024,
+  "status": "growing",
+  "what_zh": "中國人力資源和社會保障部 2024 年正式公告的新職業，運用生成式 AI 工具解決實際業務問題，技能包括系統設計、提示工程、代理與工作流程編排及功能模組開發。2025 年又在這個職業之下新增「測試員」職類。",
+  "what_en": "A new national occupation announced by China's labour ministry in 2024, applying generative AI tools to real business problems through system design, prompt engineering, agent and workflow orchestration and module development. A tester work type was added under it in 2025.",
+  "from_zh": "多半從軟體開發、資訊系統維運與數位轉型相關職務轉過來。",
+  "from_en": "Mostly software developers, IT operations staff and digital transformation roles.",
+  "evidence": [
+   {
+    "title": "人力资源社会保障部、国家市场监督管理总局、国家统计局联合发布生物工程技术人员等19个新职业",
+    "publisher": "中國政府網",
+    "url": "https://www.gov.cn/lianbo/bumen/202407/content_6965550.htm",
+    "year": 2024
+   },
+   {
+    "title": "2026年深圳技能大赛 生成式人工智能系统应用员职业技能竞赛技术文件",
+    "publisher": "深圳市人力資源和社會保障局",
+    "url": "https://hrss.sz.gov.cn/attachment/1/1734/1734087/12908501.docx",
+    "year": 2026
+   },
+   {
+    "title": "17个新职业、42个新工种，正式发布！",
+    "publisher": "新華網",
+    "url": "https://www.xinhuanet.com/edu/20250722/875f221f084f47c0a9790d75f26d73a6/c.html",
+    "year": 2025
+   }
+  ],
+  "fromOccupations": [
+   "it-support",
+   "office-clerk"
+  ]
+ },
+ {
+  "id": "prompt-engineer",
+  "zh": "提示工程師（獨立職稱）",
+  "en": "Prompt Engineer (standalone title)",
+  "category": "build",
+  "since": 2023,
+  "status": "fading",
+  "what_zh": "專門撰寫與調整給 AI 的指令。Indeed 上的搜尋熱度在 2023 年 4 月見頂，之後這項技能被併入 AI 工程師與一般職務，獨立職稱的職缺很少。",
+  "what_en": "Writes and tunes instructions for AI models. Searches on Indeed peaked in April 2023, after which the skill was folded into AI engineering and ordinary jobs, leaving few standalone postings.",
+  "from_zh": "當年多半由文案寫手、內容編輯與工程師兼任或轉任。",
+  "from_en": "Typically copywriters, content editors and engineers who took it on.",
+  "evidence": [
+   {
+    "title": "This six-figure role was predicted to be the next big thing—it's already obsolete thanks to AI",
+    "publisher": "Fortune",
+    "url": "https://fortune.com/2025/05/07/prompt-engineering-200k-six-figure-role-now-obsolete-thanks-to-ai/",
+    "year": 2025
+   },
+   {
+    "title": "Forget Prompt Engineering: Companies Are Now Hiring These AI Specialists",
+    "publisher": "TechRepublic",
+    "url": "https://www.techrepublic.com/article/news-prompt-engineering-ai-jobs-obsolete/",
+    "year": 2025
+   },
+   {
+    "title": "Tracking the Agentic AI Explosion in Jobs",
+    "publisher": "Lightcast",
+    "url": "https://lightcast.io/blog/tracking-the-agentic-ai-explosion-in-jobs",
+    "year": 2026
+   }
+  ],
+  "fromOccupations": [
+   "writer",
+   "marketing-specialist"
+  ]
+ },
+ {
+  "id": "data-annotator",
+  "zh": "資料標註員",
+  "en": "Data Annotator",
+  "category": "data",
+  "since": 2023,
+  "status": "growing",
+  "what_zh": "為 AI 訓練資料加上標籤並審查品質，例如判斷內容是否有害、框出圖中物件、替模型回答評分。2026 年排進 LinkedIn 美國成長職缺第四名，Upwork 上的 AI 資料標註工作也年增 154%。",
+  "what_en": "Labels and reviews data for AI training, such as flagging harmful content, boxing objects in images or rating model answers. It ranked fourth on LinkedIn's 2026 US list, and AI data annotation work on Upwork grew 154% year over year.",
+  "from_zh": "多半來自客服、內容審核、行政助理，以及學生與接案族。",
+  "from_en": "Mostly people from customer support, content moderation and admin work, plus students and freelancers.",
+  "evidence": [
+   {
+    "title": "LinkedIn Reveals 25 Fastest-Growing Jobs For 2026 (LinkedIn Jobs on the Rise 2026)",
+    "publisher": "Allwork.Space",
+    "url": "https://allwork.space/2026/01/linkedin-reveals-25-fastest-growing-jobs-for-2026",
+    "year": 2026
+   },
+   {
+    "title": "AI-related Jobs Top LinkedIn's Fastest-growing Roles List for 2026",
+    "publisher": "Dice",
+    "url": "https://www.dice.com/career-advice/ai-related-jobs-top-linkedins-fastest-growing-roles-list-for-2026",
+    "year": 2026
+   },
+   {
+    "title": "Fastest-growing work categories include coding and web development (Upwork In-Demand Skills 2026)",
+    "publisher": "Staffing Industry Analysts",
+    "url": "https://www.staffingindustry.com/news/global-daily-news/fastest-growing-work-categories-include-coding-and-web-development",
+    "year": 2026
+   }
+  ],
+  "fromOccupations": [
+   "data-entry-clerk"
+  ]
+ },
+ {
+  "id": "domain-expert-ai-trainer",
+  "zh": "領域專家 AI 訓練師",
+  "en": "Domain Expert AI Trainer (RLHF expert)",
+  "category": "data",
+  "since": 2025,
+  "status": "growing",
+  "what_zh": "醫師、律師、工程師等專業人士按時計酬，替 AI 出題、寫標準答案、評分模型回答並指出專業錯誤。時薪從數十到數百美元不等，但工作量不穩定。",
+  "what_en": "Doctors, lawyers, engineers and other professionals are paid by the hour to write problems and reference answers, grade model outputs and flag expert-level errors. Rates run from tens to hundreds of dollars an hour, but work can dry up.",
+  "from_zh": "多半是在職或待業的醫師、律師、博士研究人員與軟體工程師。",
+  "from_en": "Mostly practising or job-seeking doctors, lawyers, PhD researchers and software engineers.",
+  "evidence": [
+   {
+    "title": "AI Labs Pay Lawyers $400 an Hour to Train Models",
+    "publisher": "PYMNTS (citing Bloomberg)",
+    "url": "https://www.pymnts.com/news/artificial-intelligence/2026/ai-labs-pay-lawyers-400-an-hour-to-train-models/",
+    "year": 2026
+   },
+   {
+    "title": "Getting Paid to Teach AI to Take Your Job: California Brief",
+    "publisher": "Bloomberg Law",
+    "url": "https://news.bloomberglaw.com/california-brief/getting-paid-to-teach-ai-to-take-your-job-california-brief",
+    "year": 2026
+   },
+   {
+    "title": "xAI reportedly lays off 500 workers from data-annotation team",
+    "publisher": "TechCrunch",
+    "url": "https://techcrunch.com/2025/09/13/xai-reportedly-lays-off-500-workers-from-data-annotation-team",
+    "year": 2025
+   }
+  ],
+  "fromOccupations": [
+   "lawyer",
+   "accountant",
+   "secondary-school-teacher"
+  ]
+ },
+ {
+  "id": "generalist-ai-tutor",
+  "zh": "通用型 AI 標註家教",
+  "en": "Generalist AI Tutor / Rater",
+  "category": "data",
+  "since": 2021,
+  "status": "fading",
+  "what_zh": "不需特定專業，替聊天機器人的回答評分、改寫或標記有害內容，早期大量外包到肯亞等地，時薪不到 2 美元。2025 年 xAI 裁掉約 500 名通用型家教，表示要縮減這類職位並把專業型家教擴編十倍。",
+  "what_en": "Rates, rewrites or flags chatbot output without needing specialist knowledge. Early work was outsourced to places like Kenya for under $2 an hour, and in 2025 xAI cut about 500 generalist tutors while pledging to grow its specialist team tenfold.",
+  "from_zh": "多半是接案族、學生與外包公司的基層員工。",
+  "from_en": "Mostly freelancers, students and entry-level staff at outsourcing firms.",
+  "evidence": [
+   {
+    "title": "xAI reportedly lays off 500 workers from data-annotation team",
+    "publisher": "TechCrunch",
+    "url": "https://techcrunch.com/2025/09/13/xai-reportedly-lays-off-500-workers-from-data-annotation-team",
+    "year": 2025
+   },
+   {
+    "title": "Exclusive: OpenAI Used Kenyan Workers on Less Than $2 Per Hour to Make ChatGPT Less Toxic",
+    "publisher": "TIME",
+    "url": "https://time.com/6247678/openai-chatgpt-kenya-workers/",
+    "year": 2023
+   }
+  ],
+  "fromOccupations": [
+   "data-entry-clerk",
+   "writer"
+  ]
+ },
+ {
+  "id": "ai-governance-specialist",
+  "zh": "AI 治理專員",
+  "en": "AI Governance Professional",
+  "category": "governance",
+  "since": 2024,
+  "status": "growing",
+  "what_zh": "盤點組織用了哪些 AI、評估風險、訂內部規範並把法規轉成實際做法。IAPP 調查有 77% 的組織正在建立 AI 治理，只有 1.5% 認為未來一年不必加人。",
+  "what_en": "Inventories an organisation's AI use, assesses risk, writes internal rules and turns legislation into practice. IAPP found 77% of organisations working on AI governance and only 1.5% expecting to need no extra staff within a year.",
+  "from_zh": "多半從隱私保護、法務法遵、資訊與資料治理人員轉過來。",
+  "from_en": "Mostly privacy, legal and compliance, IT and data governance staff.",
+  "evidence": [
+   {
+    "title": "AI Governance Profession Report 2025",
+    "publisher": "IAPP and Credo AI",
+    "url": "https://iapp.org/resources/article/ai-governance-profession-report/",
+    "year": 2025
+   },
+   {
+    "title": "AI security hiring focuses on red-teaming, SOC orchestration and governance",
+    "publisher": "Cybersecurity Dive",
+    "url": "https://www.cybersecuritydive.com/news/ai-security-jobs-hiring-sans-tracker/833465/",
+    "year": 2026
+   }
+  ],
+  "fromOccupations": [
+   "lawyer",
+   "paralegal"
+  ]
+ },
+ {
+  "id": "ai-bias-auditor",
+  "zh": "AI 偏誤稽核師",
+  "en": "AI Bias / Algorithm Auditor",
+  "category": "governance",
+  "since": 2023,
+  "status": "growing",
+  "what_zh": "以獨立第三方身分檢查招募等決策用的 AI 工具，是否對特定族群造成不公平，並出具稽核報告。紐約市法律自 2023 年起要求這類工具每年接受獨立稽核。",
+  "what_en": "Acts as an independent third party testing AI tools used in hiring and similar decisions for disparate impact, then issues an audit report. New York City has required annual independent audits of such tools since 2023.",
+  "from_zh": "多半從財務稽核、資安稽核、統計與資料分析人員轉過來。",
+  "from_en": "Mostly financial and IT auditors, statisticians and data analysts.",
+  "evidence": [
+   {
+    "title": "Local Law 144 of 2021: Automated Employment Decision Tools",
+    "publisher": "New York City Council",
+    "url": "https://intro.nyc/local-laws/2021-144",
+    "year": 2021
+   },
+   {
+    "title": "Navigating New York City's Law on Use of AI in Hiring and Promotions",
+    "publisher": "Lowenstein Sandler (Employment Benefit Plan Review)",
+    "url": "https://www.lowenstein.com/news-insights/publications/articles/navigating-new-york-city-s-law-on-use-of-ai-in-hiring-and-promotions-july-2023-schwind",
+    "year": 2023
+   },
+   {
+    "title": "BSI publishes standard to ensure quality among growing AI audit market",
+    "publisher": "BSI",
+    "url": "https://www.bsigroup.com/en-GB/insights-and-media/media-centre/press-releases/2025/july/bsi-publishes-standard-to-ensure-quality-among-growing-ai-audit-market/",
+    "year": 2025
+   }
+  ],
+  "fromOccupations": [
+   "management-consultant",
+   "accountant"
+  ]
+ },
+ {
+  "id": "ai-assurance-evaluator",
+  "zh": "AI 產品驗證評測員",
+  "en": "AI Product and System Assurance Evaluator",
+  "category": "governance",
+  "since": 2023,
+  "status": "growing",
+  "what_zh": "依安全、公平、隱私、資安、可解釋性等面向檢測 AI 產品並給出驗證結果。台灣數位發展部 2023 年底成立 AI 產品與系統評測中心，英國標準協會也在 2025 年為 AI 稽核人員訂出能力標準。",
+  "what_en": "Tests AI products against criteria such as safety, fairness, privacy, security and explainability and issues assurance results. Taiwan's Ministry of Digital Affairs opened an AI evaluation center in late 2023, and BSI set auditor competency standards in 2025.",
+  "from_zh": "多半來自檢測驗證機構、資安測試人員與研究機構的工程師。",
+  "from_en": "Mostly staff from testing and certification bodies, security testers and research-institute engineers.",
+  "evidence": [
+   {
+    "title": "數位部 AI 評測中心啟動，語言模型納十項目評分",
+    "publisher": "TechNews 科技新報",
+    "url": "https://technews.tw/2023/12/07/ai-product-and-system-evaluation-center-launch/",
+    "year": 2023
+   },
+   {
+    "title": "BSI publishes standard to ensure quality among growing AI audit market",
+    "publisher": "BSI",
+    "url": "https://www.bsigroup.com/en-GB/insights-and-media/media-centre/press-releases/2025/july/bsi-publishes-standard-to-ensure-quality-among-growing-ai-audit-market/",
+    "year": 2025
+   },
+   {
+    "title": "Expression of Interest - Cyber & Autonomous Systems Team (job posting)",
+    "publisher": "UK AI Security Institute",
+    "url": "https://job-boards.greenhouse.io/aisi/jobs/4941583101",
+    "year": 2026
+   }
+  ],
+  "fromOccupations": [
+   "management-consultant"
+  ]
+ },
+ {
+  "id": "responsible-ai-lead",
+  "zh": "負責任 AI 專員（AI 倫理）",
+  "en": "Responsible AI Lead / AI Ethicist",
+  "category": "governance",
+  "since": 2023,
+  "status": "established",
+  "what_zh": "把公平、透明、可問責等原則落實到產品設計與上線審查。微軟在 2023 年裁撤獨立的倫理與社會團隊，另保留負責任 AI 辦公室負責治理規範，顯示獨立倫理團隊在企業裡的位置並不穩固。",
+  "what_en": "Puts principles such as fairness, transparency and accountability into product design and launch reviews. Microsoft cut its standalone ethics and society team in 2023 while keeping its Office of Responsible AI for governance rules, a sign that standalone ethics teams sit on shaky ground.",
+  "from_zh": "多半來自哲學、社會科學、法律與使用者研究背景的人。",
+  "from_en": "Mostly people from philosophy, social science, law and user research.",
+  "evidence": [
+   {
+    "title": "Microsoft lays off an ethical AI team as it doubles down on OpenAI",
+    "publisher": "TechCrunch",
+    "url": "https://techcrunch.com/2023/03/13/microsoft-lays-off-an-ethical-ai-team-as-it-doubles-down-on-openai/",
+    "year": 2023
+   },
+   {
+    "title": "Job listings looking for people with AI skills are rising fast",
+    "publisher": "CBS News",
+    "url": "https://www.cbsnews.com/news/ai-job-postings-brookings-lightcast",
+    "year": 2025
+   },
+   {
+    "title": "AI Governance Profession Report 2025",
+    "publisher": "IAPP and Credo AI",
+    "url": "https://iapp.org/resources/article/ai-governance-profession-report/",
+    "year": 2025
+   }
+  ],
+  "fromOccupations": [
+   "lawyer",
+   "management-consultant"
+  ]
+ },
+ {
+  "id": "chief-ai-officer",
+  "zh": "AI 長",
+  "en": "Chief AI Officer",
+  "category": "business",
+  "since": 2024,
+  "status": "growing",
+  "what_zh": "統籌組織的 AI 策略、投資與風險管理。美國聯邦機關自 2024 年起依規定必須指派，IBM 調查設有此職的組織從 2025 年的 26% 增加到 2026 年的 76%。",
+  "what_en": "Owns an organisation's AI strategy, investment and risk management. US federal agencies have been required to designate one since 2024, and IBM found the share of organisations with a CAIO rose from 26% in 2025 to 76% in 2026.",
+  "from_zh": "多半從資訊長、資料長、技術長與數位轉型主管轉任。",
+  "from_en": "Mostly former CIOs, chief data officers, CTOs and digital transformation leads.",
+  "evidence": [
+   {
+    "title": "M-24-10 Advancing Governance, Innovation, and Risk Management for Agency Use of Artificial Intelligence",
+    "publisher": "US Office of Management and Budget",
+    "url": "https://www.whitehouse.gov/wp-content/uploads/2024/03/M-24-10-Advancing-Governance-Innovation-and-Risk-Management-for-Agency-Use-of-Artificial-Intelligence.pdf",
+    "year": 2024
+   },
+   {
+    "title": "IBM Study: CEOs are Reshaping C-suite Roles for the AI Era",
+    "publisher": "IBM Newsroom",
+    "url": "https://newsroom.ibm.com/2026-05-04-ibm-study-ceos-are-reshaping-c-suite-roles-for-the-ai-era",
+    "year": 2026
+   }
+  ],
+  "fromOccupations": [
+   "it-manager",
+   "general-manager"
+  ]
+ },
+ {
+  "id": "ai-consultant-strategist",
+  "zh": "AI 顧問與策略師",
+  "en": "AI Consultant & Strategist",
+  "category": "business",
+  "since": 2022,
+  "status": "growing",
+  "what_zh": "協助企業判斷哪些流程適合導入 AI，規劃並推動落地方案。在 LinkedIn 美國成長職缺榜上連續兩年排名第二。",
+  "what_en": "Helps companies decide which processes suit AI, then plans and drives implementation. It ranked second on LinkedIn's US fastest-growing list two years in a row.",
+  "from_zh": "多半從管理顧問、資訊顧問、資料分析師與產業專家轉過來。",
+  "from_en": "Mostly management and IT consultants, data analysts and industry specialists.",
+  "evidence": [
+   {
+    "title": "LinkedIn Reveals 25 Fastest-Growing Jobs For 2026 (LinkedIn Jobs on the Rise 2026)",
+    "publisher": "Allwork.Space",
+    "url": "https://allwork.space/2026/01/linkedin-reveals-25-fastest-growing-jobs-for-2026",
+    "year": 2026
+   },
+   {
+    "title": "Artificial intelligence engineers compute their way to the top of LinkedIn's job list",
+    "publisher": "WJLA / The National News Desk",
+    "url": "https://wjla.com/news/nation-world/ai-makes-its-mark-in-linkedins-jobs-on-the-rise-report-artificial-intelligence-job-market-workplace-trends-technology",
+    "year": 2025
+   },
+   {
+    "title": "Job listings looking for people with AI skills are rising fast",
+    "publisher": "CBS News",
+    "url": "https://www.cbsnews.com/news/ai-job-postings-brookings-lightcast",
+    "year": 2025
+   }
+  ],
+  "fromOccupations": [
+   "management-consultant"
+  ]
+ },
+ {
+  "id": "ai-product-manager",
+  "zh": "AI 產品經理",
+  "en": "AI Product Manager",
+  "category": "business",
+  "since": 2024,
+  "status": "growing",
+  "what_zh": "定義以 AI 為核心的產品要解決什麼問題，在模型能力、成本、正確率與風險之間取捨並帶隊上線。脈脈統計 2025 年中國 AI 產品經理需求年增 369%，是所有職務中增幅最大的。",
+  "what_en": "Defines what an AI-first product should solve and trades off model capability, cost, accuracy and risk to ship it. Maimai data showed China's demand for AI product managers up 369% in 2025, the largest rise of any role.",
+  "from_zh": "多半從一般產品經理、資料產品經理與工程師轉過來。",
+  "from_en": "Mostly product managers, data product managers and engineers.",
+  "evidence": [
+   {
+    "title": "年度人才报告: AI产品经理岗位量增幅369%",
+    "publisher": "中國日報網",
+    "url": "https://cn.chinadaily.com.cn/a/202512/15/WS693fcfeca310942cc4996c1e.html",
+    "year": 2025
+   },
+   {
+    "title": "The Rise of AI in Job Postings",
+    "publisher": "Ashby",
+    "url": "https://www.ashbyhq.com/talent-trends-report/reports/ai-job-postings",
+    "year": 2026
+   }
+  ],
+  "fromOccupations": [
+   "it-manager",
+   "sales-marketing-manager"
+  ]
+ },
+ {
+  "id": "ai-transformation-lead",
+  "zh": "AI 轉型推動主管",
+  "en": "AI Transformation / Adoption Lead",
+  "category": "business",
+  "since": 2025,
+  "status": "growing",
+  "what_zh": "在企業內推動員工使用 AI，重新設計工作流程、規劃教育訓練與再培訓，並把 AI 投資轉成可量化的生產力。有些公司把它放在人資部門，職稱例如 AI 職能轉型副總。",
+  "what_en": "Drives staff adoption of AI inside a company, redesigning workflows, planning training and reskilling, and turning AI spending into measurable productivity. Some companies place it in HR, with titles such as VP of AI Workforce Transformation.",
+  "from_zh": "多半從人資與教育訓練、數位轉型與專案管理人員轉過來。",
+  "from_en": "Mostly HR and learning and development, digital transformation and programme management staff.",
+  "evidence": [
+   {
+    "title": "AI focus | VP of AI Workforce Transformation: The newest addition to senior leadership teams",
+    "publisher": "Heidrick & Struggles",
+    "url": "https://www.heidrick.com/en/insights/human-resources-officers/ai-focus_vp-of-ai-workforce-transformation",
+    "year": 2026
+   },
+   {
+    "title": "Forget Prompt Engineering: Companies Are Now Hiring These AI Specialists",
+    "publisher": "TechRepublic",
+    "url": "https://www.techrepublic.com/article/news-prompt-engineering-ai-jobs-obsolete/",
+    "year": 2025
+   }
+  ],
+  "fromOccupations": [
+   "management-consultant",
+   "general-manager"
+  ]
+ },
+ {
+  "id": "ai-application-planner-tw",
+  "zh": "AI 應用規劃師",
+  "en": "AI Application Planner (Taiwan iPAS credential)",
+  "category": "business",
+  "since": 2025,
+  "status": "growing",
+  "what_zh": "台灣經濟部 2025 年推出的國家級能力鑑定所定義的角色，屬於證照而不一定是職缺上的正式職稱。初級針對非資訊背景者在工作中善用 AI 工具，中級則協助企業評估與規劃 AI 導入及風險。",
+  "what_en": "A role defined by the national skills credential Taiwan's Ministry of Economic Affairs launched in 2025. The beginner level covers non-technical staff using AI tools at work, and the intermediate level covers assessing and planning AI adoption and its risks. It is a credential-defined role rather than a common job title.",
+  "from_zh": "初級多半是文組與非資訊背景的上班族，中級多半是資通訊相關科系的專業人員。",
+  "from_en": "Beginner candidates are mostly non-technical office workers, intermediate candidates mostly ICT professionals.",
+  "evidence": [
+   {
+    "title": "經濟部推國家級 AI 應用規劃師證照，首批考試 3 月開跑",
+    "publisher": "TechNews 科技新報",
+    "url": "https://technews.tw/2025/01/31/ipas-start-in-mar/",
+    "year": 2025
+   }
+  ],
+  "fromOccupations": [
+   "management-consultant",
+   "it-support"
+  ]
+ },
+ {
+  "id": "ai-related-sales",
+  "zh": "AI 相關業務",
+  "en": "AI-related Sales Roles",
+  "category": "business",
+  "since": 2024,
+  "status": "growing",
+  "what_zh": "向客戶介紹 AI 產品與服務，或在銷售工作中運用 AI 的業務人員。104 人力銀行統計 2025 年 11 月台灣 AI 相關職缺中，業務銷售類近 1 萬個，年增 76%，是第二大職類。",
+  "what_en": "Sales staff who sell AI products and services or use AI in their selling. 104 Job Bank counted nearly 10,000 AI-related sales openings in Taiwan in November 2025, up 76% year over year and the second-largest AI-related category.",
+  "from_zh": "多半從企業業務、資訊產品業務與售前工程師轉過來。",
+  "from_en": "Mostly B2B sales reps, IT product sales and pre-sales engineers.",
+  "evidence": [
+   {
+    "title": "AI職缺熱度攀升 104人力銀行推出「AI職涯平台」",
+    "publisher": "工商時報",
+    "url": "https://www.ctee.com.tw/news/20251230701855-431204",
+    "year": 2025
+   },
+   {
+    "title": "104推AI職涯平台 超過萬種職缺一鍵搜尋 求職工具、課程、證照一次到位",
+    "publisher": "104人力銀行新聞稿（中央社財經訊息平台）",
+    "url": "https://cna.com.tw/business/chinese/422855",
+    "year": 2025
+   }
+  ],
+  "fromOccupations": [
+   "sales-representative"
+  ]
+ },
+ {
+  "id": "ai-video-creator",
+  "zh": "AI 影片創作者",
+  "en": "AI Video Creator / Generative AI Director",
+  "category": "creative",
+  "since": 2024,
+  "status": "growing",
+  "what_zh": "用生成式影片工具製作廣告、品牌短片、社群影片乃至影集，再剪輯、配音成可交付的成品。Upwork 統計 2025 年 AI 影片生成與剪輯工作年增 329%，是成長最快的技能，也已有片廠專門簽約生成式 AI 導演。",
+  "what_en": "Uses generative video tools to make ads, brand films, social clips and even series, then edits and voices them into deliverables. Upwork reported AI video generation and editing work up 329% in 2025, its fastest-growing skill, and studios now sign generative AI directors.",
+  "from_zh": "多半從影片剪輯師、動態設計師、廣告製作人與 YouTube 創作者轉過來。",
+  "from_en": "Mostly video editors, motion designers, ad producers and YouTube creators.",
+  "evidence": [
+   {
+    "title": "Fastest-growing work categories include coding and web development (Upwork In-Demand Skills 2026)",
+    "publisher": "Staffing Industry Analysts",
+    "url": "https://www.staffingindustry.com/news/global-daily-news/fastest-growing-work-categories-include-coding-and-web-development",
+    "year": 2026
+   },
+   {
+    "title": "Promise announces development deals for \"groundbreaking\" AI artists",
+    "publisher": "Tubefilter",
+    "url": "https://www.tubefilter.com/2025/02/11/promise-announces-development-deals-for-groundbreaking-ai-artists/",
+    "year": 2025
+   }
+  ],
+  "fromOccupations": [
+   "photographer",
+   "graphic-designer"
+  ]
+ },
+ {
+  "id": "ai-image-creator",
+  "zh": "AI 影像創作者",
+  "en": "AI Image Creator",
+  "category": "creative",
+  "since": 2024,
+  "status": "growing",
+  "what_zh": "用生成式影像工具產出插畫、概念圖、商品圖與標誌，再用傳統繪圖與修圖技巧修整到可以商用。Upwork 統計 2025 年 AI 影像生成與編修工作年增 95%。",
+  "what_en": "Produces illustrations, concept art, product shots and logos with generative image tools, then retouches them to commercial quality. Upwork reported AI image generation and editing work up 95% in 2025.",
+  "from_zh": "多半從插畫家、平面設計師與修圖師轉過來。",
+  "from_en": "Mostly illustrators, graphic designers and photo retouchers.",
+  "evidence": [
+   {
+    "title": "Fastest-growing work categories include coding and web development (Upwork In-Demand Skills 2026)",
+    "publisher": "Staffing Industry Analysts",
+    "url": "https://www.staffingindustry.com/news/global-daily-news/fastest-growing-work-categories-include-coding-and-web-development",
+    "year": 2026
+   },
+   {
+    "title": "Humans are being hired to make AI slop look less sloppy",
+    "publisher": "NBC News",
+    "url": "https://www.nbcnews.com/tech/tech-news/humans-hired-to-fix-ai-slop-rcna225969",
+    "year": 2025
+   }
+  ],
+  "fromOccupations": [
+   "illustrator",
+   "graphic-designer"
+  ]
+ },
+ {
+  "id": "genai-animation-maker",
+  "zh": "生成式 AI 動畫製作員",
+  "en": "Generative AI Animation Maker (China work type)",
+  "category": "creative",
+  "since": 2025,
+  "status": "growing",
+  "what_zh": "用生成式 AI 製作動畫影像。中國人力資源和社會保障部在 2025 年 7 月正式把它列為動畫製作員之下的新職類，代表官方承認這是一種獨立的工作。",
+  "what_en": "Produces animation with generative AI. China's labour ministry formally listed it in July 2025 as a new work type under the animator occupation, an official recognition of it as distinct work.",
+  "from_zh": "多半從動畫師、遊戲美術與動態設計師轉過來。",
+  "from_en": "Mostly animators, game artists and motion designers.",
+  "evidence": [
+   {
+    "title": "17个新职业、42个新工种，正式发布！",
+    "publisher": "新華網",
+    "url": "https://www.xinhuanet.com/edu/20250722/875f221f084f47c0a9790d75f26d73a6/c.html",
+    "year": 2025
+   }
+  ],
+  "fromOccupations": [
+   "illustrator",
+   "graphic-designer"
+  ]
+ },
+ {
+  "id": "ai-content-editor",
+  "zh": "AI 內容修稿師",
+  "en": "AI Content Editor (AI output fixer)",
+  "category": "creative",
+  "since": 2025,
+  "status": "growing",
+  "what_zh": "修改 AI 產出的文章、標誌或程式，查證事實、改寫語氣，讓成品可以對外使用。有接案寫手表示一半的案子是在改 AI 稿，但這類工作的酬勞通常比從頭創作低。",
+  "what_en": "Fixes AI-made articles, logos or code by fact-checking, rewriting and redrawing until the work is usable. One freelance writer said half her gigs are rewrites of AI copy, though such fix-up work usually pays less than original work.",
+  "from_zh": "多半是文案寫手、編輯、平面設計師與接案工程師。",
+  "from_en": "Mostly copywriters, editors, graphic designers and freelance developers.",
+  "evidence": [
+   {
+    "title": "Humans are being hired to make AI slop look less sloppy",
+    "publisher": "NBC News",
+    "url": "https://www.nbcnews.com/tech/tech-news/humans-hired-to-fix-ai-slop-rcna225969",
+    "year": 2025
+   }
+  ],
+  "fromOccupations": [
+   "writer",
+   "journalist"
+  ]
+ },
+ {
+  "id": "licensed-ai-voice-talent",
+  "zh": "AI 聲音授權配音員",
+  "en": "Licensed AI Voice Talent",
+  "category": "creative",
+  "since": 2024,
+  "status": "growing",
+  "what_zh": "錄製並授權自己的聲音做成 AI 語音模型，每次被付費使用就分潤，並透過合約保有同意與退出的權利。ElevenLabs 上已有超過 1 萬名聲音創作者賺到收入，累計超過 2,200 萬美元。",
+  "what_en": "Records and licenses their own voice as an AI voice model, earning each time it is used and keeping consent and opt-out rights by contract. Over 10,400 creators have earned more than $22 million on ElevenLabs.",
+  "from_zh": "多半是配音員、有聲書旁白、電台主持人與 Podcast 主持人。",
+  "from_en": "Mostly voice actors, audiobook narrators, radio hosts and podcasters.",
+  "evidence": [
+   {
+    "title": "$22 million earned by voice creators on ElevenLabs",
+    "publisher": "ElevenLabs",
+    "url": "https://elevenlabs.io/blog/22-million-earned-by-voice-creators-on-elevenlabs",
+    "year": 2026
+   },
+   {
+    "title": "Actors union announces deal for AI voice acting licensing in video games",
+    "publisher": "NBC News",
+    "url": "https://www.nbcnews.com/tech/video-games/sag-aftra-replica-studios-voice-actors-video-games-rcna133162",
+    "year": 2024
+   }
+  ],
+  "fromOccupations": [
+   "musician"
+  ]
+ },
+ {
+  "id": "ai-music-artist",
+  "zh": "AI 音樂創作人",
+  "en": "AI-assisted Music Artist",
+  "category": "creative",
+  "since": 2025,
+  "status": "growing",
+  "what_zh": "自己寫詞或構想，用 AI 生成編曲與演唱，再包裝成虛擬歌手發行。2025 年由詩人創作的 AI 歌手 Xania Monet 簽下數百萬美元唱片約，並成為第一個登上 Billboard 電台榜的 AI 歌手。",
+  "what_en": "Writes lyrics or concepts and uses AI to generate arrangements and vocals, releasing them under a virtual artist. In 2025 Xania Monet, an AI singer created by a poet, signed a multimillion-dollar deal and became the first AI act on a Billboard airplay chart.",
+  "from_zh": "多半是詞曲創作人、詩人與音樂製作人。",
+  "from_en": "Mostly songwriters, poets and music producers.",
+  "evidence": [
+   {
+    "title": "Even Better Than The Real Thing? Xania Monet becomes the first AI 'artist' to reach the Billboard charts",
+    "publisher": "MusicRadar",
+    "url": "https://www.musicradar.com/music-tech/even-better-than-the-real-thing-xania-monet-becomes-the-first-ai-artist-to-reach-the-billboard-charts",
+    "year": 2025
+   },
+   {
+    "title": "Xania Monet is the first AI-powered artist to debut on a Billboard airplay chart, but she likely won't be the last",
+    "publisher": "CTV News (CNN)",
+    "url": "https://www.ctvnews.ca/entertainment/article/xania-monet-is-the-first-ai-powered-artist-to-debut-on-a-billboard-airplay-chart-but-she-likely-wont-be-the-last/",
+    "year": 2025
+   }
+  ],
+  "fromOccupations": [
+   "musician"
+  ]
+ },
+ {
+  "id": "conversation-designer",
+  "zh": "對話設計師",
+  "en": "Conversation Designer",
+  "category": "human-loop",
+  "since": 2022,
+  "status": "established",
+  "what_zh": "設計聊天機器人與語音助理怎麼跟人對話，包括使用情境、對話流程、語氣與回應文字。Upwork 統計 2025 年 AI 聊天機器人開發工作年增 71%。",
+  "what_en": "Designs how chatbots and voice assistants talk to people, from use cases and flows to tone and wording. Upwork reported AI chatbot development work up 71% in 2025.",
+  "from_zh": "多半從 UX 設計師、文案與語言學背景的人轉過來。",
+  "from_en": "Mostly UX designers, copywriters and people with linguistics backgrounds.",
+  "evidence": [
+   {
+    "title": "Role Profile: Conversation Designer",
+    "publisher": "Forrester",
+    "url": "https://www.forrester.com/report/role-profile-conversation-designer/RES177044",
+    "year": 2022
+   },
+   {
+    "title": "Where is the opportunity for conversation designers?",
+    "publisher": "Voiceflow",
+    "url": "https://www.voiceflow.com/stories/where-is-the-opportunity-for-conversation-designers",
+    "year": 2024
+   },
+   {
+    "title": "Fastest-growing work categories include coding and web development (Upwork In-Demand Skills 2026)",
+    "publisher": "Staffing Industry Analysts",
+    "url": "https://www.staffingindustry.com/news/global-daily-news/fastest-growing-work-categories-include-coding-and-web-development",
+    "year": 2026
+   }
+  ],
+  "fromOccupations": [
+   "writer",
+   "customer-service-rep"
+  ]
+ },
+ {
+  "id": "human-escalation-support-agent",
+  "zh": "AI 協作客服專員",
+  "en": "Human Escalation Support Agent (hybrid AI support)",
+  "category": "human-loop",
+  "since": 2025,
+  "status": "growing",
+  "what_zh": "在 AI 客服之後接手複雜、需要判斷或客戶要求真人的案件。Klarna 曾宣稱 AI 能做 700 名客服的工作，2025 年改口重新招募真人，Gartner 調查也有 95% 的客服主管打算保留真人與 AI 並行。",
+  "what_en": "Takes over cases that AI support cannot handle, that need judgement, or where customers ask for a person. Klarna, which once said AI did the work of 700 agents, began rehiring humans in 2025, and 95% of service leaders in a Gartner poll plan to keep humans alongside AI.",
+  "from_zh": "多半是原本的客服人員、電話服務與門市人員。",
+  "from_en": "Mostly existing customer service, call-centre and retail staff.",
+  "evidence": [
+   {
+    "title": "Klarna Hiring Back Human Help After Going All-In on AI",
+    "publisher": "Gizmodo",
+    "url": "https://gizmodo.com/klarna-hiring-back-human-help-after-going-all-in-on-ai-2000600767",
+    "year": 2025
+   },
+   {
+    "title": "Half of businesses rethink ditching humans for customer service bots",
+    "publisher": "The Register",
+    "url": "https://www.theregister.com/2025/06/11/gartner_ai_customer_service/",
+    "year": 2025
+   }
+  ],
+  "fromOccupations": [
+   "customer-service-rep"
+  ]
+ },
+ {
+  "id": "model-behavior-designer",
+  "zh": "AI 模型行為設計師",
+  "en": "Model Behavior Designer",
+  "category": "human-loop",
+  "since": 2023,
+  "status": "established",
+  "what_zh": "決定 AI 助理的個性、語氣與界線，例如減少一味附和使用者，以及在政治議題上保持平衡。OpenAI 的模型行為團隊約 14 人，自 GPT-4 起參與每一代模型。",
+  "what_en": "Decides an AI assistant's personality, tone and limits, such as curbing sycophancy and keeping balance on political topics. OpenAI's Model Behavior team, about 14 researchers, has worked on every model since GPT-4.",
+  "from_zh": "多半來自 AI 研究人員，以及心理學、哲學與產品設計背景的人。",
+  "from_en": "Mostly AI researchers and people from psychology, philosophy and product design.",
+  "evidence": [
+   {
+    "title": "OpenAI reorganizes research team behind ChatGPT's personality",
+    "publisher": "TechCrunch",
+    "url": "https://techcrunch.com/2025/09/05/openai-reorganizes-research-team-behind-chatgpts-personality/",
+    "year": 2025
+   }
+  ],
+  "fromOccupations": [
+   "writer",
+   "software-developer"
+  ]
+ },
+ {
+  "id": "data-center-technician",
+  "zh": "資料中心技術員",
+  "en": "Data Center Technician",
+  "category": "physical",
+  "since": 2023,
+  "status": "growing",
+  "what_zh": "在資料中心安裝與維護伺服器和硬體，處理故障並更換零件。AI 運算需求帶動資料中心擴建，這個職務排進 LinkedIn 2026 年美國成長職缺第 17 名，雲端業者也自辦入門技術員培訓。",
+  "what_en": "Installs and maintains servers and hardware in data centers, troubleshooting faults and swapping parts. AI-driven data center build-outs pushed it to 17th on LinkedIn's 2026 US list, and cloud providers run their own entry-level technician programmes.",
+  "from_zh": "多半從 IT 支援、網路技術人員與電子維修人員轉過來。",
+  "from_en": "Mostly IT support, network technicians and electronics repair staff.",
+  "evidence": [
+   {
+    "title": "LinkedIn Reveals 25 Fastest-Growing Jobs For 2026 (LinkedIn Jobs on the Rise 2026)",
+    "publisher": "Allwork.Space",
+    "url": "https://allwork.space/2026/01/linkedin-reveals-25-fastest-growing-jobs-for-2026",
+    "year": 2026
+   },
+   {
+    "title": "AI-related Jobs Top LinkedIn's Fastest-growing Roles List for 2026",
+    "publisher": "Dice",
+    "url": "https://www.dice.com/career-advice/ai-related-jobs-top-linkedins-fastest-growing-roles-list-for-2026",
+    "year": 2026
+   },
+   {
+    "title": "Data Centers Seek Engineers Amid a Talent Shortage",
+    "publisher": "IEEE Spectrum",
+    "url": "https://spectrum.ieee.org/data-center-jobs",
+    "year": 2025
+   }
+  ],
+  "fromOccupations": [
+   "it-support",
+   "electrician"
+  ]
+ },
+ {
+  "id": "data-center-power-cooling-tech",
+  "zh": "資料中心電力與液冷技師",
+  "en": "Data Center Electrician & Liquid-cooling Technician",
+  "category": "physical",
+  "since": 2025,
+  "status": "growing",
+  "what_zh": "為 AI 資料中心配置高密度電力系統，安裝與維護伺服器機櫃的液冷管路。美國智庫 CSIS 估計到 2030 年除了原有需求，還要再多 6.3 萬到 14 萬名技術工人。",
+  "what_en": "Wires high-density power systems for AI data centers and installs and maintains liquid-cooling piping for server racks. CSIS estimates the US needs 63,000 to 140,000 more skilled trade workers by 2030 beyond baseline demand.",
+  "from_zh": "多半從電工、水電與空調技師、管線工與營建業技術人員轉過來。",
+  "from_en": "Mostly electricians, HVAC technicians, pipefitters and construction trades.",
+  "evidence": [
+   {
+    "title": "GenAI's Human Infrastructure Challenge: Can the United States Meet Skilled Trade Labor Demand Through 2030?",
+    "publisher": "CSIS",
+    "url": "https://www.csis.org/analysis/genais-human-infrastructure-challenge-can-united-states-meet-skilled-trade-labor-demand",
+    "year": 2025
+   },
+   {
+    "title": "Data Centers Seek Engineers Amid a Talent Shortage",
+    "publisher": "IEEE Spectrum",
+    "url": "https://spectrum.ieee.org/data-center-jobs",
+    "year": 2025
+   }
+  ],
+  "fromOccupations": [
+   "electrician",
+   "machinery-mechanic"
+  ]
+ },
+ {
+  "id": "robot-training-data-collector",
+  "zh": "機器人訓練資料採集員",
+  "en": "Robot Training Data Collector / Teleoperator",
+  "category": "physical",
+  "since": 2024,
+  "status": "growing",
+  "what_zh": "穿動作捕捉裝或戴 VR 頭盔遙控機器人，把摺衣服、搬箱子、擦桌子等動作反覆示範數百次，產生訓練資料。特斯拉時薪最高 48 美元招募，中國各地已有超過 40 個這類訓練中心規劃或營運中。",
+  "what_en": "Wears motion-capture suits or VR headsets to teleoperate robots, repeating tasks like folding clothes or moving boxes hundreds of times to generate training data. Tesla advertised up to $48 an hour, and more than 40 such training centers are planned or running across China.",
+  "from_zh": "多半是二十歲上下的年輕人與學生，不一定需要工程背景。",
+  "from_en": "Mostly young workers and students in their twenties, often without an engineering background.",
+  "evidence": [
+   {
+    "title": "Tesla is hiring workers for $48 an hour to wear motion-capture suits to train its humanoid robots",
+    "publisher": "Fortune",
+    "url": "https://fortune.com/2024/08/19/tesla-robot-hiring-workers-optimus-training-ai/",
+    "year": 2024
+   },
+   {
+    "title": "How China's 'cyber-laborers' teach humanoid robots everyday skills",
+    "publisher": "VnExpress International",
+    "url": "https://e.vnexpress.net/news/tech/tech-news/how-china-s-cyber-laborers-teach-humanoid-robots-everyday-skills-5005921.html",
+    "year": 2026
+   },
+   {
+    "title": "Inside China's Robot Training Factory: Where Humanoids Learn to Work",
+    "publisher": "Sixth Tone",
+    "url": "https://www.sixthtone.com/news/1017920",
+    "year": 2025
+   }
+  ],
+  "fromOccupations": [
+   "production-helper",
+   "hand-packer"
+  ]
+ },
+ {
+  "id": "ai-server-test-engineer",
+  "zh": "AI 伺服器測試驗證工程師",
+  "en": "AI Server Test & Validation Engineer",
+  "category": "physical",
+  "since": 2024,
+  "status": "growing",
+  "what_zh": "在 AI 伺服器代工廠做硬體、韌體與散熱的測試驗證，確保伺服器出貨前穩定可用。廣達、緯創、仁寶、英業達等台廠在 2024 年開出數百種職缺、要找上千名新人。",
+  "what_en": "Tests and validates hardware, firmware and thermals at AI server makers so servers ship stable. Taiwan's Quanta, Wistron, Compal, Inventec and Wiwynn opened hundreds of job types in 2024, seeking over a thousand hires.",
+  "from_zh": "多半從電子、電機與機械科系畢業生，以及原本做筆電與一般伺服器的工程師轉過來。",
+  "from_en": "Mostly electronics, electrical and mechanical graduates and engineers from notebook and conventional server lines.",
+  "evidence": [
+   {
+    "title": "AI 伺服器代工五強大徵才 數百種職缺要找逾千名新血",
+    "publisher": "經濟日報（104職場力轉載）",
+    "url": "https://blog.104.com.tw/5-major-ai-server-foundries-are-recruiting/",
+    "year": 2024
+   }
+  ],
+  "fromOccupations": [
+   "electronics-engineer",
+   "electronics-assembler"
+  ]
+ },
+ {
+  "id": "advanced-packaging-technician",
+  "zh": "先進封裝技術員（CoWoS）",
+  "en": "Advanced Packaging (CoWoS) Technician",
+  "category": "physical",
+  "since": 2024,
+  "status": "growing",
+  "what_zh": "在先進封裝廠輪班監控產線與設備、處理異常並分類缺陷影像，生產 AI 晶片必需的 CoWoS 封裝。台積電 2024 年為此開專場招募，平均年薪超過新台幣 70 萬元。",
+  "what_en": "Works rotating shifts in advanced packaging fabs monitoring lines and tools, handling exceptions and classifying defect images for the CoWoS packaging AI chips need. TSMC held dedicated hiring sessions in 2024 with average pay above NT$700,000 a year.",
+  "from_zh": "多半是高中職與大學畢業生，以及其他製造業的作業員與技術員。",
+  "from_en": "Mostly high school and university graduates plus operators and technicians from other manufacturing.",
+  "evidence": [
+   {
+    "title": "台積電急招CoWoS技術員，平均年薪超過70萬以上、加上分紅超過業界40%",
+    "publisher": "T客邦",
+    "url": "https://www.techbang.com/posts/117602-taizumi-electric-cowos-technician-40",
+    "year": 2024
+   },
+   {
+    "title": "台積電徵才！開專場招募CoWoS技術員　平均年薪曝光",
+    "publisher": "鏡週刊",
+    "url": "https://www.mirrormedia.mg/story/20240815edi045",
+    "year": 2024
+   },
+   {
+    "title": "台積電今年先進封裝產能倍增 擴產延續至2025年",
+    "publisher": "中央通訊社",
+    "url": "https://www.cna.com.tw/news/afe/202401180180.aspx",
+    "year": 2024
+   }
+  ],
+  "fromOccupations": [
+   "electronics-assembler",
+   "production-supervisor"
+  ]
+ }
+]

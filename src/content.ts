@@ -58,7 +58,8 @@ export const OCCUPATIONS = (content as unknown as { occupations: Occupation[] })
 export const EMERGING = (content as unknown as { emerging: Emerging[] }).emerging
 export const FINDINGS = (content as unknown as { findings: Finding[] }).findings
 export const CHARTS = (content as unknown as { charts: Chart[] }).charts
-export const REPORT = (content as unknown as { report: Partial<Record<LocaleCode, { title: string; subtitle: string; blocks: ReportBlock[] }>> }).report
+export interface ReportRef { n: number; ids: string[]; uses: number; title: string; publisher: string; year: number; url: string; locator?: string }
+export const REPORT = (content as unknown as { report: Partial<Record<LocaleCode, { title: string; subtitle: string; blocks: ReportBlock[]; refs: ReportRef[] }>> }).report
 /** 依語系取 zh／en 欄位（資料檔用 _zh、_en 後綴） */
 export const pick = (o: object, field: string, l: LocaleCode) => String((o as Record<string, unknown>)[`${field}_${l === 'en' ? 'en' : 'zh'}`] ?? '')
 export const occName = (o: Occupation, l: LocaleCode) => (l === 'en' ? o.en : o.zh)

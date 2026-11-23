@@ -2,6 +2,7 @@ import { FINDINGS, REPORT, pick, ui, type LocaleCode } from '../content'
 import { ExposureByGroup, PageHead } from '../components/Bits'
 import { ChartById } from '../components/Charts'
 import { JobLookup } from '../components/JobLookup'
+import { References } from '../components/References'
 
 function Findings({ l, topic }: { l: LocaleCode; topic?: string }) {
   const p = ui(l).pages.report
@@ -14,7 +15,7 @@ function Findings({ l, topic }: { l: LocaleCode; topic?: string }) {
     <ol className="findings">
       {rows.map(f => (
         <li key={f.id} id={`f-${f.id}`}>
-          <p className="f-claim">{pick(f, 'claim', l)}</p>
+          <p className="f-claim">{pick(f, 'claim', l)}{(() => { const n = REPORT[l]?.refs.find(r => r.ids.includes(f.id))?.n; return n ? <sup className="fn"><a className="fn-ref" href={`#fn-${n}`}>{n}</a></sup> : null })()}</p>
           <p className="f-meta"><span>{p.source}：</span><a href={f.source.url} target="_blank" rel="noopener noreferrer">{f.source.title}</a>{sep}{f.source.publisher}{sep}{f.source.year}{f.source.locator ? `${sep}${f.source.locator}` : ''}</p>
           {pick(f, 'caveat', l) && <p className="f-meta"><span>{p.caveat}：</span>{pick(f, 'caveat', l)}</p>}
         </li>
@@ -37,6 +38,7 @@ export function ReportPage({ l }: { l: LocaleCode }) {
         if (b.name.startsWith('findings')) return <Findings key={i} l={l} topic={b.name.split(':')[1]} />
         return null
       })}
+      <References l={l} refs={r.refs} />
     </main>
   )
 }

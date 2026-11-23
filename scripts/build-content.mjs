@@ -63,12 +63,38 @@ export function buildContent() {
   for (const l of LOCALES) {
     const f = C(`report/report.${l.code}.md`)
     if (!fs.existsSync(f)) continue
-    const { data, content } = matter(fs.readFileSync(f, 'utf8'))
+    const parsed = matter(fs.readFileSync(f, 'utf8'))
+    const { data } = parsed
+    // 引用（照 Taiwan.md 的 Footnote-First）：正文寫 [^研究摘錄id]，依第一次出現的順序編號成上標，
+    // 圖表的出處也算一次引用。參考資料清單從 findings.json 產生，不手寫第二份。
+    // 同一份文件只算一筆參考資料（論文的做法），不同頁次合併寫在說明裡
+    const order = [], docOf = id => findings.find(x => x.id === id).source.url
+    const cite = id => {
+      if (!findingIds.has(id)) fail(`report.${l.code}.md 引用了不存在的研究摘錄 [^${id}]`)
+      const doc = docOf(id)
+      let e = order.find(x => x.url === doc)
+      if (!e) order.push(e = { url: doc, ids: [] })
+      if (!e.ids.includes(id)) e.ids.push(id)
+      return order.indexOf(e) + 1
+    }
+    const seen = {}
+    // 一次掃過全文（圖表與 [^id] 一起），編號才會照閱讀順序
+    const content = parsed.content.replace(/^\{\{chart:(.+?)\}\}|\[\^([a-z0-9-]+)\]/gm, (m, chart, id) => {
+      if (chart) { const c = charts.find(x => x.id === chart); if (c) for (const fid of [c.finding, ...(c.also || [])]) cite(fid); return m }
+      const n = cite(id); seen[n] = (seen[n] || 0) + 1
+      return `<sup class="fn"><a class="fn-ref" href="#fn-${n}" id="fnref-${n}-${seen[n]}">${n}</a></sup>`
+    })
+    const refs = order.map((e, i) => {
+      const fs0 = e.ids.map(id => findings.find(x => x.id === id))
+      const src = fs0[0].source
+      const locs = [...new Set(fs0.map(f => f.source.locator).filter(Boolean))]
+      return { n: i + 1, ids: e.ids, uses: seen[i + 1] || 0, title: src.title, url: src.url, publisher: src.publisher, year: src.year, locator: locs.join(l.code === 'en' ? '; ' : '；') }
+    })
     for (const m of content.matchAll(/^\{\{chart:(.+?)\}\}/gm)) if (m[1] !== 'exposure-by-group' && !charts.some(c => c.id === m[1])) fail(`report.${l.code}.md 用了不存在的圖表 ${m[1]}`)
     for (const m of content.matchAll(/^\{\{findings:(.+?)\}\}/gm)) for (const t of m[1].split(',')) if (!findings.some(f => f.topic === t)) fail(`report.${l.code}.md 的 findings:${t} 沒有任何摘錄`)
     const parts = content.split(/^\{\{(.+?)\}\}\s*$/m)
     const blocks = parts.map((t, i) => i % 2 ? { type: 'widget', name: t.trim() } : { type: 'html', html: marked.parse(t.trim()) }).filter(b => b.type === 'widget' || b.html)
-    report[l.code] = { title: data.title, subtitle: data.subtitle || '', blocks }
+    report[l.code] = { title: data.title, subtitle: data.subtitle || '', blocks, refs }
   }
   const hasReport = LOCALES.every(l => report[l.code])
 
