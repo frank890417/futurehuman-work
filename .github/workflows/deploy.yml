@@ -1,0 +1,50 @@
+# 推上 main 就部署到 https://futurehuman.work
+# Cloudflare Workers 靜態資源：只上傳 site/ 資料夾（wrangler.toml 的 [assets]），網域也寫在 wrangler.toml。
+# repo secrets 還沒設 CLOUDFLARE_API_TOKEN 時，部署步驟會跳過（不算失敗）。
+name: Deploy
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+concurrency:
+  group: pages-deploy
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      HAS_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN != '' }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: 基本檢查（首頁存在、有標題）
+        run: |
+          test -f site/index.html
+          grep -q "<title>" site/index.html
+
+      - name: 部署到 Cloudflare
+        if: env.HAS_TOKEN == 'true'
+        run: npx --yes wrangler@4.166.0 deploy
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+
+      - name: 還沒設定部署 token
+        if: env.HAS_TOKEN != 'true'
+        run: echo "::notice::repo secrets 沒有 CLOUDFLARE_API_TOKEN，這次只做檢查、沒有部署。"
+
+      - name: 確認線上是這一版
+        if: env.HAS_TOKEN == 'true'
+        run: |
+          want=$(sha256sum site/index.html | cut -d' ' -f1)
+          for i in 1 2 3 4 5 6; do
+            sleep 10
+            got=$(curl -s "https://futurehuman.work/?v=${GITHUB_SHA}" | sha256sum | cut -d' ' -f1)
+            echo "嘗試 $i：線上 ${got:0:12}／這次 ${want:0:12}"
+            [ "$got" = "$want" ] && exit 0
+          done
+          echo "::warning::線上首頁跟這次的不一樣（可能是快取，或網域還沒生效）。部署本身已成功，看上一步的網址。"
