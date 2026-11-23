@@ -3,6 +3,9 @@ import { createRoot, hydrateRoot } from 'react-dom/client'
 import { App } from './App'
 import { localeFromPath, resolveRoute, locale } from './content'
 import { pageMeta } from './seo'
+import '@fontsource-variable/instrument-sans'
+import '@fontsource/geist-mono/400.css'
+import '@fontsource/geist-mono/500.css'
 import './styles.css'
 
 const root = document.getElementById('root')!
