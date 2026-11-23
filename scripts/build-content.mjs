@@ -45,10 +45,20 @@ export function buildContent() {
   const occupations = readJson('atlas/occupations.json', [])
   const emerging = readJson('emerging.json', [])
   const findings = readJson('report/findings.json', [])
+  // 職缺版：職缺雷達維護的資料（狀態、首次收錄、最後確認、截止日）
+  const openings = readJson('openings.json', [])
+  const openIds = new Set(openings.map(o => o.id))
+  if (openIds.size !== openings.length) fail('openings.json 有重複的 id')
+  for (const o of openings) {
+    for (const k of ['id', 'company', 'title', 'url', 'category', 'why_zh', 'why_en', 'lastChecked']) if (!o[k]) fail(`openings.json ${o.id || '?'} 缺 ${k}`)
+    if (!['open', 'closed'].includes(o.status)) fail(`openings.json ${o.id} 的 status 要是 open 或 closed`)
+    if (!/^https?:\/\//.test(o.url)) fail(`openings.json ${o.id} 的網址不對`)
+  }
   const charts = readJson('report/charts.json', { charts: [] }).charts
   const findingIds = new Set(findings.map(f => f.id))
   for (const c of charts) for (const id of [c.finding, ...(c.also || [])]) if (!findingIds.has(id)) fail(`report/charts.json 的 ${c.id} 指到不存在的研究摘錄 ${id}`)
   const occIds = new Set(occupations.map(o => o.id))
+  for (const o of openings) if (o.related_emerging && !emerging.some(e => e.id === o.related_emerging)) fail(`openings.json ${o.id} 的 related_emerging「${o.related_emerging}」不在 emerging.json`)
   if (occIds.size !== occupations.length) fail('atlas/occupations.json 有重複的 id')
   for (const o of occupations) if (!/^[a-z0-9-]+$/.test(o.id)) fail(`職業 id 只能用小寫英文、數字、連字號：${o.id}`)
   for (const j of jobs) for (const g of j.growsFrom) if (!occIds.has(g)) fail(`jobs/${j.slug}.md 的 growsFrom「${g}」不在 atlas/occupations.json`)
@@ -116,6 +126,7 @@ export function buildContent() {
       for (const o of occupations) routes.push({ path: `${l.prefix}/atlas/${o.id}/`, locale: l.code, page: 'occupation', slug: o.id, alternates: alt(`/atlas/${o.id}/`) })
     }
     if (emerging.length) routes.push({ path: `${l.prefix}/emerging/`, locale: l.code, page: 'emerging', alternates: alt('/emerging/') })
+    if (openings.length) routes.push({ path: `${l.prefix}/openings/`, locale: l.code, page: 'openings', alternates: alt('/openings/') })
     if (hasReport) routes.push({ path: `${l.prefix}/report/`, locale: l.code, page: 'report', alternates: alt('/report/') })
   }
 
@@ -124,7 +135,7 @@ export function buildContent() {
     const file = path.join(OUT, name), next = JSON.stringify(obj, null, 2) + '\n'
     if (!fs.existsSync(file) || fs.readFileSync(file, 'utf8') !== next) fs.writeFileSync(file, next)
   }
-  write('content.json', { locales: LOCALES, ui, origin, jobs, map, occupations, emerging, findings, charts, report, built: new Date().toISOString().slice(0, 10) })
+  write('content.json', { locales: LOCALES, ui, origin, jobs, map, occupations, emerging, openings, findings, charts, report, built: new Date().toISOString().slice(0, 10) })
   write('routes.json', routes)
   return { jobs: jobs.length, occupations: occupations.length, emerging: emerging.length, findings: findings.length, routes: routes.length }
 }

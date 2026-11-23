@@ -7,6 +7,7 @@ import { OccupationPage } from './pages/OccupationPage'
 import { EmergingPage } from './pages/EmergingPage'
 import { ReportPage } from './pages/ReportPage'
 import { NotFound } from './pages/NotFound'
+import { OpeningsPage } from './pages/OpeningsPage'
 import { localeFromPath, resolveRoute, type LocaleCode, type Route } from './content'
 
 function Page({ route, l }: { route: Route | null; l: LocaleCode }) {
@@ -18,6 +19,7 @@ function Page({ route, l }: { route: Route | null; l: LocaleCode }) {
     case 'occupation': return <OccupationPage l={l} id={route.slug!} />
     case 'emerging': return <EmergingPage l={l} />
     case 'report': return <ReportPage l={l} />
+    case 'openings': return <OpeningsPage l={l} />
     default: return <Home l={l} />
   }
 }

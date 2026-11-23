@@ -3,7 +3,7 @@ import { BUILT, LOCALES, ROUTES, localePath, ui, type LocaleCode, type Route } f
 import { track } from '../analytics'
 import { FootnoteCard } from './FootnoteCard'
 
-const PAGES = ['home', 'atlas', 'emerging', 'future', 'report'] as const
+const PAGES = ['home', 'atlas', 'emerging', 'openings', 'future', 'report'] as const
 type PageKey = typeof PAGES[number]
 const pagePath = (p: PageKey) => (p === 'home' ? '/' : `/${p}/`)
 // 資料還沒進來的頁面（例如百種職業）先不出現在導覽

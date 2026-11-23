@@ -16,6 +16,7 @@ export function pageMeta(route: Route | null, l: LocaleCode) {
   if (route.page === 'future') return pg(u.pages.future.title, u.pages.future.lede)
   if (route.page === 'atlas') return pg(u.pages.atlas.title, u.pages.atlas.lede)
   if (route.page === 'emerging') return pg(u.pages.emerging.title, u.pages.emerging.lede)
+  if (route.page === 'openings') return pg(u.pages.openings.title, u.pages.openings.lede)
   if (route.page === 'report') return pg(REPORT[l]?.title ?? u.pages.report.title, REPORT[l]?.subtitle || u.pages.report.lede)
   if (route.page === 'occupation') {
     const o = OCCUPATIONS.find(x => x.id === route.slug)!

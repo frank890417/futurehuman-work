@@ -45,7 +45,8 @@
       "emerging": "正在出現",
       "future": "未來職業",
       "report": "分析報告",
-      "label": "主要頁面"
+      "label": "主要頁面",
+      "openings": "職缺版"
     },
     "theme": {
       "toggle": "切換深色與淺色"
@@ -129,6 +130,22 @@
         "findings": "研究摘錄",
         "caveat": "限制",
         "source": "出處"
+      },
+      "openings": {
+        "title": "職缺版",
+        "lede": "這些是真的、正在徵人的工作，而且在幾年前多半還不存在。每一筆都連到公司原始的徵才頁，並記下最後一次確認還開著的日期。職缺會關閉，看到截止的，我們會移到下面保留紀錄。",
+        "open": "徵才中",
+        "closed": "已截止",
+        "checked": "最後確認",
+        "posted": "刊登",
+        "salary": "薪資",
+        "view": "看原始職缺 ↗",
+        "related": "相關的新職業",
+        "all": "全部",
+        "closedOn": "截止於",
+        "firstSeen": "收錄",
+        "note": "職缺內容以公司原始頁面為準。本頁由 futurehuman.work 的職缺雷達定期檢查與更新。",
+        "count": "{n} 個職缺"
       }
     },
     "futureThemes": {
@@ -149,8 +166,10 @@
         "atlas": "種職業",
         "emerging": "個新職業",
         "future": "個未來職業",
-        "report": "筆研究摘錄"
-      }
+        "report": "筆研究摘錄",
+        "openings": "個職缺"
+      },
+      "openings": "真的在徵人、幾年前還不存在的工作，連到公司原始職缺"
     }
   },
   "en": {
@@ -199,7 +218,8 @@
       "emerging": "Emerging",
       "future": "Future jobs",
       "report": "Report",
-      "label": "Main pages"
+      "label": "Main pages",
+      "openings": "Openings"
     },
     "theme": {
       "toggle": "Toggle dark and light"
@@ -283,6 +303,22 @@
         "findings": "Findings",
         "caveat": "Caveat",
         "source": "Source"
+      },
+      "openings": {
+        "title": "Openings",
+        "lede": "Real jobs being hired for right now, most of which barely existed a few years ago. Each links to the company's original posting and records the last date we confirmed it was open. Postings close. When one does, we move it down and keep the record.",
+        "open": "Open",
+        "closed": "Closed",
+        "checked": "Last checked",
+        "posted": "Posted",
+        "salary": "Salary",
+        "view": "View the posting ↗",
+        "related": "Related emerging role",
+        "all": "All",
+        "closedOn": "Closed",
+        "firstSeen": "Added",
+        "note": "The company's original page is authoritative. This page is checked and updated regularly by the futurehuman.work job radar.",
+        "count": "{n} openings"
       }
     },
     "futureThemes": {
@@ -303,8 +339,10 @@
         "atlas": "jobs",
         "emerging": "new roles",
         "future": "future jobs",
-        "report": "findings"
-      }
+        "report": "findings",
+        "openings": "openings"
+      },
+      "openings": "Real jobs being hired for now that barely existed a few years ago, linked to each company's posting"
     }
   },
   "people": {

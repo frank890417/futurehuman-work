@@ -9,7 +9,7 @@ export interface Job {
   source: string | null; namePending: boolean; growsFrom: string[]
   i18n: Record<LocaleCode, { name: string; summary: string; day?: string; why?: string }>
 }
-export type PageName = 'home' | 'job' | 'future' | 'atlas' | 'occupation' | 'emerging' | 'report'
+export type PageName = 'home' | 'job' | 'future' | 'atlas' | 'occupation' | 'emerging' | 'report' | 'openings'
 export interface Route { path: string; locale: LocaleCode; page: PageName; slug?: string; alternates: Record<string, string> }
 export interface Evidence { title: string; url: string; year?: number; publisher?: string }
 export interface Occupation {
@@ -39,6 +39,11 @@ export interface Chart {
   marker?: L10n & { date: string }
   tiles?: (L10n & { value: string })[]
 }
+export interface Opening {
+  id: string; company: string; company_zh?: string; title: string; title_zh?: string; location?: string; category: string
+  url: string; status: 'open' | 'closed'; firstSeen?: string; lastChecked: string; closedOn?: string | null; posted?: string | null
+  salary?: string | null; why_zh: string; why_en: string; quote?: string | null; related_emerging?: string | null; region?: string | null
+}
 export type ReportBlock = { type: 'html'; html: string } | { type: 'widget'; name: string }
 export interface MapToday { id: string; 'zh-TW': string; en: string }
 export interface MapFuture {
@@ -56,6 +61,7 @@ export const MAP = content.map as { today: MapToday[]; future: MapFuture[]; link
 export const BUILT = content.built as string
 export const OCCUPATIONS = (content as unknown as { occupations: Occupation[] }).occupations
 export const EMERGING = (content as unknown as { emerging: Emerging[] }).emerging
+export const OPENINGS = (content as unknown as { openings: Opening[] }).openings
 export const FINDINGS = (content as unknown as { findings: Finding[] }).findings
 export const CHARTS = (content as unknown as { charts: Chart[] }).charts
 export interface ReportRef { n: number; ids: string[]; uses: number; title: string; publisher: string; year: number; url: string; locator?: string }

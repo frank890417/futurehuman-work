@@ -495,3 +495,22 @@ a.fn-ref:hover, a.fn-ref:focus { background: var(--accent); color: var(--paper);
 .em-links { margin-top: 4px !important; }
 .em-links .mini:first-child { margin-left: 0; }
 .notice { margin: 48px 0 0; padding-top: 16px; border-top: 1px solid var(--line); font-family: var(--sans); font-size: 12px; line-height: 1.7; color: var(--muted); max-width: 60em; }
+
+/* 職缺版 */
+.op-list { list-style: none; margin: 0 0 56px; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 16px; }
+.op { display: grid; align-content: start; gap: 8px; padding: 20px 22px; border: 1px solid var(--line); background: var(--paper); scroll-margin-top: 80px; }
+.op:target { border-color: var(--accent); }
+.op.closed { opacity: 0.6; }
+.op-top { display: flex; justify-content: space-between; align-items: center; gap: 10px; font-family: var(--sans); font-size: 13px; }
+.op-company { color: var(--accent); letter-spacing: 0.04em; }
+.op-status { font-family: var(--mono); font-size: 11px; padding: 2px 8px; border-radius: 999px; border: 1px solid currentColor; }
+.op-status.open { color: var(--lv-low); } .op-status.closed { color: var(--muted); }
+.op h3 { font-size: 19px; line-height: 1.45; margin: 0; }
+.op h3 a { text-decoration: none; } .op h3 a:hover { color: var(--accent); }
+.op-alt { margin: -4px 0 0; font-family: var(--sans); font-size: 13px; color: var(--muted); }
+.op-why { margin: 0; font-size: 15px; line-height: 1.8; }
+.op-quote { margin: 0; padding-left: 12px; border-left: 2px solid var(--line-2); font-family: var(--sans); font-size: 13px; font-style: italic; color: var(--muted); }
+.op-meta { display: grid; grid-template-columns: max-content 1fr; gap: 2px 12px; margin: 4px 0 0; font-family: var(--sans); font-size: 12.5px; color: var(--muted); }
+.op-meta dd { margin: 0; color: var(--ink); }
+.op-foot { display: flex; flex-wrap: wrap; gap: 6px 12px; align-items: center; margin: 4px 0 0; font-family: var(--sans); font-size: 13px; }
+.op-closed h2 { font-size: 20px; margin: 0 0 16px; }
