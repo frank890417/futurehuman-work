@@ -270,7 +270,7 @@ a { color: inherit; text-decoration-color: var(--accent); text-underline-offset:
   position: sticky; top: 0; z-index: 10;
   display: flex; align-items: center; gap: 24px; height: 56px;
   padding: 0 clamp(16px, 5vw, 64px);
-  background: var(--glass); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px);
+  background: var(--glass); -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px);
   border-bottom: 1px solid var(--line);
   font-family: var(--sans); font-size: 14px; letter-spacing: 0.04em;
 }
@@ -305,7 +305,7 @@ a { color: inherit; text-decoration-color: var(--accent); text-underline-offset:
 @media (max-width: 760px) {
   .topbar { gap: 14px; }
   .topnav { position: fixed; left: 0; right: 0; top: 56px; padding: 8px 16px; gap: 18px; background: var(--glass);
-    backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); border-bottom: 1px solid var(--line); }
+    -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); border-bottom: 1px solid var(--line); }
   .hero { min-height: calc(80vh - 56px); }
   .foot-grid { grid-template-columns: 1fr 1fr; }
   .foot-about { grid-column: 1 / -1; }
