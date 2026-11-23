@@ -39,4 +39,5 @@ wrangler.toml      Cloudflare 部署設定（只公開 site/）
 
 - Cloudflare Workers 靜態資源，Worker 名稱 `futurehuman-work`，網域 futurehuman.work 與 www（都寫在 `wrangler.toml`，部署時自動綁定）。
 - GitHub Actions 用 repo secrets `CLOUDFLARE_API_TOKEN`、`CLOUDFLARE_ACCOUNT_ID`，wrangler 版本釘在 workflow 裡。
+- 部署 token「futurehuman-work GitHub Actions deploy」（2026-11-23 建）只有兩項權限：帳號的 Workers Scripts 寫入、futurehuman.work 的 Workers Routes 寫入。要換掉時在 Cloudflare 後台撤銷再重建，更新 repo secret。
 - 網域：Cloudflare Registrar，2026-11-23 註冊，到 2027-11-23，自動續約開啟。
