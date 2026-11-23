@@ -69,10 +69,7 @@ export interface ReportRef { n: number; ids: string[]; uses: number; title: stri
 export const REPORT = (content as unknown as { report: Partial<Record<LocaleCode, { title: string; subtitle: string; blocks: ReportBlock[]; refs: ReportRef[] }>> }).report
 /** 依語系取 zh／en 欄位（資料檔用 _zh、_en 後綴） */
 export const pick = (o: object, field: string, l: LocaleCode) => String((o as Record<string, unknown>)[`${field}_${l === 'en' ? 'en' : 'zh'}`] ?? '')
-/** 職業的提出者：站上兩位作者或 AI 起草用 people 對照，外部投稿者用 credit 原樣顯示 */
-export const creditOf = (j: Job, l: LocaleCode) => (j.proposer ? PEOPLE[j.proposer]?.[l] : null) ?? j.credit ?? null
 export const occName = (o: Occupation, l: LocaleCode) => (l === 'en' ? o.en : o.zh)
-export const PEOPLE = content.ui.people as Record<string, Record<LocaleCode, string>>
 export const origin = (l: LocaleCode) => content.origin[l]
 export const ui = (l: LocaleCode): Ui => content.ui[l] as Ui
 export const locale = (l: LocaleCode) => LOCALES.find(x => x.code === l)!

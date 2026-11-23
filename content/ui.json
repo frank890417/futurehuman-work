@@ -12,11 +12,10 @@
     "langName": "中文",
     "switchTo": "English",
     "jobsTitle": "第一批職業（雛形）",
-    "jobsLede": "從那一晚的對談收進來的六個，名字和描述都還會改。",
+    "jobsLede": "名字和描述都還會改。",
     "proposedBy": "提出",
     "added": "收錄",
     "namePending": "名稱待確認",
-    "fromConversation": "來自 2026-11-23 對談",
     "backHome": "回首頁",
     "allJobs": "所有職業",
     "jobPageDescription": "futurehuman.work 收錄的未來職業：{name}。{summary}",
@@ -34,8 +33,7 @@
       "pathPlaceholder": "選擇職位……",
       "pathLeadsTo": "可能走向",
       "practice": "可以開始練",
-      "reset": "全部顯示",
-      "fromConversationShort": "對談"
+      "reset": "全部顯示"
     },
     "source": "出處",
     "mightComeFrom": "可能來自的工程職位",
@@ -116,9 +114,8 @@
       },
       "future": {
         "title": "未來職業",
-        "lede": "從對談長出來的，和推想出來的未來工作。前者是吳哲宇與 Jenny 提的，後者大多以研究為底，由 AI 起草、等兩人校訂。",
-        "fromConversation": "來自對談",
-        "drafts": "推想（AI 起草，待校訂）",
+        "lede": "照類別整理的未來工作。這些都是推想，部分內容由 AI 協助起草，持續校訂中。",
+        "note": "這是對未來工作的推想，部分內容由 AI 協助起草，持續校訂中。",
         "day": "一天在做什麼",
         "why": "為什麼還需要人",
         "growsFrom": "可能從這些職業長出來"
@@ -160,7 +157,7 @@
       "title": "繼續往下看",
       "atlas": "過去最常見的一百種職業，各自正在怎麼改變",
       "emerging": "AI 時代已經真的出現的工作，每一個都有出處",
-      "future": "對談裡的六個，以研究為底推想的三十個，加上 Jenny 和 Claude 想的五個",
+      "future": "照六個類別整理，人類還可能長出哪些新工作",
       "report": "公開研究怎麼說，對照這裡的一百種職業",
       "unit": {
         "atlas": "種職業",
@@ -185,11 +182,10 @@
     "langName": "English",
     "switchTo": "中文",
     "jobsTitle": "The first jobs (sketches)",
-    "jobsLede": "Six collected from that night's conversation. Names and descriptions will keep changing.",
+    "jobsLede": "Names and descriptions will keep changing.",
     "proposedBy": "Proposed by",
     "added": "Added",
     "namePending": "name pending",
-    "fromConversation": "From the conversation on 23 Nov 2026",
     "backHome": "Home",
     "allJobs": "All jobs",
     "jobPageDescription": "A future job collected by futurehuman.work: {name}. {summary}",
@@ -207,8 +203,7 @@
       "pathPlaceholder": "Choose a role…",
       "pathLeadsTo": "Might lead to",
       "practice": "Start practising",
-      "reset": "Show all",
-      "fromConversationShort": "conversation"
+      "reset": "Show all"
     },
     "source": "Source",
     "mightComeFrom": "Might grow out of",
@@ -289,9 +284,8 @@
       },
       "future": {
         "title": "Future jobs",
-        "lede": "Future jobs that grew out of the conversation, and others imagined since. The first were proposed by Che-Yu Wu and Jenny. Most of the rest draw on the research, and all of them were drafted with AI and await revision.",
-        "fromConversation": "From the conversation",
-        "drafts": "Speculations (drafted with AI, pending revision)",
+        "lede": "Future jobs, sorted by theme. All of them are imagined, parts were drafted with AI, and they are still being revised.",
+        "note": "This is an imagined future job. Parts were drafted with AI, and it is still being revised.",
         "day": "A day in the job",
         "why": "Why people are still needed",
         "growsFrom": "Might grow out of"
@@ -333,7 +327,7 @@
       "title": "Keep exploring",
       "atlas": "How the hundred most common jobs of the past are each changing",
       "emerging": "Jobs the AI era has already created, each with sources",
-      "future": "Six from the conversation, thirty imagined from the research, and five from Jenny and Claude",
+      "future": "Sorted into six themes: the new work people might grow into",
       "report": "What published research says, set against the hundred jobs here",
       "unit": {
         "atlas": "jobs",

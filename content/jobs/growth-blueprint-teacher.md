@@ -1,5 +1,6 @@
 ---
 order: 4
+theme: learning
 proposer: cheyu
 added: 2026-11-23
 growsFrom: ["primary-school-teacher", "secondary-school-teacher", "preschool-teacher"]

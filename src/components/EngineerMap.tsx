@@ -97,7 +97,7 @@ export function EngineerMap({ l }: { l: LocaleCode }) {
               <li key={f.id}>
                 <button type="button" data-node={`future:${f.id}`} className={cls('future', f.id)}
                   aria-pressed={sel?.side === 'future' && sel.id === f.id} onClick={() => pick('future', f.id)}>
-                  {f[l].name}{f.fromConversation && <span className="tag">{u.fromConversationShort}</span>}
+                  {f[l].name}
                 </button>
               </li>
             ))}

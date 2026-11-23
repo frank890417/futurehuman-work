@@ -1,4 +1,4 @@
-import { creditOf, localePath, ui, type Job, type LocaleCode } from '../content'
+import { localePath, ui, type Job, type LocaleCode } from '../content'
 
 export function JobCard({ job, l }: { job: Job; l: LocaleCode }) {
   const u = ui(l), t = job.i18n[l]
@@ -9,7 +9,7 @@ export function JobCard({ job, l }: { job: Job; l: LocaleCode }) {
         {job.namePending && <span className="tbd">{u.namePending}</span>}
       </h3>
       <p>{t.summary}</p>
-      {creditOf(job, l) && <p className="who">{u.proposedBy}：{creditOf(job, l)}</p>}
+      {job.credit && <p className="who">{u.proposedBy}：{job.credit}</p>}
     </li>
   )
 }
