@@ -1,6 +1,6 @@
 # CLAUDE.md：給在這個 repo 工作的 Claude
 
-這個 repo 由兩個人共用：哲宇（`frank890417`）和 Jenny（`bugnimusic`）。你可能是其中任何一個人的 Claude。先讀 `README.md`（專案在做什麼、內容放哪、架構）。
+這個 repo 由兩個人共用：哲宇（`frank890417`）和 Jenny（`bugnimusic`）。你可能是其中任何一個人的 Claude。先讀 `README.md`（專案在做什麼、內容放哪、架構），再讀 `ROADMAP.md`（終極目標、現在在哪一階段、下一步做什麼）。
 
 ## 最重要的一條
 
