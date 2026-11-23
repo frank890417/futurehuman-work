@@ -1,0 +1,33 @@
+{
+  "name": "futurehuman-work",
+  "private": true,
+  "version": "0.2.0",
+  "type": "module",
+  "description": "futurehuman.work：未來世界的人類職業（吳哲宇 × Jenny）",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "scripts": {
+    "dev": "vite",
+    "content": "node scripts/build-content.mjs",
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "build": "npm run content && npm run typecheck && vite build && vite build --ssr src/entry-server.tsx --outDir .ssr && node scripts/prerender.mjs && node scripts/verify-dist.mjs",
+    "preview": "wrangler dev",
+    "deploy": "npm run build && wrangler deploy"
+  },
+  "dependencies": {
+    "react": "19.3.0",
+    "react-dom": "19.3.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "6.1.2",
+    "gray-matter": "4.0.3",
+    "marked": "18.2.1",
+    "typescript": "~6.0.3",
+    "vite": "8.3.4",
+    "wrangler": "4.166.0"
+  }
+}

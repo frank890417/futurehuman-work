@@ -1,4 +1,4 @@
-# Cloudflare Workers 靜態網站設定。只公開 site/ 資料夾，repo 其他檔案（README、docs）不會上線。
+# Cloudflare Workers 靜態資源設定。只公開 dist/（npm run build 的產物），repo 其他檔案不會上線。
 name = "futurehuman-work"
 compatibility_date = "2026-11-23"
 
@@ -9,4 +9,7 @@ routes = [
 ]
 
 [assets]
-directory = "./site"
+directory = "./dist"
+# 找不到的網址回最近的 404.html（/en/ 底下回英文版），狀態碼 404
+not_found_handling = "404-page"
+html_handling = "auto-trailing-slash"

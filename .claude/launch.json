@@ -3,9 +3,15 @@
   "configurations": [
     {
       "name": "site",
-      "runtimeExecutable": "python3",
-      "runtimeArgs": ["-m", "http.server", "8737", "--directory", "site"],
+      "runtimeExecutable": "npx",
+      "runtimeArgs": ["vite", "--port", "8737", "--strictPort"],
       "port": 8737
+    },
+    {
+      "name": "dist",
+      "runtimeExecutable": "npx",
+      "runtimeArgs": ["wrangler", "dev", "--port", "8738"],
+      "port": 8738
     }
   ]
 }

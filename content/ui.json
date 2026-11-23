@@ -1,0 +1,96 @@
+{
+  "zh-TW": {
+    "siteName": "futurehuman.work",
+    "siteTitle": "未來世界的人類職業",
+    "siteDescription": "吳哲宇與 Jenny 的藝術嘗試：AI 接手大部分工作之後，人類還會長出哪些新的、有趣的工作。",
+    "heroTitleLines": [
+      "未來世界的",
+      "人類職業"
+    ],
+    "heroLede": "AI 與機器接手大部分工作之後，人類還會長出哪些新的、有趣的工作。",
+    "byline": "吳哲宇 × Jenny　·　2026 年 11 月起",
+    "langName": "中文",
+    "switchTo": "English",
+    "jobsTitle": "第一批職業（雛形）",
+    "jobsLede": "從那一晚的對談收進來的六個，名字和描述都還會改。",
+    "proposedBy": "提出",
+    "added": "收錄",
+    "namePending": "名稱待確認",
+    "fromConversation": "來自 2026-11-23 對談",
+    "backHome": "回首頁",
+    "allJobs": "所有職業",
+    "jobPageDescription": "futurehuman.work 收錄的未來職業：{name}。{summary}",
+    "footer": "futurehuman.work　·　吳哲宇 × Jenny 的藝術嘗試　·　持續更新中",
+    "privacy": "本站使用 Google Analytics 了解網站的瀏覽情況。",
+    "notFoundTitle": "找不到這一頁",
+    "notFoundBody": "這個未來還沒長出來。",
+    "map": {
+      "eyebrow": "實驗",
+      "title": "工程師的未來圖譜",
+      "lede": "今天的工程職位，可能各自走向哪些未來的工作。點左邊或右邊任何一個看看。這是推測，不是預測，名稱都是暫定，由 AI 協助起草，等兩人校訂。",
+      "today": "今天",
+      "future": "未來",
+      "pathTitle": "你的路徑",
+      "pathPrompt": "選一個你現在的職位",
+      "pathPlaceholder": "選擇職位……",
+      "pathLeadsTo": "可能走向",
+      "practice": "可以開始練",
+      "reset": "全部顯示",
+      "fromConversationShort": "對談"
+    },
+    "source": "出處",
+    "mightComeFrom": "可能來自的工程職位"
+  },
+  "en": {
+    "siteName": "futurehuman.work",
+    "siteTitle": "Human Jobs of the Future",
+    "siteDescription": "An art experiment by Che-Yu Wu and Jenny: once AI takes over most work, what new and interesting jobs will humans still grow into?",
+    "heroTitleLines": [
+      "Human jobs",
+      "of the future"
+    ],
+    "heroLede": "Once AI and machines take over most work, what new and interesting jobs will humans still grow into?",
+    "byline": "Che-Yu Wu × Jenny　·　since November 2026",
+    "langName": "English",
+    "switchTo": "中文",
+    "jobsTitle": "The first jobs (sketches)",
+    "jobsLede": "Six collected from that night's conversation. Names and descriptions will keep changing.",
+    "proposedBy": "Proposed by",
+    "added": "Added",
+    "namePending": "name pending",
+    "fromConversation": "From the conversation on 23 Nov 2026",
+    "backHome": "Home",
+    "allJobs": "All jobs",
+    "jobPageDescription": "A future job collected by futurehuman.work: {name}. {summary}",
+    "footer": "futurehuman.work　·　an art experiment by Che-Yu Wu × Jenny　·　always in progress",
+    "privacy": "This site uses Google Analytics to understand how it is visited.",
+    "notFoundTitle": "Page not found",
+    "notFoundBody": "This future hasn't grown yet.",
+    "map": {
+      "eyebrow": "Experiment",
+      "title": "A future map for engineers",
+      "lede": "Where today's engineering roles might each be heading. Tap anything on the left or right. This is speculation, not prediction. Every name is provisional, drafted with an AI and waiting for the two of us to revise.",
+      "today": "Today",
+      "future": "Future",
+      "pathTitle": "Your path",
+      "pathPrompt": "Pick the role you have now",
+      "pathPlaceholder": "Choose a role…",
+      "pathLeadsTo": "Might lead to",
+      "practice": "Start practising",
+      "reset": "Show all",
+      "fromConversationShort": "conversation"
+    },
+    "source": "Source",
+    "mightComeFrom": "Might grow out of"
+  },
+  "people": {
+    "cheyu": {
+      "zh-TW": "吳哲宇",
+      "en": "Che-Yu Wu"
+    },
+    "jenny": {
+      "zh-TW": "Jenny",
+      "en": "Jenny"
+    }
+  }
+}

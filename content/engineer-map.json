@@ -1,0 +1,91 @@
+{
+  "_說明": "工程師的未來圖譜（實驗）。today＝今天的職位，future＝推測的未來工作，links 每一筆是「今天的 id」到「未來的 id」。fromConversation＝來自 2026-11-23 對談，jobSlug＝對應 content/jobs 的檔名。改名或加一個，照同樣格式。",
+  "today": [
+    { "id": "fe", "zh-TW": "前端工程師", "en": "Frontend engineer" },
+    { "id": "be", "zh-TW": "後端工程師", "en": "Backend engineer" },
+    { "id": "mobile", "zh-TW": "行動 App 工程師", "en": "Mobile engineer" },
+    { "id": "qa", "zh-TW": "測試工程師", "en": "QA engineer" },
+    { "id": "sre", "zh-TW": "維運工程師", "en": "DevOps & SRE" },
+    { "id": "data", "zh-TW": "資料工程師", "en": "Data engineer" },
+    { "id": "ml", "zh-TW": "機器學習工程師", "en": "ML engineer" },
+    { "id": "embedded", "zh-TW": "嵌入式與韌體工程師", "en": "Embedded & firmware engineer" },
+    { "id": "sec", "zh-TW": "資安工程師", "en": "Security engineer" },
+    { "id": "creative", "zh-TW": "創意程式設計師", "en": "Creative coder" },
+    { "id": "writer", "zh-TW": "技術寫作者", "en": "Technical writer" },
+    { "id": "pm", "zh-TW": "技術產品經理", "en": "Technical product manager" }
+  ],
+  "future": [
+    {
+      "id": "intent",
+      "zh-TW": { "name": "意圖架構師", "note": "把「想要什麼」寫成機器讀得懂、人也看得懂的規格，交給一群 AI 去實作。", "practice": "把需求寫清楚、拆成可驗收的小塊" },
+      "en": { "name": "Intent architect", "note": "Writes what is wanted as a spec that machines can execute and people can still read, then hands it to a team of AIs.", "practice": "Writing requirements clearly and splitting them into checkable pieces" }
+    },
+    {
+      "id": "orchestra",
+      "zh-TW": { "name": "代理編排師", "note": "管理一整隊 AI 代理：分工、設權限、看它們有沒有越界。", "practice": "設計權限與分工，讀得懂機器的工作紀錄" },
+      "en": { "name": "Agent orchestrator", "note": "Runs a whole crew of AI agents: divides the work, sets permissions, watches for overreach.", "practice": "Designing permissions and division of labour, reading machine work logs" }
+    },
+    {
+      "id": "verifier",
+      "zh-TW": { "name": "驗證工程師", "note": "AI 寫得越快，越需要有人證明它寫對了：設計測試、讀證據、簽名負責。", "practice": "設計測試，養成先找反例的習慣" },
+      "en": { "name": "Verification engineer", "note": "The faster AI writes, the more someone has to prove it is right: designing tests, reading evidence, signing off.", "practice": "Designing tests and looking for counterexamples first" }
+    },
+    {
+      "id": "implant",
+      "fromConversation": true,
+      "jobSlug": "ai-hardware-implanter",
+      "zh-TW": { "name": "AI 硬體植入師", "note": "把物理世界的硬體接上 AI，讓 AI 能夠操作它。", "practice": "電子、感測器與馬達，把它們接上程式" },
+      "en": { "name": "AI hardware implanter", "note": "Connects physical hardware to AI so that AI can operate it.", "practice": "Electronics, sensors and motors, and wiring them to code" }
+    },
+    {
+      "id": "robotlead",
+      "fromConversation": true,
+      "jobSlug": "robot-class-leader",
+      "zh-TW": { "name": "機器人班長", "note": "在一群機器人裡當小老師，教它們人類比較細節的東西。", "practice": "示範與回饋：把手感拆成機器學得會的步驟" },
+      "en": { "name": "Robot class leader", "note": "A small teacher among robots, teaching them the finer human things.", "practice": "Demonstration and feedback: breaking a knack into steps a machine can learn" }
+    },
+    {
+      "id": "gardener",
+      "zh-TW": { "name": "資料園丁", "note": "照顧一座知識庫或語料，決定什麼該留下、怎麼被引用。", "practice": "整理、標註與查證來源" },
+      "en": { "name": "Data gardener", "note": "Tends a knowledge base or corpus, deciding what stays and how it is cited.", "practice": "Organising, annotating and checking sources" }
+    },
+    {
+      "id": "choreo",
+      "zh-TW": { "name": "人機互動編舞", "note": "設計人和 AI、機器在同一個空間裡怎麼一起動。", "practice": "身體、空間與即時互動" },
+      "en": { "name": "Human–machine choreographer", "note": "Designs how people, AI and machines move together in the same space.", "practice": "Bodies, space and real-time interaction" }
+    },
+    {
+      "id": "archaeo",
+      "zh-TW": { "name": "系統考古學家", "note": "讀懂老系統，替 AI 翻譯那些沒有文件的決定。", "practice": "讀別人的程式碼，問「當初為什麼這樣寫」" },
+      "en": { "name": "Systems archaeologist", "note": "Reads old systems and translates their undocumented decisions for AI.", "practice": "Reading other people's code and asking why it was written that way" }
+    },
+    {
+      "id": "bd",
+      "fromConversation": true,
+      "jobSlug": "tech-bd",
+      "zh-TW": { "name": "科技 BD", "note": "幫還不知道科技能怎麼用的人，升級生活與工作。", "practice": "聽懂別人的工作，再用一句話講清楚技術" },
+      "en": { "name": "Tech BD", "note": "Helps people who don't yet know what technology could do for them upgrade their life and work.", "practice": "Understanding other people's work and explaining technology in one sentence" }
+    },
+    {
+      "id": "bridge",
+      "fromConversation": true,
+      "jobSlug": "cross-field-connector",
+      "zh-TW": { "name": "跨領域架接師", "note": "把不同領域接起來，長出還不存在的新領域。", "practice": "在兩個領域都待得夠久，找到能互相翻譯的詞" },
+      "en": { "name": "Cross-field connector", "note": "Joins different fields until a field that doesn't exist yet begins to grow.", "practice": "Staying long enough in two fields to find words that translate between them" }
+    }
+  ],
+  "links": [
+    ["fe", "intent"], ["fe", "choreo"],
+    ["be", "intent"], ["be", "orchestra"], ["be", "archaeo"],
+    ["mobile", "choreo"], ["mobile", "bd"],
+    ["qa", "verifier"], ["qa", "robotlead"],
+    ["sre", "orchestra"], ["sre", "archaeo"],
+    ["data", "gardener"], ["data", "bridge"],
+    ["ml", "implant"], ["ml", "robotlead"],
+    ["embedded", "implant"],
+    ["sec", "verifier"],
+    ["creative", "choreo"], ["creative", "bridge"],
+    ["writer", "gardener"],
+    ["pm", "intent"], ["pm", "bd"], ["pm", "bridge"]
+  ]
+}

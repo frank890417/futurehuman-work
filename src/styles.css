@@ -1,0 +1,246 @@
+:root {
+  --paper: #f4f1ea;
+  --ink: #1d1b18;
+  --muted: #6b655c;
+  --line: #d8d1c4;
+  --accent: #c2410c;
+  --serif: "Noto Serif TC", "Songti TC", "Source Han Serif TC", "PMingLiU", serif;
+  --sans: "Noto Sans TC", "PingFang TC", "Heiti TC", "Microsoft JhengHei", system-ui, sans-serif;
+}
+
+* { box-sizing: border-box; }
+
+html { -webkit-text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--serif);
+  font-size: 18px;
+  line-height: 1.95;
+  letter-spacing: 0.02em;
+}
+
+.hero {
+  position: relative;
+  min-height: 88vh;
+  display: flex;
+  align-items: flex-end;
+  overflow: hidden;
+  border-bottom: 1px solid var(--line);
+}
+
+#field {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.hero-text {
+  position: relative;
+  padding: 0 clamp(24px, 7vw, 96px) clamp(48px, 9vh, 96px);
+  max-width: 900px;
+}
+
+.eyebrow {
+  font-family: var(--sans);
+  font-size: 14px;
+  letter-spacing: 0.18em;
+  text-transform: lowercase;
+  color: var(--accent);
+  margin: 0 0 12px;
+}
+
+h1 {
+  font-size: clamp(44px, 8vw, 96px);
+  line-height: 1.15;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  margin: 0 0 24px;
+}
+
+.lede {
+  font-size: clamp(18px, 2.2vw, 22px);
+  max-width: 32em;
+  margin: 0 0 16px;
+}
+
+.byline {
+  font-family: var(--sans);
+  font-size: 14px;
+  color: var(--muted);
+  margin: 0;
+}
+
+main {
+  padding: 0 clamp(24px, 7vw, 96px);
+}
+
+.essay {
+  max-width: 34em;
+  margin: 96px auto;
+}
+
+h2 {
+  font-size: 28px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  margin: 0 0 40px;
+}
+
+.essay p { margin: 0 0 1.6em; text-align: justify; }
+
+.essay .note,
+.section-lede,
+.who {
+  font-family: var(--sans);
+  font-size: 14px;
+  color: var(--muted);
+}
+
+.jobs {
+  max-width: 1080px;
+  margin: 0 auto 120px;
+  padding-top: 72px;
+  border-top: 1px solid var(--line);
+}
+
+.section-lede { margin: -24px 0 40px; }
+
+.job-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 1px;
+  background: var(--line);
+  border: 1px solid var(--line);
+}
+
+.job {
+  background: var(--paper);
+  padding: 28px 28px 24px;
+  counter-increment: job;
+}
+
+.job::before {
+  content: counter(job, decimal-leading-zero);
+  font-family: var(--sans);
+  font-size: 13px;
+  color: var(--accent);
+  letter-spacing: 0.1em;
+}
+
+.job h3 {
+  font-size: 22px;
+  font-weight: 600;
+  margin: 8px 0 12px;
+  line-height: 1.5;
+}
+
+.job p { margin: 0 0 12px; font-size: 16px; line-height: 1.85; }
+
+.tbd {
+  font-family: var(--sans);
+  font-size: 12px;
+  font-weight: 400;
+  color: var(--muted);
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  padding: 1px 8px;
+  margin-left: 8px;
+  vertical-align: middle;
+}
+
+footer {
+  font-family: var(--sans);
+  font-size: 13px;
+  color: var(--muted);
+  text-align: center;
+  padding: 40px 24px 56px;
+  border-top: 1px solid var(--line);
+}
+
+@media (max-width: 600px) {
+  body { font-size: 17px; }
+  .essay { margin: 64px auto; }
+  .essay p { text-align: left; }
+}
+
+/* ── React 版新增 ─────────────────────────────── */
+
+.field { position: absolute; inset: 0; width: 100%; height: 100%; }
+
+.topbar {
+  position: absolute; top: 0; left: 0; right: 0; z-index: 2;
+  display: flex; justify-content: space-between; align-items: center;
+  padding: 20px clamp(24px, 7vw, 96px);
+  font-family: var(--sans); font-size: 14px; letter-spacing: 0.08em;
+}
+.topbar a { color: var(--ink); text-decoration: none; }
+.topbar .lang { border: 1px solid var(--line); border-radius: 999px; padding: 4px 14px; background: rgba(244,241,234,0.8); }
+.topbar .lang:hover { border-color: var(--accent); color: var(--accent); }
+
+a { color: inherit; text-decoration-color: var(--accent); text-underline-offset: 3px; }
+.job h3 a { text-decoration: none; }
+.job h3 a:hover { color: var(--accent); }
+
+.footer .privacy { margin-top: 6px; font-size: 12px; }
+
+/* 工程師的未來圖譜 */
+.map { max-width: 1080px; margin: 0 auto 120px; padding-top: 72px; border-top: 1px solid var(--line); }
+.map .eyebrow { margin-bottom: 8px; }
+.map h2 { margin-bottom: 40px; }
+.map .section-lede { max-width: 42em; }
+
+.map-path { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin: 0 0 32px; font-family: var(--sans); font-size: 15px; }
+.map-path select { font: inherit; padding: 6px 10px; border: 1px solid var(--line); border-radius: 6px; background: #fbf9f4; color: var(--ink); }
+.map-reset { font: inherit; font-size: 13px; padding: 5px 12px; border: 1px solid var(--line); border-radius: 999px; background: none; color: var(--muted); cursor: pointer; }
+
+.map-board { position: relative; display: grid; grid-template-columns: 1fr 1fr; column-gap: clamp(56px, 18vw, 260px); }
+.map-lines { position: absolute; inset: 0; pointer-events: none; overflow: visible; }
+.map-lines path { fill: none; stroke: rgba(29,27,24,0.16); stroke-width: 1; transition: stroke 0.25s, opacity 0.25s; }
+.map-lines path.dim { opacity: 0.25; }
+.map-lines path.on { stroke: var(--accent); stroke-width: 1.6; stroke-dasharray: 4 6; animation: flow 1.2s linear infinite; }
+@keyframes flow { to { stroke-dashoffset: -20; } }
+
+.map-col h3 { font-family: var(--sans); font-size: 13px; font-weight: 400; letter-spacing: 0.18em; color: var(--accent); margin: 0 0 12px; }
+.map-col ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
+.map-col.future { text-align: left; }
+.node {
+  font: inherit; font-size: 16px; line-height: 1.5; text-align: left; cursor: pointer;
+  width: 100%; padding: 7px 12px; border: 1px solid var(--line); border-radius: 8px;
+  background: var(--paper); color: var(--ink); transition: opacity 0.2s, border-color 0.2s, background 0.2s;
+}
+.node:hover { border-color: var(--ink); }
+.node.dim { opacity: 0.35; }
+.node.on { border-color: var(--accent); }
+.node.picked { background: var(--ink); color: var(--paper); border-color: var(--ink); }
+.node .tag { font-family: var(--sans); font-size: 11px; margin-left: 8px; padding: 0 6px; border-radius: 999px; border: 1px solid currentColor; opacity: 0.6; vertical-align: 2px; }
+
+.map-detail { min-height: 120px; margin-top: 32px; padding: 24px 28px; border: 1px solid var(--line); background: #fbf9f4; }
+.map-detail:empty { display: none; }
+.map-detail h3 { font-size: 20px; margin: 0 0 8px; }
+.map-detail p { margin: 0 0 8px; font-size: 16px; }
+.map-detail ul { list-style: none; margin: 8px 0 0; padding: 0; display: grid; gap: 14px; }
+.map-detail li { display: grid; gap: 2px; font-size: 16px; line-height: 1.7; }
+.map-detail .practice { font-family: var(--sans); font-size: 14px; color: var(--muted); }
+
+/* 職業單頁 */
+.job-page { max-width: 34em; margin: 0 auto; padding: 140px 0 120px; min-height: 70vh; }
+.job-page h1 { font-size: clamp(36px, 6vw, 56px); }
+.crumbs { font-family: var(--sans); font-size: 14px; color: var(--muted); }
+.job-summary { font-size: 20px; }
+.job-meta { display: grid; grid-template-columns: max-content 1fr; gap: 6px 20px; font-family: var(--sans); font-size: 14px; margin: 32px 0; }
+.job-meta dt { color: var(--muted); }
+.job-meta dd { margin: 0; }
+.job-practice { font-size: 16px; border-left: 2px solid var(--accent); padding-left: 16px; }
+
+@media (max-width: 600px) {
+  .map-board { column-gap: 36px; }
+  .node { font-size: 14px; padding: 6px 8px; }
+  .node .tag { display: none; }
+}
