@@ -573,3 +573,28 @@ a.evo-node:hover { border-color: var(--accent); color: var(--accent); }
 .tree-node.off text { opacity: 0.12; } .tree-node.off circle { opacity: 0.2; }
 .tree-node:hover text, .tree-node.focus text { opacity: 1; font-weight: 700; }
 .tree.has-focus .tree-node:not(.off) text { opacity: 1; }
+.tree-toggle { display: none; }
+.tree-list { margin: 48px 0 0; }
+.tree-list-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 32px 40px; margin-top: 20px; font-family: var(--sans); }
+.tlist-group h3 { font-size: 14px; font-weight: 500; margin: 0 0 10px; padding-bottom: 6px; border-bottom: 1px solid var(--line); }
+.tlist-group h3 b { font-family: var(--mono); color: var(--accent); margin-right: 8px; }
+.tlist-group ul { list-style: none; margin: 0; padding: 0; }
+.tlist-group li { padding: 7px 0; border-bottom: 1px solid var(--line); font-size: 14px; line-height: 1.55; }
+.tlist-old { color: var(--ink); text-decoration: none; font-weight: 500; margin-right: 10px; }
+.tlist-old::before { content: ""; display: inline-block; width: 7px; height: 7px; border-radius: 50%; margin-right: 7px; vertical-align: 1px; background: var(--lv-minimal); }
+.tlist-old.k-high::before { background: var(--lv-high); } .tlist-old.k-medium::before { background: var(--lv-medium); } .tlist-old.k-low::before { background: var(--lv-low); }
+.tlist-kids { display: inline; }
+.tlist-kid { display: inline-block; margin: 2px 8px 2px 0; font-size: 13px; text-decoration: none; color: var(--lv-low); }
+.tlist-kid.k-future, .tlist-kid.k-conversation { color: var(--accent); }
+.tlist-kid.k-conversation { font-weight: 700; }
+.tlist-old:hover, .tlist-kid:hover { text-decoration: underline; }
+.tlist-none { font-size: 12.5px; color: var(--muted); }
+@media (max-width: 760px) {
+  .tree-page .tree-scroll { display: none; }
+  .tree-page.show-circle .tree-scroll { display: block; }
+  .tree-page:not(.show-circle) .tl-groups { display: none; }
+  .tree-toggle { display: inline-block; font: inherit; font-family: var(--sans); font-size: 14px; padding: 10px 16px; margin: 4px 0 8px; border: 1px solid var(--line-2); border-radius: 999px; background: none; color: var(--ink); cursor: pointer; }
+  .tree-list { margin-top: 24px; }
+  .tlist-group li { padding: 9px 0; }
+  .tlist-kid { padding: 3px 0; }
+}
