@@ -2,6 +2,7 @@ import type { ReactNode } from 'react'
 import { BUILT, LOCALES, ROUTES, localePath, ui, type LocaleCode, type Route } from '../content'
 import { track } from '../analytics'
 import { FootnoteCard } from './FootnoteCard'
+import { Mark, Wordmark } from './Mark'
 
 const PAGES = ['home', 'tree', 'atlas', 'emerging', 'future', 'openings', 'report'] as const
 type PageKey = typeof PAGES[number]
@@ -14,6 +15,7 @@ function toggleTheme() {
   const next = el.dataset.theme === 'light' ? 'dark' : 'light'
   el.dataset.theme = next
   try { localStorage.setItem('fh-theme', next) } catch { /* 隱私模式存不了就算了 */ }
+  document.querySelector('meta[name="theme-color"]')?.setAttribute('content', next === 'light' ? '#eff3f1' : '#0e1312')
   window.dispatchEvent(new Event('themechange'))
   track('switch_theme', { widget: 'theme', job: next })
 }
@@ -26,7 +28,7 @@ export function Layout({ l, route, children }: { l: LocaleCode; route: Route | n
   return (
     <>
       <header className="topbar">
-        <a className="brand" href={localePath(l, '/')}>futurehuman.work</a>
+        <a className="brand" href={localePath(l, '/')} aria-label="futurehuman.work"><Mark /><Wordmark /></a>
         <nav className="topnav" aria-label={u.nav.label}>
           {live.filter(p => p !== 'home').map(p => (
             <a key={p} href={localePath(l, pagePath(p))} aria-current={current === p ? 'page' : undefined}>{u.nav[p]}</a>

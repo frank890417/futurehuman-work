@@ -38,7 +38,7 @@ export function buildHead(route: Route | null, l: LocaleCode): string {
     `<meta property="og:description" content="${esc(description)}" />`,
     `<meta property="og:locale" content="${loc.ogLocale}" />`,
     `<meta name="twitter:card" content="summary" />`,
-    `<meta name="theme-color" content="#f4f1ea" />`,
+    `<meta name="theme-color" content="#0e1312" />`,
   ]
   if (!route) {
     tags.push(`<meta name="robots" content="noindex" />`)

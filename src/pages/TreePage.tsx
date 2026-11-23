@@ -92,7 +92,7 @@ export function TreePage({ l }: { l: LocaleCode }) {
     fut: l === 'en' ? 'Future jobs' : '未來職業',
     conv: l === 'en' ? 'From the conversation' : '來自對談',
     list: l === 'en' ? 'The tree as a list' : '清單版',
-    listNote: l === 'en' ? 'Each past job, then what it grows into: emerging roles in green, future jobs in orange. Jobs with nothing listed have no recorded path yet.' : '每一個過去的職業，後面接著它長出來的工作：青綠是已經在出現的新職業，橘色是未來職業。後面是空的，表示還沒有收錄去向。',
+    listNote: l === 'en' ? 'Each past job, then what it grows into: emerging roles in grey, future jobs in green. Jobs with nothing listed have no recorded path yet.' : '每一個過去的職業，後面接著它長出來的工作：灰色字是竄起職業，綠色字是未來職業。後面是空的，表示還沒有收錄去向。',
     show: l === 'en' ? 'Show the circle' : '看圓形圖',
     hide: l === 'en' ? 'Hide the circle' : '收起圓形圖',
     none: l === 'en' ? 'no path recorded yet' : '還沒有收錄去向',
@@ -120,10 +120,6 @@ export function TreePage({ l }: { l: LocaleCode }) {
       {/* 圓形圖只給看得到的人用滑鼠探索；螢幕閱讀器與鍵盤走下面的清單版（同一份資料） */}
       <div className="tree-scroll" aria-hidden="true">
         <svg className={`tree${lit ? ' has-focus' : ''}`} viewBox="-720 -560 1440 1120">
-          <defs>
-            <radialGradient id="tree-glow"><stop offset="0" stopColor="var(--accent)" stopOpacity="0.12" /><stop offset="1" stopColor="var(--accent)" stopOpacity="0" /></radialGradient>
-          </defs>
-          <circle r={R - 40} fill="url(#tree-glow)" />
           <circle r={R} className="tree-ring" />
           <text className="tree-side" x={-R - 10} y={-R + 10} textAnchor="end">{t.past}</text>
           <text className="tree-side" x={R + 10} y={-R + 10}>{t.future}</text>
