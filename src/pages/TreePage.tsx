@@ -86,8 +86,8 @@ export function TreePage({ l }: { l: LocaleCode }) {
       ? 'On the left, the hundred most common jobs of the past, in their nine occupational groups. On the right, the roles already emerging and the future jobs they might grow into. Each curve is a line of descent. Hover over any name to light up its ancestors and descendants. Click to hold it, click again to let go.'
       : '左半圈是過去最常見的一百種職業，依九個職業大類排列。右半圈是已經在出現的新職業，和它們可能長成的未來工作。每一條曲線都是一條血緣。滑過任何一個名字，它的祖先和後代會亮起來，點一下固定，再點一下放開。',
     past: l === 'en' ? 'The past · 100 jobs' : '過去・一百種職業',
-    future: l === 'en' ? 'Emerging and future' : '正在出現・未來',
-    emerging: l === 'en' ? 'Already emerging' : '已經在出現',
+    future: l === 'en' ? 'Emerging and future' : '竄起・未來',
+    emerging: l === 'en' ? 'Already emerging' : '竄起職業',
     fut: l === 'en' ? 'Future jobs' : '未來職業',
     conv: l === 'en' ? 'From the conversation' : '來自對談',
     count: l === 'en' ? `${OCCUPATIONS.length} jobs · ${EMERGING.length} emerging · ${JOBS.length} future · ${edges.length} lines of descent` : `${OCCUPATIONS.length} 種職業・${EMERGING.length} 個新職業・${JOBS.length} 個未來職業・${edges.length} 條血緣`,

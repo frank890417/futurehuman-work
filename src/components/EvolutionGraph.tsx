@@ -62,7 +62,7 @@ const T = (l: LocaleCode) => ({
   title: l === 'en' ? 'Evolution map' : '演化圖譜',
   today: l === 'en' ? 'This job' : '這份工作',
   from: l === 'en' ? 'Grows out of' : '從這些職業長出來',
-  emerging: l === 'en' ? 'Already emerging' : '已經在出現',
+  emerging: l === 'en' ? 'Already emerging' : '竄起職業',
   future: l === 'en' ? 'Might grow into' : '可能長成',
   kin: l === 'en' ? 'Relatives in the same group' : '同大類的親戚',
   siblings: l === 'en' ? 'Siblings from the same roots' : '同源的其他未來職業',

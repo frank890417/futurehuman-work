@@ -40,7 +40,7 @@
     "nav": {
       "home": "首頁",
       "atlas": "百種職業",
-      "emerging": "正在出現",
+      "emerging": "竄起職業",
       "future": "未來職業",
       "report": "分析報告",
       "label": "主要頁面",
@@ -107,7 +107,7 @@
         "iloNotice": "曝露程度改作自國際勞工組織《Generative AI and Jobs: A Refined Global Index of Occupational Exposure》（ILO Working Paper 140，2025，CC BY 4.0），我們把原本的等級換算成四級並另寫了說明。This is an adaptation of a copyrighted work of the International Labour Organization (ILO). This adaptation has not been prepared, reviewed or endorsed by the ILO and should not be considered an official ILO adaptation. The ILO disclaims all responsibility for its content and accuracy. Responsibility rests solely with the author(s) of the adaptation."
       },
       "emerging": {
-        "title": "正在出現的職業",
+        "title": "竄起職業",
         "lede": "2022 年之後真的出現在徵才、企業公告與勞動市場報告裡的工作。每一個都附出處。",
         "since": "約從",
         "from": "多半從這些人轉來",

@@ -51,7 +51,7 @@ Bilingual (Traditional Chinese at /, English at /en/). Research entries cite the
 ## Pages
 - [Home / 首頁](${SITE}/): origin essay, engineer future map experiment, first jobs
 - [100 jobs / 百種職業](${SITE}/atlas/): ${occupations.length} common occupations with generative-AI exposure and what is changing
-- [Emerging / 正在出現](${SITE}/emerging/): ${emerging.length} jobs the AI era has already created, with sources
+- [Emerging / 竄起職業](${SITE}/emerging/): ${emerging.length} jobs the AI era has already created, with sources
 - [Future jobs / 未來職業](${SITE}/future/): ${jobs.length} future jobs
 - [Report / 分析報告](${SITE}/report/): analysis of how work is changing, ${findings.length} sourced findings
 - English versions: prefix any path with /en
