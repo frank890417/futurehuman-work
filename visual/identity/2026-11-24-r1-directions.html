@@ -1,0 +1,577 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>futurehuman.work 識別 R1</title>
+<!-- 字體試聽用 Google Fonts CSS（全部 OFL）。定案後才下載字體檔轉外框。 -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&family=Geist+Mono:wght@400;500&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans+Condensed:wght@400;600&family=Instrument+Sans:wdth,wght@75..100,400..700&family=LXGW+WenKai+TC:wght@400;700&family=Martian+Mono:wdth,wght@75..112.5,100..800&family=Noto+Sans+TC:wght@300;400;500;700;900&family=Noto+Serif+TC:wght@400;600;700&family=Source+Serif+4:wght@400;600&display=swap">
+<style>
+:root {
+  --chrome: #1b1b1c; --chrome-2: #232325; --chrome-ink: #e6e6e3; --chrome-mute: #a2a29e; --chrome-rule: #343437;
+  --ui: "Noto Sans TC", system-ui, sans-serif; --ui-mono: "Geist Mono", ui-monospace, monospace;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--chrome); color: var(--chrome-ink); font: 15px/1.75 var(--ui); }
+a { color: inherit; }
+.wrap { max-width: 1440px; margin: 0 auto; padding: 0 clamp(16px, 3vw, 40px); }
+
+/* 頁首 */
+.top { padding: 48px 0 32px; border-bottom: 1px solid var(--chrome-rule); }
+.top .kicker { font: 500 12px/1 var(--ui-mono); letter-spacing: .08em; color: var(--chrome-mute); margin: 0 0 14px; }
+.top h1 { font: 500 clamp(26px, 3.4vw, 40px)/1.25 var(--ui); margin: 0 0 14px; letter-spacing: .02em; }
+.top p { margin: 0 0 8px; max-width: 62em; color: var(--chrome-mute); }
+.top p strong { color: var(--chrome-ink); font-weight: 500; }
+.toc { display: flex; flex-wrap: wrap; gap: 8px 20px; margin: 20px 0 0; padding: 0; list-style: none; font-size: 14px; }
+.toc a { text-decoration: none; border-bottom: 1px solid var(--chrome-rule); }
+.toc b { font-family: var(--ui-mono); font-weight: 500; margin-right: 6px; }
+
+/* 推薦與現況 */
+.box { margin: 32px 0; padding: 24px clamp(16px, 2.4vw, 28px); border: 1px solid var(--chrome-rule); background: var(--chrome-2); }
+.box h2 { font: 500 18px/1.4 var(--ui); margin: 0 0 12px; letter-spacing: .04em; }
+.box p, .box li { color: var(--chrome-mute); max-width: 64em; }
+.box p strong, .box li strong { color: var(--chrome-ink); font-weight: 500; }
+.box ol, .box ul { padding-left: 1.4em; margin: 8px 0 0; }
+.box li { margin-bottom: 6px; }
+.now-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 16px; margin-top: 16px; }
+.now-panel { padding: 14px; border: 1px solid var(--chrome-rule); }
+.now-panel h3 { font: 500 12px/1 var(--ui-mono); letter-spacing: .06em; color: var(--chrome-mute); margin: 0 0 10px; }
+.chips { display: flex; flex-wrap: wrap; gap: 4px; }
+.chips span { display: grid; gap: 2px; width: 62px; font: 10.5px/1.3 var(--ui-mono); }
+.chips i { display: block; height: 28px; border: 1px solid rgba(128,128,128,.35); }
+
+/* 方向 */
+.dir { padding: 56px 0 24px; border-top: 1px solid var(--chrome-rule); }
+.dir-head { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr); gap: 16px 48px; margin-bottom: 28px; }
+.dir-title { display: flex; align-items: baseline; gap: 14px; margin: 0 0 10px; }
+.dir-title b { font: 500 15px/1 var(--ui-mono); color: var(--chrome-mute); }
+.dir-title h2 { font: 500 clamp(28px, 3vw, 38px)/1.2 var(--ui); margin: 0; letter-spacing: .06em; }
+.idea { font-size: 17px; line-height: 1.7; margin: 0 0 12px; color: var(--chrome-ink); }
+.audit { font: 12.5px/1.6 var(--ui-mono); color: var(--chrome-mute); margin: 8px 0 0; }
+.audit .ok { color: #9fd3a8; } .audit .ng { color: #ff9a8a; }
+.dir-head dl { margin: 0; display: grid; gap: 10px; }
+.dir-head dt { font: 500 12px/1 var(--ui-mono); letter-spacing: .06em; color: var(--chrome-mute); margin-bottom: 2px; }
+.dir-head dd { margin: 0; color: #cfcfcb; }
+.pair { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 12px; }
+.pair.one { grid-template-columns: minmax(0, 1fr); max-width: 760px; }
+@media (max-width: 980px) { .dir-head, .pair { grid-template-columns: minmax(0, 1fr); } }
+.panel, .dir-head > * { min-width: 0; }
+.top p, .idea, dd { overflow-wrap: anywhere; }
+
+/* 樣張面板：每個方向的 token 都寫在面板自己身上 */
+.panel { container-type: inline-size; background: var(--surface); color: var(--ink-1); border: 1px solid var(--chrome-rule); overflow: hidden; }
+.panel .mode { display: flex; justify-content: space-between; padding: 8px 14px; font: 11px/1.4 var(--ui-mono); color: var(--ink-3); border-bottom: 1px solid var(--rule); background: var(--surface-2); }
+.blk { padding: 22px clamp(14px, 4cqi, 26px); border-bottom: 1px solid var(--rule); }
+.blk:last-child { border-bottom: 0; }
+.lbl { font: 500 10.5px/1 var(--ui-mono); letter-spacing: .08em; color: var(--ink-3); margin: 0 0 14px; text-transform: uppercase; }
+.lbl em { font-style: normal; text-transform: none; letter-spacing: 0; }
+
+/* 頁首樣張 */
+.mock { position: relative; min-height: 300px; overflow: hidden; border-bottom: 1px solid var(--rule); }
+.mock .bg { position: absolute; inset: 0; width: 100%; height: 100%; }
+.bar { position: relative; display: flex; align-items: center; gap: 14px; padding: 10px clamp(14px, 4cqi, 26px); border-bottom: 1px solid var(--rule); background: color-mix(in srgb, var(--surface) 82%, transparent); font-size: 12px; white-space: nowrap; overflow: hidden; }
+.bar .wm-s { display: inline-flex; align-items: center; gap: 7px; color: var(--ink-1); }
+.bar nav { display: flex; gap: 12px; color: var(--ink-2); overflow: hidden; }
+.bar nav span:first-child { color: var(--ink-1); }
+.hero { position: relative; padding: 30px clamp(14px, 4cqi, 26px) 26px; max-width: 32em; }
+.hero .eb { margin: 0 0 8px; font-size: 12px; color: var(--brand-text, var(--brand)); }
+.hero h3 { margin: 0 0 10px; font-size: clamp(30px, 8cqi, 46px); line-height: 1.2; }
+.hero p { margin: 0 0 10px; font-size: 14px; line-height: 1.8; color: var(--ink-2); }
+.hero .count { font-size: 11.5px; color: var(--ink-3); margin: 0; }
+
+/* 標準字 */
+.wm { font-size: clamp(30px, 9.4cqi, 60px); line-height: 1.1; margin: 0 0 8px; white-space: nowrap; color: var(--ink-1); }
+.wm-zh { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 16px; margin-top: 18px; }
+.wm-zh .zh { font-size: clamp(22px, 6cqi, 36px); line-height: 1.2; color: var(--ink-1); }
+.ph { display: inline-block; font: 500 10.5px/1.3 var(--ui-mono); color: var(--ink-2); border: 1px dashed var(--ink-3); padding: 3px 7px; white-space: nowrap; }
+.lockup { display: flex; align-items: center; gap: 12px; margin-top: 18px; }
+.lockup .wm { font-size: clamp(18px, 5cqi, 26px); margin: 0; }
+
+/* 標誌尺寸 */
+.marks { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 22px; }
+.marks figure { margin: 0; display: grid; gap: 6px; justify-items: start; font: 10.5px/1 var(--ui-mono); color: var(--ink-3); }
+.marks canvas.px { image-rendering: pixelated; width: 64px; height: 64px; border: 1px dashed var(--rule-2); }
+.tab { display: inline-flex; align-items: center; gap: 6px; padding: 5px 10px 5px 8px; background: var(--surface-2); border: 1px solid var(--rule); font: 11px/1 var(--ui); color: var(--ink-2); }
+
+/* 色票 */
+.sw { display: grid; grid-template-columns: repeat(auto-fill, minmax(86px, 1fr)); gap: 6px; }
+.sw div { font: 10px/1.35 var(--ui-mono); color: var(--ink-2); }
+.sw i { display: block; height: 34px; margin-bottom: 4px; border: 1px solid var(--rule); }
+.sw b { display: block; font-weight: 500; color: var(--ink-1); font-family: var(--ui); font-size: 11px; }
+.ramp { display: grid; grid-template-columns: repeat(4, 1fr) .9fr; margin-top: 12px; border: 1px solid var(--rule); }
+.ramp span { padding: 8px 8px 6px; font: 11px/1.3 var(--ui); }
+.ramp span small { display: block; font: 10px/1.3 var(--ui-mono); opacity: .85; }
+.ramp .nd { background-image: repeating-linear-gradient(-45deg, transparent 0 4px, var(--rule-2) 4px 5px); color: var(--ink-2); }
+.kinds { display: flex; flex-wrap: wrap; gap: 6px 16px; margin-top: 12px; font-size: 12px; color: var(--ink-2); }
+.kinds span { display: inline-flex; align-items: center; gap: 6px; }
+
+/* 字體 */
+.type { display: grid; gap: 12px; }
+.type .t-h { font-size: clamp(24px, 6.4cqi, 34px); line-height: 1.25; margin: 0; }
+.type .t-b { font-size: 15.5px; line-height: 1.9; margin: 0; }
+.type .t-eh { font-size: 20px; line-height: 1.3; margin: 0; }
+.type .t-eb { font-size: 14.5px; line-height: 1.65; margin: 0; color: var(--ink-2); }
+.type .t-m { font-size: 12.5px; color: var(--ink-2); margin: 0; }
+.credits { margin: 6px 0 0; padding: 0; list-style: none; display: grid; gap: 2px; font: 10.5px/1.5 var(--ui-mono); color: var(--ink-3); }
+
+/* 職業卡 */
+.card { position: relative; }
+.card .k { font-size: 11.5px; color: var(--ink-2); margin: 0 0 6px; }
+.card h4 { margin: 0; font-size: 24px; line-height: 1.3; }
+.card .en { margin: 2px 0 10px; font-size: 13px; color: var(--ink-2); }
+.card p.s { margin: 0 0 14px; font-size: 15px; line-height: 1.85; }
+.par { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; font-size: 13px; }
+.par li { display: flex; align-items: center; gap: 8px; }
+.par .isco { font-size: 11px; color: var(--ink-3); }
+.lvl { display: inline-block; padding: 2px 7px; font-size: 11px; line-height: 1.4; }
+
+.still * { animation: none !important; transition: none !important; }
+
+/* ── A 血緣 ─────────────────────── */
+.dA { --f-zh-h: "Noto Sans TC"; --f-zh-b: "Noto Sans TC"; --f-en: "Instrument Sans"; --f-mono: "Geist Mono"; font-family: "Instrument Sans", "Noto Sans TC", sans-serif; }
+.dA .wm { font-family: "Instrument Sans", sans-serif; font-weight: 500; letter-spacing: -.02em; }
+.dA .wm .dot { display: inline-block; width: .2em; height: .2em; border-radius: 50%; background: var(--brand); margin: 0 .05em; vertical-align: .02em; }
+.dA .wm .w { font-weight: 400; }
+.dA .zh { font-family: "Noto Sans TC"; font-weight: 300; letter-spacing: .08em; }
+.dA .hero h3 { font-family: "Noto Sans TC"; font-weight: 300; letter-spacing: .06em; }
+.dA .hero p { font-family: "Noto Sans TC"; }
+.dA .hero .count, .dA .bar nav, .dA .lbl { font-family: "Geist Mono", "Noto Sans TC", monospace; }
+.dA .hero .eb { font-family: "Geist Mono", monospace; }
+.dA .t-h { font-family: "Noto Sans TC"; font-weight: 300; letter-spacing: .06em; }
+.dA .t-b { font-family: "Noto Sans TC"; font-weight: 400; }
+.dA .t-eh { font-family: "Instrument Sans"; font-weight: 500; letter-spacing: -.01em; }
+.dA .t-eb { font-family: "Instrument Sans"; }
+.dA .t-m { font-family: "Geist Mono"; }
+.dA .card h4 { font-family: "Noto Sans TC"; font-weight: 500; }
+.dA .card .en { font-family: "Instrument Sans"; }
+.dA .card .k { font-family: "Geist Mono", "Noto Sans TC"; color: var(--brand-text); }
+.dA .card p.s { font-family: "Noto Sans TC"; }
+.dA .par .isco { font-family: "Geist Mono"; }
+.dA .card .fork { position: absolute; right: 0; top: 0; width: 70px; height: 70px; }
+.dA .tree-curve { stroke-dasharray: 1; stroke-dashoffset: 1; animation: draw 2.6s cubic-bezier(.3,.6,.2,1) forwards; }
+@keyframes draw { to { stroke-dashoffset: 0; } }
+.still .dA .tree-curve { stroke-dashoffset: 0; }
+.dA .hero { max-width: 52cqi; }
+@container (max-width: 520px) { .dA .hero { max-width: none; } .dA svg.bg { opacity: .3; } }
+.dB .hero { padding-top: 112px; }
+.dA .hero p { max-width: 24em; }
+
+/* ── B 五線 ─────────────────────── */
+.dB { font-family: "Noto Serif TC", serif; }
+.dB .wm { font-family: "Martian Mono", monospace; font-weight: 400; font-stretch: 87.5%; letter-spacing: -.02em; padding: .12em 0; background:
+  linear-gradient(var(--rule-2), var(--rule-2)) 0 22% / 100% 1px no-repeat,
+  linear-gradient(var(--rule-2), var(--rule-2)) 0 38% / 100% 1px no-repeat,
+  linear-gradient(var(--rule-2), var(--rule-2)) 0 54% / 100% 1px no-repeat,
+  linear-gradient(var(--rule-2), var(--rule-2)) 0 70% / 100% 1px no-repeat,
+  repeating-linear-gradient(90deg, var(--rule-2) 0 4px, transparent 4px 8px) 0 86% / 100% 1px no-repeat; }
+.dB .wm .note { display: inline-block; width: .5em; height: .36em; border-radius: 50%; background: var(--ink-1); transform: rotate(-22deg); margin: 0 .02em; vertical-align: .04em; }
+.dB .zh { font-family: "Noto Serif TC"; font-weight: 600; letter-spacing: .1em; }
+.dB .bar, .dB .lbl, .dB .hero .count, .dB .hero .eb { font-family: "Martian Mono", "Noto Sans TC", monospace; font-stretch: 87.5%; }
+.dB .bar nav { font-family: "Noto Sans TC"; }
+.dB .hero h3 { font-family: "Noto Serif TC"; font-weight: 600; letter-spacing: .06em; }
+.dB .t-h { font-family: "Noto Serif TC"; font-weight: 600; letter-spacing: .06em; }
+.dB .t-b { font-family: "Noto Serif TC"; }
+.dB .t-eh { font-family: "Source Serif 4"; font-weight: 600; }
+.dB .t-eb { font-family: "Source Serif 4"; }
+.dB .t-m { font-family: "Martian Mono"; font-stretch: 87.5%; }
+.dB .card h4 { font-family: "Noto Serif TC"; font-weight: 600; }
+.dB .card .en { font-family: "Source Serif 4"; font-style: italic; }
+.dB .card .k { font-family: "Martian Mono", "Noto Sans TC"; font-stretch: 87.5%; }
+.dB .hl { background: var(--ink-1); color: var(--surface); padding: 0 .25em; }
+
+/* ── C 干擾 ─────────────────────── */
+.dC { font-family: "Noto Sans TC", sans-serif; }
+.dC .wm { font-family: "Archivo", sans-serif; font-weight: 800; font-stretch: 112%; letter-spacing: -.035em; }
+.dC .gl { position: relative; display: inline-block; }
+.dC .gl .g0 { clip-path: inset(0 0 44% 0); }
+.dC .gl .g1 { position: absolute; left: 0; top: 0; clip-path: inset(56% 0 0 0); transform: translateX(.07em); }
+.dC .gl .g2 { position: absolute; left: 0; top: 0; color: var(--signal); clip-path: inset(54.5% 0 44% 0); transform: translateX(-.04em); }
+.dC .zh { font-family: "Noto Sans TC"; font-weight: 900; letter-spacing: .02em; }
+.dC .bar, .dC .lbl, .dC .hero .count { font-family: "Archivo", "Noto Sans TC"; font-stretch: 100%; }
+.dC .hero .eb { font-family: "Archivo"; font-weight: 700; font-stretch: 112%; letter-spacing: .02em; color: var(--ink-1); }
+.dC .hero h3 { font-family: "Noto Sans TC"; font-weight: 900; letter-spacing: .01em; }
+.dC .hero { text-shadow: 0 0 18px var(--surface); }
+.dC .t-h { font-family: "Noto Sans TC"; font-weight: 900; }
+.dC .t-b { font-family: "Noto Sans TC"; }
+.dC .t-eh { font-family: "Archivo"; font-weight: 800; font-stretch: 112%; letter-spacing: -.02em; }
+.dC .t-eb { font-family: "Archivo"; font-stretch: 100%; }
+.dC .t-m { font-family: "Archivo"; font-stretch: 75%; letter-spacing: .04em; }
+.dC .card h4 { font-family: "Noto Sans TC"; font-weight: 900; }
+.dC .card .en { font-family: "Archivo"; font-weight: 700; font-stretch: 112%; }
+.dC .card .k { font-family: "Archivo"; font-stretch: 75%; letter-spacing: .06em; }
+.dC .sig { color: var(--signal); }
+
+/* ── D 工作單 ─────────────────────── */
+.dD { font-family: "LXGW WenKai TC", serif; }
+.dD .wm { font-family: "IBM Plex Mono", monospace; font-weight: 500; letter-spacing: -.03em; }
+.dD .wm .hand { font-family: "LXGW WenKai TC"; font-weight: 700; letter-spacing: 0; padding: 0 .1em; margin-left: .04em; background: var(--brand); color: var(--ink-on-brand); }
+.dD .zh { font-family: "LXGW WenKai TC"; font-weight: 700; letter-spacing: .06em; }
+.dD .bar, .dD .lbl, .dD .hero .count, .dD .hero .eb { font-family: "IBM Plex Mono", "Noto Sans TC", monospace; }
+.dD .bar nav { font-family: "IBM Plex Sans Condensed", "Noto Sans TC"; }
+.dD .hero h3 { font-family: "LXGW WenKai TC"; font-weight: 700; letter-spacing: .04em; }
+.dD .hero p { font-family: "LXGW WenKai TC"; }
+.dD .t-h { font-family: "LXGW WenKai TC"; font-weight: 700; }
+.dD .t-b { font-family: "LXGW WenKai TC"; }
+.dD .t-eh { font-family: "IBM Plex Sans Condensed"; font-weight: 600; }
+.dD .t-eb { font-family: "IBM Plex Sans Condensed"; }
+.dD .t-m { font-family: "IBM Plex Mono"; }
+.dD .hlt { background: var(--brand); color: var(--ink-on-brand); padding: 0 .15em; }
+.dD .form { display: grid; grid-template-columns: 7.2em 1fr; border: 1px solid var(--rule-2); }
+.dD .form > * { padding: 8px 10px; border-bottom: 1px solid var(--rule); margin: 0; }
+.dD .form > :nth-last-child(-n+2) { border-bottom: 0; }
+.dD .form dt { font: 10.5px/1.6 "IBM Plex Mono", "Noto Sans TC"; color: var(--ink-3); border-right: 1px solid var(--rule); letter-spacing: .02em; }
+.dD .form dd { font-family: "LXGW WenKai TC"; font-size: 15px; line-height: 1.7; }
+.dD .holes { display: inline-flex; gap: 3px; vertical-align: 1px; margin-right: 6px; }
+.dD .holes i { width: 8px; height: 8px; border-radius: 50%; border: 1.3px solid var(--ink-3); }
+.dD .holes i.on { background: var(--ink-1); border-color: var(--ink-1); }
+.dD .stamp { position: absolute; right: 4px; top: -6px; transform: rotate(-8deg); border: 2px solid var(--signal); color: var(--signal); padding: 2px 8px; font: 700 15px/1.2 "LXGW WenKai TC"; letter-spacing: .2em; opacity: .92; }
+.dD .card h4 { font-family: "LXGW WenKai TC"; font-weight: 700; }
+
+.foot { padding: 40px 0 64px; border-top: 1px solid var(--chrome-rule); color: var(--chrome-mute); font-size: 13.5px; }
+.foot h2 { font: 500 16px/1.4 var(--ui); color: var(--chrome-ink); margin: 0 0 10px; }
+.foot ul { padding-left: 1.2em; margin: 0 0 20px; }
+.foot code, .box code { font: 12.5px var(--ui-mono); color: var(--chrome-ink); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <p class="kicker">futurehuman.work · visual/identity · R1 · 2026-11-24</p>
+    <h1>識別系統第一輪：四個方向</h1>
+    <p>哲宇 2026-11-24 寫下的終極目標：「我的終極目標，就是讓更多人類在這裡看到未來的工作與人類生活的樣貌。」（ROADMAP.md）網站現在的樣子（暖近黑底、橘色、明體）跟很多 AI 網站分不開，這一輪找它自己的樣子。</p>
+    <p>每個方向都從網站自己的東西長出來，<strong>左邊深色、右邊淺色</strong>，內容一樣：頁首樣張、標準字、標誌 64／32／16 px、色票與角色、字體搭配、一張職業卡。字都是即時排版的試聽版，選定之後才轉外框。</p>
+    <p>網址參數：<code>?still</code> 動畫直接畫完成狀態，<code>?only=A</code> 只看一個方向，<code>?theme=dark</code> 只看一個模式。</p>
+    <ul class="toc" id="toc"></ul>
+  </header>
+
+  <section class="box" id="pick">
+    <h2>首選：A 血緣（決定留給哲宇和 Jenny）</h2>
+    <ol>
+      <li><strong>標誌從資料長出來。</strong>族譜是網站目前最有自己樣子的一張圖，標誌就是那個圈的縮小版：一個過去分出兩個未來。看過族譜的人會認得標誌，ROADMAP 第二階段「每一個舊職業都有去向」也是同一張圖。</li>
+      <li><strong>顏色各做一件事。</strong>現況的橘色同時是品牌、曝露最高、未來職業、正在消失。A 把它拆開：綠給品牌與未來職業，藍灰四階只給曝露程度，琥珀一頁一處。</li>
+      <li><strong>Jenny 的紅色 glitch 留在首頁線條場。</strong>A 不把它收進色票，它保持是一個會發生的事件，不變成到處都有的顏色。</li>
+    </ol>
+    <p>次選是 D 工作單：人味最重，跟 Jenny 2026-11-23 說希望讀者帶走的那句話語氣最近。如果覺得 A 偏冷，R2 可以把 D 的欄位與手寫楷書放進 A 的職業單頁，做 2 到 3 種比例。C 是最好認的一個，但最接近「黑底配單一螢光色」。</p>
+  </section>
+
+  <section class="box" id="now">
+    <h2>現況（src/styles.css 宣告值，跑過 tokens-audit）</h2>
+    <ul>
+      <li><strong>橘色身兼四職。</strong><code>--accent</code> 與 <code>--lv-high</code> 是同一個 #f07a3c，又拿來標未來職業節點、正在消失。青綠 #6fa59a 同時是曝露低、竄起職業、正在成長、職缺開放中。</li>
+      <li><strong>曝露程度是四個色相。</strong>藍灰、青綠、金、橘，色相跨 163 到 171 度，明度沒有照順序排，兩個模式的序列驗收都 FAIL。</li>
+      <li><strong>白字放在曝露色上。</strong><code>.badge</code> 寫死 #fff，深色模式四階都不到 4.5:1（最低 2.20:1），淺色模式「中」3.64:1。</li>
+      <li><strong>字體沒有真的載入。</strong>建置結果裡沒有任何 <code>@font-face</code> 或 Google Fonts。Mac 上看到的是系統的宋體與 Menlo，Windows 會是新細明體。</li>
+      <li><strong>其他寫死的值。</strong>favicon 寫死淺色模式的 #c2410c，<code>theme-color</code> 寫死淺色紙色 #f4f1ea（預設卻是深色），族譜頁中心有一層橘色放射光暈，沒有 og:image。</li>
+    </ul>
+    <div class="now-grid" id="nowGrid"></div>
+  </section>
+
+  <div id="dirs"></div>
+
+  <footer class="foot">
+    <h2>字體與授權（全部 SIL Open Font License 1.1，可轉外框做標誌）</h2>
+    <ul>
+      <li>Instrument Sans（Instrument，2023）、Geist Mono（Vercel，2024）、Noto Sans TC 與 Noto Serif TC（Google 與 Adobe 思源）</li>
+      <li>Martian Mono（Evil Martians，2022）、Source Serif 4（Adobe，Frank Grießhammer）</li>
+      <li>Archivo（Omnibus-Type，寬度軸 62 到 125）</li>
+      <li>霞鶩文楷 TC（LXGW WenKai TC，落霞孤鶩，以 Klee One 為基礎）、IBM Plex Mono 與 IBM Plex Sans Condensed（IBM，Mike Abbink 與 Bold Monday）</li>
+    </ul>
+    <p>授權檔都在 google/fonts 的 <code>ofl/&lt;family&gt;/OFL.txt</code>（2026-11-24 逐一確認回應 200）。這頁從 Google Fonts 載入只是試聽，選定之後把字體檔與 OFL.txt 一起放進 <code>visual/identity/fonts/</code>。</p>
+    <h2>檔案</h2>
+    <ul>
+      <li>色票來源 <code>visual/identity/r1/palettes.mjs</code>，驗收 <code>node visual/identity/r1/audit.mjs</code>（寫出 <code>tokens-r1-A…D.json</code>）</li>
+      <li>這頁由 <code>node visual/identity/r1/build.mjs</code> 從 <code>r1/page.tmpl.html</code> 產生</li>
+      <li>現況清點與色彩驗收：<code>visual/identity/README.md</code>、<code>tokens-current.json</code></li>
+    </ul>
+    <h2>下一步</h2>
+    <p>兩個人挑一個（或說哪兩個接近）→ R2 合成或深化 → 字體試鏡（同字高、同處理）→ 轉外框、逐對調字距 → 16 px 凍結版與應用測試 → 規範手冊。</p>
+  </footer>
+</div>
+
+<script>
+const DIRS = {"A":{"name":"血緣","dark":{"surface":"#0e1312","surface-2":"#151c1a","ink-1":"#e3ebe7","ink-2":"#a5b4ad","ink-3":"#84948d","rule":"#26302d","rule-2":"#3b4844","brand":"#5cc8a6","signal":"#f0b64a","ramp":["#4b5b76","#6a82a8","#8ea6d2","#bccdf2"],"ramp-text":["#e3ebe7","#0e1312","#0e1312","#0e1312"],"nodata":"#2a3330"},"light":{"surface":"#eff3f1","surface-2":"#ffffff","ink-1":"#13201d","ink-2":"#47574f","ink-3":"#5f6e68","rule":"#d2dbd7","rule-2":"#aebbb6","brand":"#0d7258","signal":"#a86400","ramp":["#9aabcc","#7389b8","#50689c","#2c416f"],"ramp-text":["#13201d","#13201d","#ffffff","#ffffff"],"nodata":"#dde3e0"}},"B":{"name":"五線","dark":{"surface":"#111213","surface-2":"#18191b","ink-1":"#ececea","ink-2":"#acadaa","ink-3":"#8a8b8d","rule":"#2a2b2e","rule-2":"#45474b","brand":"#ececea","signal":"#ececea","ramp":["#33478a","#4561bd","#6f8cec","#aabeff"],"ramp-text":["#ececea","#ffffff","#111213","#111213"],"nodata":"#26272a"},"light":{"surface":"#f5f5f3","surface-2":"#ffffff","ink-1":"#111213","ink-2":"#4b4c4f","ink-3":"#646569","rule":"#dcdcd8","rule-2":"#b4b4b0","brand":"#111213","signal":"#111213","ramp":["#97aae6","#6f87d9","#4561bd","#1f3586"],"ramp-text":["#111213","#111213","#ffffff","#ffffff"],"nodata":"#e4e4e1"}},"C":{"name":"干擾","dark":{"surface":"#0c0c0d","surface-2":"#141415","ink-1":"#f1f1ef","ink-2":"#a9a9a6","ink-3":"#878785","rule":"#252526","rule-2":"#3d3d3f","brand":"#f1f1ef","signal":"#ff2438","ramp":["#4a4947","#6a6865","#94918d","#c9c5c0"],"ramp-text":["#f1f1ef","#f1f1ef","#0c0c0d","#0c0c0d"],"nodata":"#1c1c1d"},"light":{"surface":"#f3f3f1","surface-2":"#ffffff","ink-1":"#0c0c0d","ink-2":"#4a4a48","ink-3":"#636361","rule":"#dadad7","rule-2":"#b2b2ae","brand":"#0c0c0d","signal":"#e81030","ramp":["#aeaaa5","#8a8682","#65615d","#3a3734"],"ramp-text":["#0c0c0d","#0c0c0d","#ffffff","#ffffff"],"nodata":"#e6e6e3"}},"D":{"name":"工作單","dark":{"surface":"#12151b","surface-2":"#1a1e26","ink-1":"#e8ebf1","ink-2":"#a9b0bd","ink-3":"#8a92a1","rule":"#2a303b","rule-2":"#434b59","brand":"#f2dd48","signal":"#ff2438","ramp":["#464d74","#5f689c","#838dc8","#b9c1f2"],"ramp-text":["#e8ebf1","#ffffff","#12151b","#12151b"],"nodata":"#22262f"},"light":{"surface":"#e6ebf0","surface-2":"#f4f6f9","ink-1":"#18202e","ink-2":"#465063","ink-3":"#5a6476","rule":"#c9d1db","rule-2":"#a5afbd","brand":"#f2dd48","signal":"#e81030","ramp":["#9aa2d2","#646db0","#454f96","#262e6c"],"ramp-text":["#18202e","#ffffff","#ffffff","#ffffff"],"nodata":"#d6dce4"}}}
+const AUDIT = {"A":{"code":0,"pass":36,"fails":0,"warns":0,"failLines":[]},"B":{"code":0,"pass":30,"fails":0,"warns":0,"failLines":[]},"C":{"code":0,"pass":32,"fails":0,"warns":0,"failLines":[]},"D":{"code":0,"pass":34,"fails":0,"warns":0,"failLines":[]}}
+
+const Q = new URLSearchParams(location.search)
+const STILL = Q.has('still'), ONLY = Q.get('only'), THEME = Q.get('theme')
+if (STILL) document.documentElement.classList.add('still')
+
+// 固定種子，每次畫出來一樣
+function rng(seed) { let a = seed >>> 0; return () => { a |= 0; a = a + 0x6D2B79F5 | 0; let t = Math.imul(a ^ a >>> 15, 1 | a); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296 } }
+const LV = ['極低', '低', '中', '高']
+const NAV = ['族譜', '百種職業', '竄起職業', '未來職業', '職缺版', '分析報告']
+const PARENTS = [['音樂人', '2652', 0], ['攝影師', '3431', 1], ['平面設計師', '2166', 2]]
+const CARD = {
+  zh: '瑕疵保留師', en: 'Flaw keeper',
+  s: '在 AI 自動修音、修圖之前先聽過看過，標出哪些走音、破音和手抖不能修掉。',
+  es: 'Listens and looks before AI auto-tunes or retouches anything, marking which off notes, cracked voices and shaky hands must stay.',
+}
+const LEDE = '左半圈是過去最常見的一百種職業，右半圈是已經在出現的新職業，和它們可能長成的未來工作。每一條曲線都是一條血緣。'
+const COUNT = '100 種職業・37 個竄起職業・41 個未來職業・180 條血緣'
+const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]))
+
+// ── 標誌（顏色直接寫進 SVG，才能畫進 16 px 的 canvas） ──
+const MARK = {
+  A(p, small) {
+    const w = small ? 5 : 2.6, ring = small ? 4 : 1.6, r = small ? 5.5 : 4.2
+    const L = [-24, 0], R1 = [20.8, -12], R2 = [20.8, 12]
+    const c = (a, b) => `M${a[0] + 32},${a[1] + 32} C${a[0] * .2 + 32},${a[1] * .2 + 32} ${b[0] * .2 + 32},${b[1] * .2 + 32} ${b[0] + 32},${b[1] + 32}`
+    const extra = small ? '' : [[-21, -11.5], [-12, -20.8], [-21, 11.5]].map(([x, y]) => `<circle cx="${x + 32}" cy="${y + 32}" r="2.4" fill="${p['ink-3']}"/>`).join('') + `<circle cx="${32}" cy="${8}" r="0" />`
+    return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><circle cx="32" cy="32" r="24" fill="none" stroke="${p['ink-2']}" stroke-width="${ring}"/>${extra}<path d="${c(L, R1)}" fill="none" stroke="${p.brand}" stroke-width="${w}" stroke-linecap="round"/><path d="${c(L, R2)}" fill="none" stroke="${p.brand}" stroke-width="${w}" stroke-linecap="round"/><circle cx="${L[0] + 32}" cy="${L[1] + 32}" r="${r}" fill="${p['ink-1']}"/><circle cx="${R1[0] + 32}" cy="${R1[1] + 32}" r="${r}" fill="${p.brand}"/><circle cx="${R2[0] + 32}" cy="${R2[1] + 32}" r="${r}" fill="${p.brand}"/></svg>`
+  },
+  B(p, small) {
+    const ys = small ? [18, 32, 46] : [16, 24, 32, 40, 48], sw = small ? 4 : 1.8
+    const lines = ys.map((y, i) => `<line x1="6" x2="58" y1="${y}" y2="${y}" stroke="${p['ink-2']}" stroke-width="${sw}" ${!small && i === 4 ? 'stroke-dasharray="3 3"' : ''}/>`).join('')
+    const head = small ? `<ellipse cx="38" cy="32" rx="11" ry="8" transform="rotate(-22 38 32)" fill="${p['ink-1']}"/>` : `<ellipse cx="38" cy="28" rx="6.6" ry="4.8" transform="rotate(-22 38 28)" fill="${p['ink-1']}"/>`
+    return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">${lines}${head}</svg>`
+  },
+  C(p, small) {
+    const w = small ? 5.5 : 3, gap = small ? 15 : 11
+    const ln = o => `M8,${44 + o} L56,${30 + o}`
+    // 中間那條在 x=30 斷開，右段錯位並變成訊號色
+    const y = x => 44 + (30 - 44) * (x - 8) / 48
+    const mid = `<path d="M8,${y(8)} L28,${y(28)}" stroke="${p['ink-1']}" stroke-width="${w}" stroke-linecap="butt"/><path d="M${33},${y(30) - 3.5} L${56 + 5},${y(56) - 3.5}" stroke="${p.signal}" stroke-width="${w}" stroke-linecap="butt"/>`
+    return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><path d="${ln(-gap)}" stroke="${p['ink-1']}" stroke-width="${w}"/>${mid}<path d="${ln(gap)}" stroke="${p['ink-1']}" stroke-width="${w}"/></svg>`
+  },
+  D(p, small) {
+    const hole = small ? 6 : 4.4
+    const rules = small ? '' : `<line x1="19" x2="45" y1="27" y2="27" stroke="${p.surface}" stroke-width="1.6"/><line x1="19" x2="38" y1="32" y2="32" stroke="${p.surface}" stroke-width="1.6"/>`
+    return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect x="${small ? 11 : 13}" y="${small ? 5 : 7}" width="${small ? 42 : 38}" height="${small ? 54 : 50}" rx="1.5" fill="${p['ink-1']}"/><circle cx="32" cy="${small ? 16 : 16}" r="${hole}" fill="${p.surface}"/>${rules}<rect x="${small ? 11 : 13}" y="${small ? 36 : 39}" width="${small ? 42 : 38}" height="${small ? 12 : 9}" fill="${p.brand}"/></svg>`
+  },
+}
+const svgURL = s => 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(s)
+
+// ── 標準字（即時排版） ──
+const WORD = {
+  A: () => `futurehuman<span class="dot"></span><span class="w">work</span>`,
+  B: () => `futurehuman<span class="note"></span>work`,
+  C: () => `futurehuman<span class="gl"><span class="g0">.work</span><span class="g1" aria-hidden="true">.work</span><span class="g2" aria-hidden="true">.work</span></span>`,
+  D: () => `futurehuman.<span class="hand">work</span>`,
+}
+const ZHNAME = '未來人類職業'
+
+// ── 頁首樣張的圖形 ──
+function treeSVG(p, id) {
+  const r = rng(7), R = 120, cx = 0, cy = 0
+  const pos = (deg, rr = R) => [rr * Math.sin(deg * Math.PI / 180), -rr * Math.cos(deg * Math.PI / 180)]
+  const lvPick = () => { const x = r(); return x < .66 ? 0 : x < .74 ? 1 : x < .81 ? 2 : 3 }
+  const old = Array.from({ length: 46 }, (_, i) => ({ a: 192 + i * (156 / 45), lv: lvPick() }))
+  const neu = Array.from({ length: 30 }, (_, i) => ({ a: 12 + i * (156 / 29), em: i < 13 }))
+  let curves = '', hot = ''
+  neu.forEach((n, j) => {
+    const k = 1 + (r() < .45 ? 1 : 0)
+    for (let q = 0; q < k; q++) {
+      const o = old[Math.min(45, Math.max(0, Math.round((180 - n.a) / 180 * 45 + (r() - .5) * 22)))]
+      const a = pos(o.a), b = pos(n.a), kk = .22
+      const d = `M${a[0]},${a[1]} C${a[0] * kk},${a[1] * kk} ${b[0] * kk},${b[1] * kk} ${b[0]},${b[1]}`
+      const isHot = j === 17 && q === 0
+      if (isHot) hot = d
+      else curves += `<path class="tree-curve" pathLength="1" d="${d}" fill="none" stroke="${n.em ? p['ink-3'] : p.brand}" stroke-width=".7" opacity="${n.em ? .5 : .55}" style="animation-delay:${(j * 40) % 900}ms"/>`
+    }
+  })
+  const dots = old.map(o => { const [x, y] = pos(o.a); return `<circle cx="${x}" cy="${y}" r="2.2" fill="${p.ramp[o.lv]}"/>` }).join('') +
+    neu.map((n, j) => { const [x, y] = pos(n.a); return j === 17 ? `<circle cx="${x}" cy="${y}" r="4" fill="none" stroke="${p.signal}" stroke-width="1.6"/><circle cx="${x}" cy="${y}" r="2.2" fill="${p.brand}"/>` : n.em ? `<circle cx="${x}" cy="${y}" r="2.2" fill="${p.surface}" stroke="${p.brand}" stroke-width="1"/>` : `<circle cx="${x}" cy="${y}" r="2.4" fill="${p.brand}"/>` }).join('')
+  return `<svg class="bg" viewBox="-60 -150 300 300" preserveAspectRatio="xMaxYMid meet" aria-hidden="true" style="left:auto;right:-6cqi;width:58%"><circle r="${R}" fill="none" stroke="${p.rule}" stroke-width="1"/>${curves}<path class="tree-curve" pathLength="1" d="${hot}" fill="none" stroke="${p.signal}" stroke-width="1.6" style="animation-delay:600ms"/>${dots}</svg>`
+}
+function staffSVG(p) {
+  const r = rng(11), W = 600, top = 54, gap = 16
+  const counts = [66, 8, 7, 19] // 極低、低、中、高（百種職業的實際分佈）
+  let s = `<svg class="bg" viewBox="0 44 ${W} 84" preserveAspectRatio="xMinYMid slice" aria-hidden="true" style="top:44px;height:92px">`
+  const lineY = lv => top + (3 - lv) * gap // 高在最上面
+  for (let i = 0; i < 5; i++) s += `<line x1="0" x2="${W}" y1="${top + i * gap}" y2="${top + i * gap}" stroke="${p['rule-2']}" stroke-width="1" ${i === 4 ? 'stroke-dasharray="3 4"' : ''}/>`
+  const notes = []
+  counts.forEach((n, lv) => { for (let i = 0; i < n; i++) notes.push(lv) })
+  for (let i = notes.length - 1; i > 0; i--) { const j = Math.floor(r() * (i + 1)); [notes[i], notes[j]] = [notes[j], notes[i]] }
+  notes.forEach((lv, i) => { const x = 62 + i * 3.7; s += `<ellipse cx="${x}" cy="${lineY(lv)}" rx="2.6" ry="2" transform="rotate(-22 ${x} ${lineY(lv)})" fill="${p.ramp[lv]}"/>` })
+  ;['高', '中', '低', '極低', '無資料'].forEach((t, i) => { s += `<text x="8" y="${top + i * gap + 4}" font-size="9" font-family="Martian Mono, Noto Sans TC" fill="${p['ink-3']}">${t}</text>` })
+  return s + `</svg>`
+}
+function fieldCanvas(id) { return `<canvas class="bg field" data-dir="${id}"></canvas>` }
+function formSVG(p) {
+  let s = `<svg class="bg" viewBox="0 0 600 300" preserveAspectRatio="xMidYMin slice" aria-hidden="true">`
+  for (let y = 44; y < 300; y += 28) s += `<line x1="${y === 44 ? 0 : 470}" x2="600" y1="${y}" y2="${y}" stroke="${p.rule}" stroke-width="1"/>`
+  s += `<line x1="470" x2="470" y1="44" y2="300" stroke="${p.rule}" stroke-width="1"/>`
+  for (let i = 0; i < 9; i++) s += `<circle cx="586" cy="${62 + i * 28}" r="4" fill="none" stroke="${p['rule-2']}" stroke-width="1"/>`
+  s += `<text x="480" y="62" font-size="9" font-family="IBM Plex Mono" fill="${p['ink-3']}">NO. 0041</text><text x="480" y="90" font-size="9" font-family="IBM Plex Mono" fill="${p['ink-3']}">2026-11-24</text>`
+  return s + `</svg>`
+}
+
+// ── 每個方向的文字與規則 ──
+const TEXT = {
+  A: {
+    idea: '網站的識別就是族譜那個圓。左半圈是過去，右半圈是未來，一條曲線穿過中心把它們接起來。',
+    why: '/tree/ 的放射狀族譜：左半圈一百種舊職業依九個大類排，右半圈是竄起職業與未來職業，180 條血緣曲線從圓周穿過中心（TreePage.tsx 用三次貝茲曲線算）。這是網站目前最有自己樣子的一張圖。頁首樣張裡的族譜圈是示意，線是隨機產生的，節點顏色照百種職業的曝露比例抽樣。',
+    strong: '標誌、首頁、族譜頁是同一個圖形，看過族譜的人會認得標誌。資料變多，圖形跟著長。「一個過去分出兩個未來」中英文都說得通。綠、藍灰、琥珀三個顏色各管一件事，修掉現況橘色身兼四職的問題。',
+    weak: '圓圈加線的圖形在資料視覺化與 AI 公司很常見（網絡圖），要靠「左右各半」與分岔辨認。16 px 只剩圈、分岔和三個點，32 px 以下要用加粗的凍結版。Noto Sans TC 細體做大標題偏冷，跟「人類生活的樣貌」有距離。綠色在科技與求職網站也常見。',
+    spec: '標誌＝族譜圈（大版有舊職業節點，32 px 以下凍結版只有圈、分岔、三個點）。綠只給標準字的點、連結、未來職業節點。琥珀一頁一處，標被選中的那一個。曝露程度用藍灰單一色相四階，每階附文字。Jenny 的紅色 glitch 留在首頁線條場，不進色票。頁尾外框字換成族譜圈的一段弧。族譜頁的橘色光暈拿掉。',
+    kinds: p => [[`<svg width="10" height="10"><circle cx="5" cy="5" r="4" fill="${p.ramp[3]}"/></svg>`, '舊職業（依曝露）'], [`<svg width="10" height="10"><circle cx="5" cy="5" r="3.5" fill="none" stroke="${p.brand}" stroke-width="1.4"/></svg>`, '竄起職業'], [`<svg width="10" height="10"><circle cx="5" cy="5" r="4" fill="${p.brand}"/></svg>`, '未來職業'], [`<svg width="12" height="12"><circle cx="6" cy="6" r="5" fill="none" stroke="${p.signal}" stroke-width="1.6"/></svg>`, '選中（一頁一處）']],
+    fonts: ['標準字與英文：Instrument Sans 500（OFL）', '中文標題 300、內文 400：Noto Sans TC（OFL）', '數字與標籤：Geist Mono（OFL）'],
+  },
+  B: {
+    idea: '把曝露程度畫成五線譜。四級曝露加上無資料剛好五條線，標準字寫在譜上，句點是一個音符。',
+    why: '哲宇寫程式，Jenny 做音樂。國際勞工組織 2025 的曝露資料分極低、低、中、高四級，網站另外有「無資料」。頂欄本來就用等寬字寫網址。頁首樣張那一百個音符是百種職業的真實分佈（極低 66、低 8、中 7、高 19）。',
+    strong: '一個圖形同時講資料與音樂，直接對到兩個人的背景。墨色加一個藍，資料頁（百種職業、分析報告）最清楚。品牌色就是墨色，強調用反白方塊，整套最省顏色。等寬字在小尺寸穩。',
+    weak: '要解釋才看得出「五條線是五級曝露」，第一次來的人只會看到樂譜。第五條線是無資料，意思跟其他四條不同（畫成虛線），而且百種職業目前每一種都有曝露資料，這條線現在是空的。16 px 放不下五條線，小版只剩三條線加一個音符，「五」就不見了。等寬標準字偏工程感。內文明體延續現況，跟現在的差別主要在顏色與標準字。',
+    spec: '標準字＝Martian Mono，句點畫成音符頭，五條線只在頁首、標準字大版與圖表軸出現。品牌色＝墨色。強調用反白方塊，一頁一處。藍色只給資料（曝露四階，高在上）。族譜圈保留，舊職業節點換成藍四階。Jenny 的紅色 glitch 留在首頁線條場。明體改成真的載入 Noto Serif TC。',
+    kinds: p => [[`<svg width="12" height="10"><ellipse cx="6" cy="5" rx="4.6" ry="3.4" transform="rotate(-22 6 5)" fill="${p.ramp[3]}"/></svg>`, '舊職業（依曝露）'], [`<svg width="10" height="10"><circle cx="5" cy="5" r="3.5" fill="none" stroke="${p['ink-1']}" stroke-width="1.4"/></svg>`, '竄起職業'], [`<svg width="10" height="10"><circle cx="5" cy="5" r="4" fill="${p['ink-1']}"/></svg>`, '未來職業'], [`<span class="hl" style="font-size:11px">選中</span>`, '反白（一頁一處）']],
+    fonts: ['標準字、數字、英文標籤：Martian Mono 寬 87.5（OFL）', '中文標題與內文：Noto Serif TC（OFL）', '英文內文：Source Serif 4（OFL）'],
+  },
+  C: {
+    idea: '首頁的線條場當主角，Jenny 加的紅色 glitch 成為整套識別唯一的顏色，標出「這裡正在被改變」。',
+    why: '首頁 Field.tsx 的流動細線（很多細線往右上走，偶爾分岔），加上 Jenny 在 PR #1 加的紅色 glitch：線條隨機閃成紅色發光線並錯位。紅色現在只存在動畫裡，沒有進色票。這個方向的頁首樣張會動，<code>?still</code> 畫固定的一幀。',
+    strong: '會動，而且是兩個人一起做出來的（哲宇的線條場加上 Jenny 的 glitch）。黑白加一個紅，最容易跟其他網站分開，也最好延伸到海報、社群縮圖、演出投影。曝露程度用灰階，靜態版面的紅色一頁只用一處（線條場裡的 glitch 另計），角色最乾淨。',
+    weak: '黑底配鮮紅接近要避開的「黑底配單一螢光色」，要靠線條的細節與紅色的稀少撐住。glitch 帶著故障、警告的語氣，跟網站想讓人看到未來工作與生活的目標有落差。印刷與 16 px 只剩三條斜線加一段錯位，生成的部分帶不過去。Noto Sans TC 900 做大標題，接近哲宇以前嫌過的太黑體（日誌轉述，沒有原話）。',
+    spec: '標誌＝三條平行斜線，中間一條斷開、右段錯位成紅色（凍結版）。首頁、社群圖、投影用會動的線條場，<code>?still</code> 出凍結幀。紅色只標「這裡最重要」，一頁一處，不當連結色、不當資料色。曝露四階用灰階。族譜圈的曲線全部改灰，被選中的那條變紅。頁尾外框字保留，換成 Archivo 寬體。',
+    kinds: p => [[`<svg width="10" height="10"><circle cx="5" cy="5" r="4" fill="${p.ramp[3]}"/></svg>`, '舊職業（依曝露）'], [`<svg width="10" height="10"><circle cx="5" cy="5" r="3.5" fill="none" stroke="${p['ink-1']}" stroke-width="1.4"/></svg>`, '竄起職業'], [`<svg width="10" height="10"><circle cx="5" cy="5" r="4" fill="${p['ink-1']}"/></svg>`, '未來職業'], [`<svg width="10" height="10"><circle cx="5" cy="5" r="4" fill="${p.signal}"/></svg>`, '選中（一頁一處）']],
+    fonts: ['標準字與英文：Archivo 800，寬 112（OFL）', '中文標題 900、內文 400：Noto Sans TC（OFL）', '數字與標籤：Archivo 窄 75（OFL）'],
+  },
+  D: {
+    idea: '每個職業是一張工作單。印好的欄位用等寬字，人寫進去的內容用手寫楷書，重點用螢光筆劃起來。',
+    why: '網址的「.work」。每個職業頁本來就是一格一格的欄位（ISCO 編號、曝露程度、出處、從哪些舊職業長出來）。Jenny 2026-11-23 說希望看的人帶走「哦，原來我好像還可以往這個方向走耶。」手寫的字代表還是人在做的那一部分。',
+    strong: '人味最重，手寫楷書在 AI 網站裡少見。欄位對應資料結構，職業單頁、職缺版、投稿表單可以用同一套格子。螢光筆黃很少網站拿來當品牌色，縮圖上好認。印章紅可以直接用 Jenny 的 glitch 紅，讓她的紅色有固定的位置。',
+    weak: '霞鶩文楷是熱門開源字，部落格與筆記軟體常用，獨特性要靠它跟欄位格子的搭配。楷書讀長文比黑體累，報告頁的內文可能要退回黑體。黃色在淺底上不能當字色，只能當底。16 px 的卡片加打孔還認得，看不出手寫。打孔數當第二種編碼要每次解釋。',
+    spec: '標誌＝一張打了孔的卡片，下方一道螢光筆。欄位標籤用 IBM Plex Mono，人寫的內容用霞鶩文楷。螢光筆黃只當底，上面一定是深色字。印章紅一頁一處（例如「推想」章、「已截止」章），跟 Jenny 的 glitch 同一個紅。曝露四階用複寫紙藍，配打孔數（一到四個孔）。族譜圈保留，換成紙卡的線條感。',
+    kinds: p => [[`<span class="holes"><i class="on"></i><i class="on"></i><i></i><i></i></span>`, '舊職業（孔數＝曝露）'], [`<svg width="10" height="10"><rect x="1" y="1" width="8" height="8" fill="none" stroke="${p['ink-1']}" stroke-width="1.4"/></svg>`, '竄起職業'], [`<svg width="10" height="10"><rect x="1" y="1" width="8" height="8" fill="${p['ink-1']}"/></svg>`, '未來職業'], [`<span class="hlt" style="font-size:12px">選中</span>`, '螢光筆（重點）']],
+    fonts: ['標準字與欄位：IBM Plex Mono（OFL）', '中文標題與內文：霞鶩文楷 TC（OFL）', '英文內文：IBM Plex Sans Condensed（OFL）'],
+  },
+}
+
+function swatches(p, id) {
+  const roles = [['底', 'surface'], ['底 2', 'surface-2'], ['墨 1 主文', 'ink-1'], ['墨 2 次要', 'ink-2'], ['墨 3 提示', 'ink-3'], ['線', 'rule'], ['主色', 'brand'], ['訊號', 'signal']]
+  const sw = roles.map(([n, k]) => `<div><i style="background:${p[k]}"></i><b>${n}</b>${k} ${p[k]}</div>`).join('')
+  const ramp = p.ramp.map((c, i) => `<span style="background:${c};color:${p['ramp-text'][i]}">${LV[i]}<small>${c}</small></span>`).join('') + `<span class="nd">無資料<small>${p.nodata}</small></span>`
+  const kinds = TEXT[id].kinds(p).map(([g, t]) => `<span>${g}${t}</span>`).join('')
+  return `<div class="sw">${sw}</div><div class="ramp" title="生成式 AI 曝露程度（ILO 2025）序列色">${ramp}</div><div class="kinds">${kinds}</div>`
+}
+
+function card(p, id) {
+  if (id === 'D') {
+    const holes = lv => `<span class="holes">${[0, 1, 2, 3].map(i => `<i class="${i <= lv ? 'on' : ''}"></i>`).join('')}</span>`
+    return `<div class="card"><span class="stamp">推想</span><p class="lbl">未來職業 · No. 0130</p>
+      <dl class="form"><dt>職稱 TITLE</dt><dd><span style="font-size:22px;font-weight:700">${CARD.zh}</span> <span style="font:13px IBM Plex Sans Condensed;color:var(--ink-2)">${CARD.en}</span></dd>
+      <dt>在做什麼 TASK</dt><dd>在 AI 自動修音、修圖之前先聽過看過，標出<span class="hlt">哪些走音、破音和手抖不能修掉</span>。</dd>
+      <dt>長自 FROM</dt><dd>${PARENTS.map(([n, c, lv]) => `<div>${holes(lv)}${n} <span style="font:11px IBM Plex Mono;color:var(--ink-3)">ISCO ${c} · ${LV[lv]}</span></div>`).join('')}</dd></dl></div>`
+  }
+  const chip = lv => `<span class="lvl" style="background:${p.ramp[lv]};color:${p['ramp-text'][lv]}">${LV[lv]}</span>`
+  let extra = ''
+  if (id === 'A') extra = `<svg class="fork" viewBox="0 0 70 70" aria-hidden="true"><path d="M8,35 C26,35 40,14 62,12" stroke="${p.brand}" fill="none" stroke-width="1.4"/><path d="M8,35 C26,35 40,56 62,58" stroke="${p['rule-2']}" fill="none" stroke-width="1.2"/><circle cx="8" cy="35" r="3" fill="${p['ink-1']}"/><circle cx="62" cy="12" r="3.4" fill="${p.brand}"/><circle cx="62" cy="58" r="2.6" fill="${p['rule-2']}"/></svg>`
+  if (id === 'B') {
+    const y = lv => 14 + (3 - lv) * 8
+    extra = `<svg viewBox="0 0 300 52" style="display:block;width:100%;max-width:440px;height:auto;margin-top:12px" aria-hidden="true">${[0, 1, 2, 3, 4].map(i => `<line x1="0" x2="300" y1="${14 + i * 8}" y2="${14 + i * 8}" stroke="${p['rule-2']}" ${i === 4 ? 'stroke-dasharray="3 3"' : ''}/>`).join('')}${PARENTS.map(([n, c, lv], i) => `<ellipse cx="${60 + i * 90}" cy="${y(lv)}" rx="5" ry="3.6" transform="rotate(-22 ${60 + i * 90} ${y(lv)})" fill="${p.ramp[lv]}"/><text x="${70 + i * 90}" y="${y(lv) - 4}" font-size="10" font-family="Noto Sans TC" fill="${p['ink-2']}">${n}</text>`).join('')}</svg>`
+  }
+  const kind = id === 'C' ? `未來職業 / 推想 <span class="sig">●</span>` : id === 'B' ? `未來職業 · <span class="hl">推想</span>` : '未來職業 · 推想'
+  const parents = id === 'B' ? '' : `<ul class="par">${PARENTS.map(([n, c, lv]) => `<li>${chip(lv)}${n}<span class="isco">ISCO ${c}</span></li>`).join('')}</ul>`
+  return `<div class="card">${extra && id === 'A' ? extra : ''}<p class="k">${kind}</p><h4>${CARD.zh}</h4><p class="en">${CARD.en}</p><p class="s">${CARD.s}</p><p class="lbl" style="margin:0 0 8px">長自 · 生成式 AI 曝露（ILO 2025）</p>${parents}${id === 'B' ? extra : ''}</div>`
+}
+
+function panel(id, mode) {
+  const d = DIRS[id], p = d[mode], T = TEXT[id]
+  const vars = Object.entries(p).filter(([k, v]) => typeof v === 'string').map(([k, v]) => `--${k}:${v}`).join(';') + `;--brand-text:${id === 'D' ? p['ink-2'] : p.brand};--ink-on-brand:${mode === 'dark' ? p.surface : p['ink-1']}`
+  const bg = id === 'A' ? treeSVG(p, id) : id === 'B' ? staffSVG(p) : id === 'C' ? fieldCanvas(id + mode) : formSVG(p)
+  const eb = id === 'D' ? '<span class="hlt">futurehuman.work</span> / 族譜' : 'futurehuman.work'
+  const small = `<img src="${svgURL(MARK[id](p, true))}" width="18" height="18" alt="">`
+  return `<article class="panel d${id}" data-mode="${mode}" style="${vars}">
+    <div class="mode"><span>${id} ${d.name} · ${mode === 'dark' ? '深色（預設）' : '淺色'}</span><span>${p.surface}</span></div>
+    <div class="mock">${bg}
+      <div class="bar"><span class="wm-s">${small}<span>futurehuman.work</span></span><nav>${NAV.map(n => `<span>${n}</span>`).join('')}</nav></div>
+      <div class="hero"><p class="eb">${eb}</p><h3>職業全圖譜</h3><p>${LEDE}</p><p class="count">${COUNT}</p></div>
+    </div>
+    <div class="blk"><p class="lbl">標準字 <em>（即時排版，選定後轉外框）</em></p>
+      <p class="wm">${WORD[id]()}</p>
+      <div class="wm-zh"><span class="zh">${ZHNAME}</span><span class="ph">佔位：中文名未定</span></div>
+      <div class="lockup"><img src="${svgURL(MARK[id](p, false))}" width="40" height="40" alt=""><p class="wm">${WORD[id]()}</p></div>
+    </div>
+    <div class="blk"><p class="lbl">標誌 · 64 / 32 / 16 px 實際大小 · 16 px 放大四倍</p>
+      <div class="marks">
+        <figure><img src="${svgURL(MARK[id](p, false))}" width="64" height="64" alt="">64</figure>
+        <figure><img src="${svgURL(MARK[id](p, true))}" width="32" height="32" alt="">32</figure>
+        <figure><img src="${svgURL(MARK[id](p, true))}" width="16" height="16" alt="">16</figure>
+        <figure><canvas class="px" width="16" height="16" data-src="${svgURL(MARK[id](p, true))}"></canvas>16 ×4</figure>
+        <figure><span class="tab"><img src="${svgURL(MARK[id](p, true))}" width="16" height="16" alt="">族譜 · futurehuman</span>分頁</figure>
+      </div>
+    </div>
+    <div class="blk"><p class="lbl">色票與角色 · 曝露程度序列（極低→高）· 節點種類</p>${swatches(p, id)}</div>
+    <div class="blk"><p class="lbl">字體</p><div class="type">
+      <p class="t-h">未來世界的人類職業</p>
+      <p class="t-b">聽一張民謠專輯的原始錄音，把修音系統標出的四十個錯誤逐一聽過，留下第三首副歌破掉的高音。</p>
+      <p class="t-eh">The family tree of work</p>
+      <p class="t-eb">Machines can find the mistakes. They can't tell which mistake gives you goosebumps.</p>
+      <p class="t-m">ISCO 2652 · 0.28 · 100 / 37 / 41 / 180 · 2026-11-24</p>
+      <ul class="credits">${T.fonts.map(f => `<li>${f}</li>`).join('')}</ul></div></div>
+    <div class="blk"><p class="lbl">職業卡</p>${card(p, id)}</div>
+  </article>`
+}
+
+function section(id) {
+  const d = DIRS[id], T = TEXT[id], a = AUDIT[id]
+  const modes = THEME ? [THEME] : ['dark', 'light']
+  const au = a.fails ? `<span class="ng">FAIL ${a.fails}</span>` : `<span class="ok">PASS</span>`
+  return `<section class="dir" id="dir-${id}">
+    <div class="dir-head">
+      <div><div class="dir-title"><b>${id}</b><h2>${d.name}</h2></div><p class="idea">${T.idea}</p>
+        <p class="audit">色彩驗收 tokens-r1-${id}.json，深淺兩個模式：${au}（${a.pass} 項通過，WARN ${a.warns}）。文字對比、曝露四階的單一色相、明度順序、相鄰明度差、淺端對底。</p></div>
+      <dl><div><dt>根據</dt><dd>${T.why}</dd></div><div><dt>強在</dt><dd>${T.strong}</dd></div><div><dt>弱在（含最小尺寸）</dt><dd>${T.weak}</dd></div><div><dt>選它，規範會寫</dt><dd>${T.spec}</dd></div></dl>
+    </div>
+    <div class="pair${modes.length === 1 ? ' one' : ''}">${modes.map(m => panel(id, m)).join('')}</div>
+  </section>`
+}
+
+// 現況色票
+const CUR = {
+  dark: [['paper', '#121110'], ['paper-2', '#1a1816'], ['ink', '#ece6da'], ['muted', '#9a9185'], ['line', '#2f2b26'], ['accent', '#f07a3c'], ['glitch', '#ff2438'], ['lv-minimal', '#5f7d8f'], ['lv-low', '#6fa59a'], ['lv-medium', '#d6a84a'], ['lv-high', '#f07a3c']],
+  light: [['paper', '#f4f1ea'], ['paper-2', '#fbf9f4'], ['ink', '#1d1b18'], ['muted', '#6b655c'], ['line', '#d8d1c4'], ['accent', '#c2410c'], ['glitch', '#e81030'], ['lv-minimal', '#4f6b7c'], ['lv-low', '#3f7f73'], ['lv-medium', '#b7791f'], ['lv-high', '#c2410c']],
+}
+document.getElementById('nowGrid').innerHTML = Object.entries(CUR).map(([m, list]) => `<div class="now-panel"><h3>現況 ${m === 'dark' ? '深色（預設）' : '淺色'}</h3><div class="chips">${list.map(([n, c]) => `<span><i style="background:${c}"></i>${n}<br>${c}</span>`).join('')}</div></div>`).join('')
+
+const ids = ONLY ? [ONLY] : Object.keys(DIRS)
+document.getElementById('toc').innerHTML = `<li><a href="#pick">首選</a></li><li><a href="#now">現況</a></li>` + Object.keys(DIRS).map(id => `<li><a href="#dir-${id}"><b>${id}</b>${DIRS[id].name}</a></li>`).join('')
+document.getElementById('dirs').innerHTML = ids.map(section).join('')
+if (ONLY) { document.getElementById('pick').hidden = true; document.getElementById('now').hidden = true }
+
+// 16 px 的標誌畫進 16×16 的 canvas，再用 pixelated 放大，看真的像素
+for (const c of document.querySelectorAll('canvas.px')) {
+  const img = new Image(); img.onload = () => { const g = c.getContext('2d'); g.clearRect(0, 0, 16, 16); g.drawImage(img, 0, 0, 16, 16) }; img.src = c.dataset.src
+}
+
+// ── C 的線條場與 glitch（照 Field.tsx 的做法，顏色讀面板自己的 token） ──
+for (const cv of document.querySelectorAll('canvas.field')) {
+  const panelEl = cv.closest('.panel'), mode = panelEl.dataset.mode, p = DIRS.C[mode]
+  const hex = h => [1, 3, 5].map(i => parseInt(h.slice(i, i + 2), 16)).join(',')
+  const BG = hex(p.surface), INK = hex(p['ink-1']), SIG = hex(p.signal)
+  const W = cv.clientWidth, H = cv.clientHeight, dpr = Math.min(2, devicePixelRatio || 1)
+  cv.width = W * dpr; cv.height = H * dpr
+  const g = cv.getContext('2d'); g.setTransform(dpr, 0, 0, dpr, 0, 0)
+  const R = rng(mode === 'dark' ? 3 : 5), rand = (a, b) => a + R() * (b - a)
+  const TRAIL = 120
+  const fresh = () => ({ x: rand(-W * .1, W), y: rand(0, H), a: rand(-.35, -.15), life: rand(120, 420), head: 0, len: 0 })
+  const ws = Array.from({ length: Math.round(W / 8) }, () => ({ ...fresh(), trail: new Float32Array(TRAIL * 2) }))
+  g.fillStyle = `rgb(${BG})`; g.fillRect(0, 0, W, H)
+  const step = () => { for (const q of ws) { const nx = q.x + Math.cos(q.a) * 1.4, ny = q.y + Math.sin(q.a) * 1.4
+    g.strokeStyle = `rgba(${INK},${mode === 'dark' ? .09 : .12})`; g.lineWidth = .8; g.beginPath(); g.moveTo(q.x, q.y); g.lineTo(nx, ny); g.stroke()
+    q.x = nx; q.y = ny; q.a += rand(-.03, .03); q.trail[q.head * 2] = nx; q.trail[q.head * 2 + 1] = ny; q.head = (q.head + 1) % TRAIL; q.len = Math.min(q.len + 1, TRAIL)
+    if (R() < .002) q.a += rand(-.9, .9)
+    if (--q.life < 0 || q.x > W + 20 || q.y < -20 || q.y > H + 20) Object.assign(q, fresh(), { trail: q.trail }) } }
+  // 上面再疊一層畫 glitch
+  const gl = document.createElement('canvas'); gl.className = 'bg'; gl.width = cv.width; gl.height = cv.height; cv.after(gl)
+  const gg = gl.getContext('2d'); gg.setTransform(dpr, 0, 0, dpr, 0, 0)
+  const flash = (sel, shift) => { gg.clearRect(0, 0, W, H)
+    for (const q of sel) { const st = (q.head - q.len + TRAIL) % TRAIL, cut = Math.floor(q.len * .55); gg.beginPath()
+      for (let i = 0; i < q.len; i++) { const k = (st + i) % TRAIL, x = q.trail[k * 2] + (i >= cut ? shift : 0), y = q.trail[k * 2 + 1]; if (i === 0 || i === cut) gg.moveTo(x, y); else gg.lineTo(x, y) }
+      gg.shadowColor = `rgba(${SIG},.9)`; gg.shadowBlur = 12 * dpr; gg.strokeStyle = `rgba(${SIG},.95)`; gg.lineWidth = 1.5; gg.stroke(); gg.shadowBlur = 0 } }
+  const pick = () => ws.filter(q => q.len > 60 && q.x > W * .45).slice(0, 3)
+  if (STILL) { for (let i = 0; i < 320; i++) step(); flash(pick(), 9) }
+  else {
+    let fr = 0, next = 0
+    const loop = now => { step(); if (++fr % 6 === 0) { g.fillStyle = `rgba(${BG},.04)`; g.fillRect(0, 0, W, H) }
+      if (now > next) { const sel = ws.filter(q => q.len > 30).sort(() => R() - .5).slice(0, 2 + Math.floor(R() * 3)); flash(sel, rand(-14, 14)); setTimeout(() => gg.clearRect(0, 0, W, H), rand(90, 300)); next = now + (R() < .35 ? rand(120, 260) : rand(700, 2200)) }
+      requestAnimationFrame(loop) }
+    for (let i = 0; i < 160; i++) step()
+    requestAnimationFrame(loop)
+  }
+}
+</script>
+</body>
+</html>

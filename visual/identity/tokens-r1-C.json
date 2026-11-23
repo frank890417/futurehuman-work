@@ -1,0 +1,116 @@
+{
+  "name": "futurehuman.work R1 方向 C「干擾」",
+  "modes": {
+    "dark": {
+      "surface": "#0c0c0d",
+      "tokens": {
+        "surface-2": "#141415",
+        "ink-1": "#f1f1ef",
+        "ink-2": "#a9a9a6",
+        "ink-3": "#878785",
+        "rule": "#252526",
+        "rule-2": "#3d3d3f",
+        "brand": "#f1f1ef",
+        "signal": "#ff2438",
+        "nodata": "#1c1c1d",
+        "ink-on-brand": "#0c0c0d",
+        "ramp-1": "#4a4947",
+        "ramp-text-1": "#f1f1ef",
+        "ramp-2": "#6a6865",
+        "ramp-text-2": "#f1f1ef",
+        "ramp-3": "#94918d",
+        "ramp-text-3": "#0c0c0d",
+        "ramp-4": "#c9c5c0",
+        "ramp-text-4": "#0c0c0d"
+      }
+    },
+    "light": {
+      "surface": "#f3f3f1",
+      "tokens": {
+        "surface-2": "#ffffff",
+        "ink-1": "#0c0c0d",
+        "ink-2": "#4a4a48",
+        "ink-3": "#636361",
+        "rule": "#dadad7",
+        "rule-2": "#b2b2ae",
+        "brand": "#0c0c0d",
+        "signal": "#e81030",
+        "nodata": "#e6e6e3",
+        "ink-on-brand": "#0c0c0d",
+        "ramp-1": "#aeaaa5",
+        "ramp-text-1": "#0c0c0d",
+        "ramp-2": "#8a8682",
+        "ramp-text-2": "#0c0c0d",
+        "ramp-3": "#65615d",
+        "ramp-text-3": "#ffffff",
+        "ramp-4": "#3a3734",
+        "ramp-text-4": "#ffffff"
+      }
+    }
+  },
+  "text_pairs": [
+    [
+      "ink-1",
+      "surface"
+    ],
+    [
+      "ink-2",
+      "surface"
+    ],
+    [
+      "ink-3",
+      "surface"
+    ],
+    [
+      "ink-1",
+      "surface-2"
+    ],
+    [
+      "ink-2",
+      "surface-2"
+    ],
+    [
+      "ink-3",
+      "surface-2"
+    ],
+    [
+      "ink-1",
+      "nodata"
+    ],
+    [
+      "ramp-text-1",
+      "ramp-1"
+    ],
+    [
+      "ramp-text-2",
+      "ramp-2"
+    ],
+    [
+      "ramp-text-3",
+      "ramp-3"
+    ],
+    [
+      "ramp-text-4",
+      "ramp-4"
+    ],
+    [
+      "signal",
+      "surface",
+      "large"
+    ]
+  ],
+  "sequential": {
+    "dark": [
+      "#4a4947",
+      "#6a6865",
+      "#94918d",
+      "#c9c5c0"
+    ],
+    "light": [
+      "#aeaaa5",
+      "#8a8682",
+      "#65615d",
+      "#3a3734"
+    ]
+  }
+}

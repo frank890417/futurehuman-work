@@ -1,0 +1,124 @@
+{
+  "name": "futurehuman.work R1 方向 A「血緣」",
+  "modes": {
+    "dark": {
+      "surface": "#0e1312",
+      "tokens": {
+        "surface-2": "#151c1a",
+        "ink-1": "#e3ebe7",
+        "ink-2": "#a5b4ad",
+        "ink-3": "#84948d",
+        "rule": "#26302d",
+        "rule-2": "#3b4844",
+        "brand": "#5cc8a6",
+        "signal": "#f0b64a",
+        "nodata": "#2a3330",
+        "ink-on-brand": "#0e1312",
+        "ramp-1": "#4b5b76",
+        "ramp-text-1": "#e3ebe7",
+        "ramp-2": "#6a82a8",
+        "ramp-text-2": "#0e1312",
+        "ramp-3": "#8ea6d2",
+        "ramp-text-3": "#0e1312",
+        "ramp-4": "#bccdf2",
+        "ramp-text-4": "#0e1312"
+      }
+    },
+    "light": {
+      "surface": "#eff3f1",
+      "tokens": {
+        "surface-2": "#ffffff",
+        "ink-1": "#13201d",
+        "ink-2": "#47574f",
+        "ink-3": "#5f6e68",
+        "rule": "#d2dbd7",
+        "rule-2": "#aebbb6",
+        "brand": "#0d7258",
+        "signal": "#a86400",
+        "nodata": "#dde3e0",
+        "ink-on-brand": "#13201d",
+        "ramp-1": "#9aabcc",
+        "ramp-text-1": "#13201d",
+        "ramp-2": "#7389b8",
+        "ramp-text-2": "#13201d",
+        "ramp-3": "#50689c",
+        "ramp-text-3": "#ffffff",
+        "ramp-4": "#2c416f",
+        "ramp-text-4": "#ffffff"
+      }
+    }
+  },
+  "text_pairs": [
+    [
+      "ink-1",
+      "surface"
+    ],
+    [
+      "ink-2",
+      "surface"
+    ],
+    [
+      "ink-3",
+      "surface"
+    ],
+    [
+      "ink-1",
+      "surface-2"
+    ],
+    [
+      "ink-2",
+      "surface-2"
+    ],
+    [
+      "ink-3",
+      "surface-2"
+    ],
+    [
+      "ink-1",
+      "nodata"
+    ],
+    [
+      "ramp-text-1",
+      "ramp-1"
+    ],
+    [
+      "ramp-text-2",
+      "ramp-2"
+    ],
+    [
+      "ramp-text-3",
+      "ramp-3"
+    ],
+    [
+      "ramp-text-4",
+      "ramp-4"
+    ],
+    [
+      "brand",
+      "surface"
+    ],
+    [
+      "brand",
+      "surface-2"
+    ],
+    [
+      "signal",
+      "surface",
+      "large"
+    ]
+  ],
+  "sequential": {
+    "dark": [
+      "#4b5b76",
+      "#6a82a8",
+      "#8ea6d2",
+      "#bccdf2"
+    ],
+    "light": [
+      "#9aabcc",
+      "#7389b8",
+      "#50689c",
+      "#2c416f"
+    ]
+  }
+}

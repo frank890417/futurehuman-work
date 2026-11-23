@@ -1,0 +1,30 @@
+{
+  "A": {
+    "code": 0,
+    "pass": 36,
+    "fails": 0,
+    "warns": 0,
+    "failLines": []
+  },
+  "B": {
+    "code": 0,
+    "pass": 30,
+    "fails": 0,
+    "warns": 0,
+    "failLines": []
+  },
+  "C": {
+    "code": 0,
+    "pass": 32,
+    "fails": 0,
+    "warns": 0,
+    "failLines": []
+  },
+  "D": {
+    "code": 0,
+    "pass": 34,
+    "fails": 0,
+    "warns": 0,
+    "failLines": []
+  }
+}

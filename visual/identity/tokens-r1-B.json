@@ -1,0 +1,111 @@
+{
+  "name": "futurehuman.work R1 方向 B「五線」",
+  "modes": {
+    "dark": {
+      "surface": "#111213",
+      "tokens": {
+        "surface-2": "#18191b",
+        "ink-1": "#ececea",
+        "ink-2": "#acadaa",
+        "ink-3": "#8a8b8d",
+        "rule": "#2a2b2e",
+        "rule-2": "#45474b",
+        "brand": "#ececea",
+        "signal": "#ececea",
+        "nodata": "#26272a",
+        "ink-on-brand": "#111213",
+        "ramp-1": "#33478a",
+        "ramp-text-1": "#ececea",
+        "ramp-2": "#4561bd",
+        "ramp-text-2": "#ffffff",
+        "ramp-3": "#6f8cec",
+        "ramp-text-3": "#111213",
+        "ramp-4": "#aabeff",
+        "ramp-text-4": "#111213"
+      }
+    },
+    "light": {
+      "surface": "#f5f5f3",
+      "tokens": {
+        "surface-2": "#ffffff",
+        "ink-1": "#111213",
+        "ink-2": "#4b4c4f",
+        "ink-3": "#646569",
+        "rule": "#dcdcd8",
+        "rule-2": "#b4b4b0",
+        "brand": "#111213",
+        "signal": "#111213",
+        "nodata": "#e4e4e1",
+        "ink-on-brand": "#111213",
+        "ramp-1": "#97aae6",
+        "ramp-text-1": "#111213",
+        "ramp-2": "#6f87d9",
+        "ramp-text-2": "#111213",
+        "ramp-3": "#4561bd",
+        "ramp-text-3": "#ffffff",
+        "ramp-4": "#1f3586",
+        "ramp-text-4": "#ffffff"
+      }
+    }
+  },
+  "text_pairs": [
+    [
+      "ink-1",
+      "surface"
+    ],
+    [
+      "ink-2",
+      "surface"
+    ],
+    [
+      "ink-3",
+      "surface"
+    ],
+    [
+      "ink-1",
+      "surface-2"
+    ],
+    [
+      "ink-2",
+      "surface-2"
+    ],
+    [
+      "ink-3",
+      "surface-2"
+    ],
+    [
+      "ink-1",
+      "nodata"
+    ],
+    [
+      "ramp-text-1",
+      "ramp-1"
+    ],
+    [
+      "ramp-text-2",
+      "ramp-2"
+    ],
+    [
+      "ramp-text-3",
+      "ramp-3"
+    ],
+    [
+      "ramp-text-4",
+      "ramp-4"
+    ]
+  ],
+  "sequential": {
+    "dark": [
+      "#33478a",
+      "#4561bd",
+      "#6f8cec",
+      "#aabeff"
+    ],
+    "light": [
+      "#97aae6",
+      "#6f87d9",
+      "#4561bd",
+      "#1f3586"
+    ]
+  }
+}

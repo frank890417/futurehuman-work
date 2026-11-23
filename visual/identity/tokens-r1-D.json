@@ -1,0 +1,120 @@
+{
+  "name": "futurehuman.work R1 方向 D「工作單」",
+  "modes": {
+    "dark": {
+      "surface": "#12151b",
+      "tokens": {
+        "surface-2": "#1a1e26",
+        "ink-1": "#e8ebf1",
+        "ink-2": "#a9b0bd",
+        "ink-3": "#8a92a1",
+        "rule": "#2a303b",
+        "rule-2": "#434b59",
+        "brand": "#f2dd48",
+        "signal": "#ff2438",
+        "nodata": "#22262f",
+        "ink-on-brand": "#12151b",
+        "ramp-1": "#464d74",
+        "ramp-text-1": "#e8ebf1",
+        "ramp-2": "#5f689c",
+        "ramp-text-2": "#ffffff",
+        "ramp-3": "#838dc8",
+        "ramp-text-3": "#12151b",
+        "ramp-4": "#b9c1f2",
+        "ramp-text-4": "#12151b"
+      }
+    },
+    "light": {
+      "surface": "#e6ebf0",
+      "tokens": {
+        "surface-2": "#f4f6f9",
+        "ink-1": "#18202e",
+        "ink-2": "#465063",
+        "ink-3": "#5a6476",
+        "rule": "#c9d1db",
+        "rule-2": "#a5afbd",
+        "brand": "#f2dd48",
+        "signal": "#e81030",
+        "nodata": "#d6dce4",
+        "ink-on-brand": "#18202e",
+        "ramp-1": "#9aa2d2",
+        "ramp-text-1": "#18202e",
+        "ramp-2": "#646db0",
+        "ramp-text-2": "#ffffff",
+        "ramp-3": "#454f96",
+        "ramp-text-3": "#ffffff",
+        "ramp-4": "#262e6c",
+        "ramp-text-4": "#ffffff"
+      }
+    }
+  },
+  "text_pairs": [
+    [
+      "ink-1",
+      "surface"
+    ],
+    [
+      "ink-2",
+      "surface"
+    ],
+    [
+      "ink-3",
+      "surface"
+    ],
+    [
+      "ink-1",
+      "surface-2"
+    ],
+    [
+      "ink-2",
+      "surface-2"
+    ],
+    [
+      "ink-3",
+      "surface-2"
+    ],
+    [
+      "ink-1",
+      "nodata"
+    ],
+    [
+      "ramp-text-1",
+      "ramp-1"
+    ],
+    [
+      "ramp-text-2",
+      "ramp-2"
+    ],
+    [
+      "ramp-text-3",
+      "ramp-3"
+    ],
+    [
+      "ramp-text-4",
+      "ramp-4"
+    ],
+    [
+      "ink-on-brand",
+      "brand"
+    ],
+    [
+      "signal",
+      "surface",
+      "large"
+    ]
+  ],
+  "sequential": {
+    "dark": [
+      "#464d74",
+      "#5f689c",
+      "#838dc8",
+      "#b9c1f2"
+    ],
+    "light": [
+      "#9aa2d2",
+      "#646db0",
+      "#454f96",
+      "#262e6c"
+    ]
+  }
+}

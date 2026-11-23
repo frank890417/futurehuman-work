@@ -1,0 +1,61 @@
+{
+  "name": "futurehuman.work 現況（src/styles.css @ a4297b9）",
+  "_note": "取自 src/styles.css 宣告值。--lv-* 是 ILO 2025 生成式 AI 曝露程度，依序 minimal→high 當序列色驗（--lv-none＝無資料，不在序列裡）。badge-text 是 .badge／.seg 寫死的 #fff。",
+  "modes": {
+    "dark": {
+      "surface": "#121110",
+      "tokens": {
+        "paper-2": "#1a1816",
+        "ink": "#ece6da",
+        "muted": "#9a9185",
+        "line": "#2f2b26",
+        "line-2": "#4a443c",
+        "accent": "#f07a3c",
+        "field-glitch": "#ff2438",
+        "lv-high": "#f07a3c",
+        "lv-medium": "#d6a84a",
+        "lv-low": "#6fa59a",
+        "lv-minimal": "#5f7d8f",
+        "lv-none": "#3a352f",
+        "badge-text": "#ffffff"
+      }
+    },
+    "light": {
+      "surface": "#f4f1ea",
+      "tokens": {
+        "paper-2": "#fbf9f4",
+        "ink": "#1d1b18",
+        "muted": "#6b655c",
+        "line": "#d8d1c4",
+        "line-2": "#bfb6a6",
+        "accent": "#c2410c",
+        "field-glitch": "#e81030",
+        "lv-high": "#c2410c",
+        "lv-medium": "#b7791f",
+        "lv-low": "#3f7f73",
+        "lv-minimal": "#4f6b7c",
+        "lv-none": "#cfc7b8",
+        "badge-text": "#ffffff"
+      }
+    }
+  },
+  "text_pairs": [
+    ["ink", "surface"],
+    ["muted", "surface"],
+    ["ink", "paper-2"],
+    ["muted", "paper-2"],
+    ["accent", "surface"],
+    ["accent", "paper-2"],
+    ["lv-low", "surface"],
+    ["badge-text", "lv-high"],
+    ["badge-text", "lv-medium"],
+    ["badge-text", "lv-low"],
+    ["badge-text", "lv-minimal"],
+    ["ink", "lv-none"],
+    ["line-2", "surface", "large"]
+  ],
+  "sequential": {
+    "dark": ["#5f7d8f", "#6fa59a", "#d6a84a", "#f07a3c"],
+    "light": ["#4f6b7c", "#3f7f73", "#b7791f", "#c2410c"]
+  }
+}
