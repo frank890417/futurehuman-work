@@ -4,7 +4,7 @@ kind: draft
 theme: trust
 proposer: draft
 added: 2026-11-23
-growsFrom: []
+growsFrom: ["journalist", "police-officer", "paralegal"]
 zh-TW:
   name: "真實性鑑定師"
   summary: "判斷一張照片、一段聲音、一份文件是不是人做的，追出它從哪裡來、被改過幾次。"

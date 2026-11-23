@@ -4,7 +4,7 @@ kind: draft
 theme: community
 proposer: draft
 added: 2026-11-23
-growsFrom: []
+growsFrom: ["social-worker", "store-manager", "market-vendor"]
 zh-TW:
   name: "鄰里織網人"
   summary: "在一個社區裡讓陌生的鄰居認識彼此：辦共餐、交換技能、互相照顧，把人重新織在一起。"

@@ -2,6 +2,7 @@
 order: 6
 proposer: cheyu
 added: 2026-11-23
+growsFrom: ["management-consultant", "software-developer"]
 source: conversation-2026-11-23
 namePending: true
 zh-TW:

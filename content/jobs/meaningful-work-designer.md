@@ -4,7 +4,7 @@ kind: draft
 theme: community
 proposer: draft
 added: 2026-11-23
-growsFrom: []
+growsFrom: ["social-worker", "hr-assistant"]
 zh-TW:
   name: "意義設計師"
   summary: "當收入和工作越來越分開，幫人設計一天要做什麼、為誰做，找到讓自己覺得有意義的事。"

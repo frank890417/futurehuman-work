@@ -99,7 +99,19 @@ We found no official estimate from the National Development Council, the Ministr
 
 {{findings:taiwan}}
 
-## 8. What this means for us
+## 8. Against this site's hundred jobs
+
+This site collects a hundred of the most common jobs of the past and labels each with its exposure from the ILO's 2025 occupation-level data. Of the hundred, 19 are highly exposed, 7 moderately, 8 slightly, and 66 minimally or not at all. The 19 highly exposed jobs are almost all at a desk: eight of the nine clerical support jobs, such as data entry clerks, bank tellers, secretaries and customer service agents, and among professionals, software and web developers, accountants, financial analysts, translators, journalists, writers and marketing specialists. Across agriculture, crafts, machine operation and elementary occupations, none of the thirty-six jobs is highly exposed.
+
+{{chart:exposure-by-group}}
+
+Two jobs don't match what section 5 heard from the market. The ILO does not count illustrators or musicians as exposed, yet in the UK survey about a quarter of illustrators said they had already lost work, and CISAC projects that 24% of music creators' income is at risk. Task scores measure what AI can do. The market measures whether anyone will still pay a person to do it. The two rulers measure different things.
+
+Pick a job to see what is changing and what still needs people. Every job also has its own page, linked to the future work it might grow into.
+
+{{lookup}}
+
+## 9. What this means for us
 
 Taken together, the research supports five statements for now. Being touched by AI does not mean being replaced: the job takes another shape. The first door affected is the one newcomers walk through. Whether AI does the work or helps with it matters more than how exposed a job is. Office language and clerical work, translation and illustration are where it is felt first. New work will certainly grow, possibly more slowly than people need.
 

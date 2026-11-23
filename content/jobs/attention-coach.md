@@ -4,7 +4,7 @@ kind: draft
 theme: care
 proposer: draft
 added: 2026-11-23
-growsFrom: []
+growsFrom: ["social-worker", "fitness-instructor", "secondary-school-teacher"]
 zh-TW:
   name: "注意力教練"
   summary: "幫人從被 AI 最佳化過的推薦內容裡把注意力拿回來，重新安排一天的專注、休息與無聊。"

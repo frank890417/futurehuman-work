@@ -4,7 +4,7 @@ kind: draft
 theme: community
 proposer: draft
 added: 2026-11-23
-growsFrom: []
+growsFrom: ["restaurant-manager", "musician", "photographer"]
 zh-TW:
   name: "儀式設計師"
   summary: "為人生的轉折設計儀式：退休、轉職、失業、搬家，甚至告別一台陪伴多年的機器人。"

@@ -4,7 +4,7 @@ kind: draft
 theme: care
 proposer: draft
 added: 2026-11-23
-growsFrom: []
+growsFrom: ["nursing-aide", "home-care-aide", "registered-nurse", "practical-nurse"]
 zh-TW:
   name: "照護機器人協調員"
   summary: "在長照與醫院裡安排機器人做搬運、翻身、送藥，讓照護者把時間留給說話、觸摸和陪伴。"

@@ -4,7 +4,7 @@ kind: draft
 theme: care
 proposer: draft
 added: 2026-11-23
-growsFrom: []
+growsFrom: ["social-worker", "registered-nurse", "home-care-aide"]
 zh-TW:
   name: "孤獨處方師"
   summary: "醫師開的處方是「人」：把孤單的人接回社區、社團、志工與鄰居身邊，並陪他走第一段。"

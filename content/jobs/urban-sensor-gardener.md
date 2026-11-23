@@ -4,7 +4,7 @@ kind: draft
 theme: physical
 proposer: draft
 added: 2026-11-23
-growsFrom: []
+growsFrom: ["gardener", "landscaping-labourer", "electrician"]
 zh-TW:
   name: "城市感測園丁"
   summary: "照顧城市裡的感測器、充電樁和行道樹，讓 AI 看得到的城市和人走在其中的城市一起保持健康。"

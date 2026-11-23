@@ -4,7 +4,7 @@ kind: draft
 theme: trust
 proposer: draft
 added: 2026-11-23
-growsFrom: []
+growsFrom: ["accountant", "production-supervisor", "management-consultant"]
 zh-TW:
   name: "AI 現場稽核員"
   summary: "到醫院、學校、工廠，在真實環境裡測試 AI 系統會不會出錯、偏誤，或讓某些人被排除。"

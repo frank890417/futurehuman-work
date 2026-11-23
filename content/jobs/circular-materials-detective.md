@@ -4,7 +4,7 @@ kind: draft
 theme: physical
 proposer: draft
 added: 2026-11-23
-growsFrom: []
+growsFrom: ["garbage-collector", "hand-packer", "electronics-assembler"]
 zh-TW:
   name: "循環材料偵探"
   summary: "追蹤淘汰的伺服器、電池和機器人裡的稀有材料，找出拆解、回收和再利用的路線。"

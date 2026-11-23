@@ -2,6 +2,7 @@
 order: 1
 proposer: cheyu
 added: 2026-11-23
+growsFrom: ["electronics-engineer", "electrician", "machinery-mechanic"]
 source: conversation-2026-11-23
 zh-TW:
   name: AI 硬體植入師

@@ -4,7 +4,7 @@ kind: draft
 theme: physical
 proposer: draft
 added: 2026-11-23
-growsFrom: []
+growsFrom: ["vehicle-mechanic", "electrician", "machinery-mechanic"]
 zh-TW:
   name: "機器人整備師"
   summary: "像今天的機車行一樣，替家裡、店裡和工地的機器人換零件、校正感測器、更新韌體。"

@@ -4,7 +4,7 @@ kind: draft
 theme: culture
 proposer: draft
 added: 2026-11-23
-growsFrom: []
+growsFrom: ["carpenter", "tailor", "baker"]
 zh-TW:
   name: "手作認證匠人"
   summary: "做的東西價值在於「是人手做的」：每一件都記錄製作過程與故事，買的人買的是那段時間。"

@@ -2,6 +2,7 @@
 order: 4
 proposer: cheyu
 added: 2026-11-23
+growsFrom: ["primary-school-teacher", "secondary-school-teacher", "preschool-teacher"]
 source: conversation-2026-11-23
 zh-TW:
   name: 成長藍圖老師

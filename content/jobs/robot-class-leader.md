@@ -2,6 +2,7 @@
 order: 2
 proposer: jenny
 added: 2026-11-23
+growsFrom: ["teaching-assistant", "production-supervisor"]
 source: conversation-2026-11-23
 zh-TW:
   name: 機器人班長

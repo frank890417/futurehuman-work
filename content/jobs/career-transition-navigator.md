@@ -4,7 +4,7 @@ kind: draft
 theme: care
 proposer: draft
 added: 2026-11-23
-growsFrom: []
+growsFrom: ["hr-assistant", "social-worker", "secondary-school-teacher"]
 zh-TW:
   name: "轉職領航員"
   summary: "陪工作被 AI 改變的人，盤點他會的事，找到下一條路，一路陪到新工作的第一個月。"

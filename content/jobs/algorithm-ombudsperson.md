@@ -4,7 +4,7 @@ kind: draft
 theme: trust
 proposer: draft
 added: 2026-11-23
-growsFrom: []
+growsFrom: ["lawyer", "office-clerk", "accountant"]
 zh-TW:
   name: "演算法申訴官"
   summary: "在政府與企業裡獨立受理民眾對自動化決策的申訴，有權要求系統暫停或修正。"

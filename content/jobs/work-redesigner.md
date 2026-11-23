@@ -4,7 +4,7 @@ kind: draft
 theme: learning
 proposer: draft
 added: 2026-11-23
-growsFrom: []
+growsFrom: ["management-consultant", "hr-assistant", "general-manager"]
 zh-TW:
   name: "工作重設計師"
   summary: "AI 進到一個團隊時，一項一項拆解工作，決定哪些交給機器、哪些留給人，再把人的工作重新組合得有意思。"

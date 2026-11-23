@@ -4,7 +4,7 @@ kind: draft
 theme: culture
 proposer: draft
 added: 2026-11-23
-growsFrom: []
+growsFrom: ["software-developer", "graphic-designer", "writer", "illustrator"]
 zh-TW:
   name: "生成世界導演"
   summary: "為一個會自己長大的 AI 世界定下規則、角色和美感，讓它每天生成新的故事卻不失去靈魂。"

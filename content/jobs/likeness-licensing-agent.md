@@ -4,7 +4,7 @@ kind: draft
 theme: trust
 proposer: draft
 added: 2026-11-23
-growsFrom: []
+growsFrom: ["musician", "lawyer", "sales-representative"]
 zh-TW:
   name: "聲音與肖像授權經紀人"
   summary: "替人管理自己的聲音、臉和風格被 AI 使用的授權，談條件、追蹤用途、收權利金。"

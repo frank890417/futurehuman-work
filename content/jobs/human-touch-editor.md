@@ -4,7 +4,7 @@ kind: draft
 theme: culture
 proposer: draft
 added: 2026-11-23
-growsFrom: []
+growsFrom: ["writer", "journalist", "marketing-specialist"]
 zh-TW:
   name: "人味編輯"
   summary: "把 AI 產出的草稿改成有人說話的文字：刪掉空話、補上真實的細節、留下作者的口氣。"

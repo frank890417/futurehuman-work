@@ -4,7 +4,7 @@ kind: draft
 theme: trust
 proposer: draft
 added: 2026-11-23
-growsFrom: []
+growsFrom: ["paralegal", "customer-service-rep", "social-worker", "loan-officer"]
 zh-TW:
   name: "機器決策說明員"
   summary: "當貸款、保險或醫療的決定由 AI 做出，負責用對方聽得懂的話說明為什麼，並幫他提出異議。"

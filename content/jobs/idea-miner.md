@@ -2,6 +2,7 @@
 order: 3
 proposer: jenny
 added: 2026-11-23
+growsFrom: ["management-consultant", "marketing-specialist"]
 source: conversation-2026-11-23
 namePending: true
 zh-TW:

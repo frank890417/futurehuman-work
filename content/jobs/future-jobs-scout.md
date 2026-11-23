@@ -4,7 +4,7 @@ kind: draft
 theme: community
 proposer: draft
 added: 2026-11-23
-growsFrom: []
+growsFrom: ["journalist", "management-consultant", "financial-analyst"]
 zh-TW:
   name: "未來職業偵察員"
   summary: "持續追蹤世界上正在出現和消失的工作，整理成學校、政府和每個人都看得懂的地圖。"

@@ -4,7 +4,7 @@ kind: draft
 theme: culture
 proposer: draft
 added: 2026-11-23
-growsFrom: []
+growsFrom: ["musician"]
 zh-TW:
   name: "聲景作曲家"
   summary: "寫的不是一首固定的曲子，而是一套會隨地點、天氣和在場的人即時變化的音樂系統。"

@@ -4,7 +4,7 @@ kind: draft
 theme: learning
 proposer: draft
 added: 2026-11-23
-growsFrom: []
+growsFrom: ["machinery-mechanic", "photographer", "production-supervisor"]
 zh-TW:
   name: "手感記錄師"
   summary: "在老師傅退休前，把說不出口的手感與判斷記錄下來，變成教人也教機器的教材。"

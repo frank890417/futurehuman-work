@@ -2,6 +2,7 @@
 order: 5
 proposer: cheyu
 added: 2026-11-23
+growsFrom: ["sales-representative", "it-support"]
 source: conversation-2026-11-23
 zh-TW:
   name: 科技 BD

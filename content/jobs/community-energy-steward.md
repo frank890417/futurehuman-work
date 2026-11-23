@@ -4,7 +4,7 @@ kind: draft
 theme: physical
 proposer: draft
 added: 2026-11-23
-growsFrom: []
+growsFrom: ["electrician", "civil-engineer", "electronics-engineer"]
 zh-TW:
   name: "社區能源管家"
   summary: "在資料中心大量用電的年代，替一個社區管理太陽能、儲能和用電排程，讓電夠用也公平。"

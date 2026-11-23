@@ -4,7 +4,7 @@ kind: draft
 theme: physical
 proposer: draft
 added: 2026-11-23
-growsFrom: []
+growsFrom: ["plumber", "electrician", "welder", "forklift-operator"]
 zh-TW:
   name: "遠端技藝師"
   summary: "有經驗的水電、焊接、修繕師傅，透過遠端機器人到另一座城市甚至另一個國家工作。"

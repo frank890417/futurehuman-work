@@ -4,7 +4,7 @@ kind: draft
 theme: learning
 proposer: draft
 added: 2026-11-23
-growsFrom: []
+growsFrom: ["primary-school-teacher", "teaching-assistant", "preschool-teacher"]
 zh-TW:
   name: "好奇心教練"
   summary: "教孩子問出好問題，判斷 AI 的答案哪裡可疑，並且願意花時間自己動手查證。"

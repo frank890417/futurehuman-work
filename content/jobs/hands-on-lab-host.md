@@ -4,7 +4,7 @@ kind: draft
 theme: learning
 proposer: draft
 added: 2026-11-23
-growsFrom: []
+growsFrom: ["secondary-school-teacher", "carpenter", "fitness-instructor"]
 zh-TW:
   name: "實作工坊主持人"
   summary: "經營讓人親手做東西的社區空間：木工、電子、烹飪、樂器，讓人在螢幕之外重新學會用手。"

@@ -4,7 +4,7 @@ kind: draft
 theme: culture
 proposer: draft
 added: 2026-11-23
-growsFrom: []
+growsFrom: ["musician", "restaurant-manager", "photographer"]
 zh-TW:
   name: "在場體驗設計師"
   summary: "設計只能親身到場才成立的經驗：演出、聚會、儀式，因為能被錄下來的內容已經無限多。"

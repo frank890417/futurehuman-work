@@ -4,7 +4,7 @@ kind: draft
 theme: learning
 proposer: draft
 added: 2026-11-23
-growsFrom: []
+growsFrom: ["translator", "primary-school-teacher"]
 zh-TW:
   name: "語言守護人"
   summary: "讓台語、客語、原住民族語這些使用者少的語言，在人身上和 AI 模型裡都繼續活著。"
