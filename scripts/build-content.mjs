@@ -136,7 +136,7 @@ export function buildContent() {
     const file = path.join(OUT, name), next = JSON.stringify(obj, null, 2) + '\n'
     if (!fs.existsSync(file) || fs.readFileSync(file, 'utf8') !== next) fs.writeFileSync(file, next)
   }
-  write('content.json', { locales: LOCALES, ui, origin, jobs, map, occupations, emerging, openings, findings, charts, report, built: new Date().toISOString().slice(0, 10) })
+  write('content.json', { locales: LOCALES, ui, origin, jobs, map, occupations, emerging, openings, findings, charts, report, built: new Date().toLocaleDateString('sv-SE') })
   write('routes.json', routes)
   return { jobs: jobs.length, occupations: occupations.length, emerging: emerging.length, findings: findings.length, routes: routes.length }
 }

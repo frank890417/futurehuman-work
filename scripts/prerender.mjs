@@ -28,7 +28,7 @@ for (const r of ROUTES) {
 }
 for (const l of LOCALES) fs.writeFileSync(path.join(DIST, l.prefix.slice(1), '404.html'), page(`${l.prefix}/404`))
 
-const today = new Date().toISOString().slice(0, 10)
+const today = new Date().toLocaleDateString('sv-SE')
 const urls = ROUTES.map(r => {
   const alts = Object.entries(r.alternates).map(([hl, p]) => `    <xhtml:link rel="alternate" hreflang="${hl}" href="${SITE}${p}"/>`)
   alts.push(`    <xhtml:link rel="alternate" hreflang="x-default" href="${SITE}${r.alternates[LOCALES[0].hreflang]}"/>`)

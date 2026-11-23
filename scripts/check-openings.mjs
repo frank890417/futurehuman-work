@@ -53,7 +53,7 @@ async function probe(url) {
 
 async function main() {
   const apply = process.argv.includes('--apply'), asJson = process.argv.includes('--json')
-  const today = new Date().toISOString().slice(0, 10)
+  const today = new Date().toLocaleDateString('sv-SE') // 本機日期（YYYY-MM-DD），不是 UTC：台灣凌晨跑的時候 UTC 還是前一天
   const list = JSON.parse(fs.readFileSync(FILE, 'utf8'))
   const report = { date: today, checked: 0, open: [], closed: [], unknown: [], needsHuman: [] }
   for (const o of list.filter(x => x.status === 'open')) {
