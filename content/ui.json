@@ -20,7 +20,6 @@
     "backHome": "回首頁",
     "allJobs": "所有職業",
     "jobPageDescription": "futurehuman.work 收錄的未來職業：{name}。{summary}",
-    "footer": "futurehuman.work　·　吳哲宇 × Jenny 的藝術嘗試　·　持續更新中",
     "privacy": "本站使用 Google Analytics 了解網站的瀏覽情況。",
     "notFoundTitle": "找不到這一頁",
     "notFoundBody": "這個未來還沒長出來。",
@@ -39,7 +38,118 @@
       "fromConversationShort": "對談"
     },
     "source": "出處",
-    "mightComeFrom": "可能來自的工程職位"
+    "mightComeFrom": "可能來自的工程職位",
+    "nav": {
+      "home": "首頁",
+      "atlas": "百種職業",
+      "emerging": "正在出現",
+      "future": "未來職業",
+      "report": "分析報告",
+      "label": "主要頁面"
+    },
+    "theme": {
+      "toggle": "切換深色與淺色"
+    },
+    "foot": {
+      "about": "吳哲宇 × Jenny 的藝術嘗試，2026 年 11 月開始。網站持續更新，名稱與內容都還會改。",
+      "research": "研究資料由 AI 協助搜集與整理，每一筆都附出處，歡迎指正。",
+      "pages": "頁面",
+      "machine": "給機器讀的",
+      "updated": "最後建置"
+    },
+    "isco": {
+      "0": "軍人",
+      "1": "主管及經理人員",
+      "2": "專業人員",
+      "3": "技術員及助理專業人員",
+      "4": "事務支援人員",
+      "5": "服務及銷售工作人員",
+      "6": "農林漁牧業生產人員",
+      "7": "技藝有關工作人員",
+      "8": "機械設備操作及組裝人員",
+      "9": "基層技術工及勞力工"
+    },
+    "exposure": {
+      "high": "高",
+      "medium": "中",
+      "low": "低",
+      "minimal": "極低",
+      "none": "無資料",
+      "label": "生成式 AI 曝露程度"
+    },
+    "emergingCat": {
+      "build": "打造 AI",
+      "data": "資料與訓練",
+      "governance": "治理與安全",
+      "business": "商業與領導",
+      "creative": "創作與媒體",
+      "human-loop": "人在迴圈中",
+      "physical": "實體與硬體"
+    },
+    "status": {
+      "growing": "成長中",
+      "established": "已站穩",
+      "fading": "正在退場"
+    },
+    "pages": {
+      "atlas": {
+        "title": "百種職業",
+        "lede": "過去二十年最常見的一百種職業，在生成式 AI 出現之後，各自有哪些工作被接手、哪些仍然需要人，又可能長成什麼。曝露程度取自公開研究，不等於會被取代。",
+        "filterAll": "全部",
+        "changing": "正在改變",
+        "staying": "仍然需要人",
+        "growsInto": "可能長成",
+        "employment": "美國就業人數",
+        "sources": "資料來源",
+        "exposureSource": "曝露程度出處",
+        "count": "{n} 種職業"
+      },
+      "emerging": {
+        "title": "正在出現的職業",
+        "lede": "2022 年之後真的出現在徵才、企業公告與勞動市場報告裡的工作。每一個都附出處。",
+        "since": "約從",
+        "from": "多半從這些人轉來",
+        "sources": "出處"
+      },
+      "future": {
+        "title": "未來職業",
+        "lede": "從對談長出來的，和以研究為底推想出來的未來工作。前者是吳哲宇與 Jenny 提的，後者由 AI 起草、等兩人校訂。",
+        "fromConversation": "來自對談",
+        "drafts": "推想（AI 起草，待校訂）",
+        "day": "一天在做什麼",
+        "why": "為什麼還需要人",
+        "growsFrom": "可能從這些職業長出來"
+      },
+      "report": {
+        "title": "分析報告",
+        "lede": "AI 時代的工作正在怎麼改變：整理公開研究的數字，再用這個網站的一百種職業做一次對照。",
+        "byline": "futurehuman.work 研究筆記　·　由 AI 協助研究與撰寫，吳哲宇與 Jenny 校訂中",
+        "findings": "研究摘錄",
+        "caveat": "限制",
+        "source": "出處"
+      }
+    },
+    "futureThemes": {
+      "trust": "信任與驗證",
+      "care": "照顧與陪伴",
+      "culture": "創作與文化",
+      "physical": "身體與實體世界",
+      "learning": "學習與傳承",
+      "community": "社群與意義"
+    },
+    "explore": {
+      "title": "繼續往下看",
+      "atlas": "過去最常見的一百種職業，各自正在怎麼改變",
+      "emerging": "AI 時代已經真的出現的工作，每一個都有出處",
+      "future": "對談裡的六個，加上以研究為底推想的三十個",
+      "report": "公開研究怎麼說，對照這裡的一百種職業",
+      "unit": {
+        "atlas": "種職業",
+        "emerging": "個新職業",
+        "future": "個未來職業",
+        "report": "筆研究摘錄"
+      }
+    }
   },
   "en": {
     "siteName": "futurehuman.work",
@@ -62,7 +172,6 @@
     "backHome": "Home",
     "allJobs": "All jobs",
     "jobPageDescription": "A future job collected by futurehuman.work: {name}. {summary}",
-    "footer": "futurehuman.work　·　an art experiment by Che-Yu Wu × Jenny　·　always in progress",
     "privacy": "This site uses Google Analytics to understand how it is visited.",
     "notFoundTitle": "Page not found",
     "notFoundBody": "This future hasn't grown yet.",
@@ -81,7 +190,118 @@
       "fromConversationShort": "conversation"
     },
     "source": "Source",
-    "mightComeFrom": "Might grow out of"
+    "mightComeFrom": "Might grow out of",
+    "nav": {
+      "home": "Home",
+      "atlas": "100 jobs",
+      "emerging": "Emerging",
+      "future": "Future jobs",
+      "report": "Report",
+      "label": "Main pages"
+    },
+    "theme": {
+      "toggle": "Toggle dark and light"
+    },
+    "foot": {
+      "about": "An art experiment by Che-Yu Wu × Jenny, started November 2026. The site keeps changing, names and content included.",
+      "research": "Research gathered and organised with AI assistance. Every entry links its source. Corrections welcome.",
+      "pages": "Pages",
+      "machine": "For machines",
+      "updated": "Last built"
+    },
+    "isco": {
+      "0": "Armed forces",
+      "1": "Managers",
+      "2": "Professionals",
+      "3": "Technicians and associate professionals",
+      "4": "Clerical support workers",
+      "5": "Service and sales workers",
+      "6": "Skilled agricultural, forestry and fishery workers",
+      "7": "Craft and related trades workers",
+      "8": "Plant and machine operators and assemblers",
+      "9": "Elementary occupations"
+    },
+    "exposure": {
+      "high": "High",
+      "medium": "Medium",
+      "low": "Low",
+      "minimal": "Minimal",
+      "none": "No data",
+      "label": "Generative AI exposure"
+    },
+    "emergingCat": {
+      "build": "Building AI",
+      "data": "Data and training",
+      "governance": "Governance and safety",
+      "business": "Business and leadership",
+      "creative": "Creative and media",
+      "human-loop": "Humans in the loop",
+      "physical": "Physical and hardware"
+    },
+    "status": {
+      "growing": "Growing",
+      "established": "Established",
+      "fading": "Fading"
+    },
+    "pages": {
+      "atlas": {
+        "title": "100 jobs",
+        "lede": "The hundred most common jobs of the last two decades: since generative AI arrived, which of their tasks are being taken over, what still needs people, and what each might grow into. Exposure levels come from published research and do not mean replacement.",
+        "filterAll": "All",
+        "changing": "What is changing",
+        "staying": "What still needs people",
+        "growsInto": "Might grow into",
+        "employment": "US employment",
+        "sources": "Sources",
+        "exposureSource": "Exposure source",
+        "count": "{n} jobs"
+      },
+      "emerging": {
+        "title": "Jobs already emerging",
+        "lede": "Jobs that have actually appeared since 2022 in job postings, company announcements and labour-market reports. Each one cites its source.",
+        "since": "Since about",
+        "from": "People often come from",
+        "sources": "Sources"
+      },
+      "future": {
+        "title": "Future jobs",
+        "lede": "Future jobs that grew out of the conversation, and others imagined from the research. The first were proposed by Che-Yu Wu and Jenny. The rest were drafted with AI and await their revision.",
+        "fromConversation": "From the conversation",
+        "drafts": "Speculations (drafted with AI, pending revision)",
+        "day": "A day in the job",
+        "why": "Why people are still needed",
+        "growsFrom": "Might grow out of"
+      },
+      "report": {
+        "title": "Report",
+        "lede": "How work is changing in the AI era: the numbers from published research, set against this site's hundred jobs.",
+        "byline": "futurehuman.work research notes　·　researched and written with AI assistance, under revision by Che-Yu Wu and Jenny",
+        "findings": "Findings",
+        "caveat": "Caveat",
+        "source": "Source"
+      }
+    },
+    "futureThemes": {
+      "trust": "Trust and verification",
+      "care": "Care and presence",
+      "culture": "Creation and culture",
+      "physical": "Bodies and the physical world",
+      "learning": "Learning and passing on",
+      "community": "Community and meaning"
+    },
+    "explore": {
+      "title": "Keep exploring",
+      "atlas": "How the hundred most common jobs of the past are each changing",
+      "emerging": "Jobs the AI era has already created, each with sources",
+      "future": "Six from the conversation, plus thirty imagined from the research",
+      "report": "What published research says, set against the hundred jobs here",
+      "unit": {
+        "atlas": "jobs",
+        "emerging": "new roles",
+        "future": "future jobs",
+        "report": "findings"
+      }
+    }
   },
   "people": {
     "cheyu": {
@@ -91,6 +311,10 @@
     "jenny": {
       "zh-TW": "Jenny",
       "en": "Jenny"
+    },
+    "draft": {
+      "zh-TW": "AI 起草，待校訂",
+      "en": "Drafted with AI, pending revision"
     }
   }
 }

@@ -5,10 +5,29 @@ import routesJson from './generated/routes.json'
 export type LocaleCode = 'zh-TW' | 'en'
 export interface Locale { code: LocaleCode; htmlLang: string; hreflang: string; prefix: string; ogLocale: string }
 export interface Job {
-  slug: string; order: number; proposer: string | null; added: string; source: string | null; namePending: boolean
-  i18n: Record<LocaleCode, { name: string; summary: string }>
+  slug: string; order: number; kind: 'conversation' | 'draft'; theme: string | null; proposer: string | null; added: string
+  source: string | null; namePending: boolean; growsFrom: string[]
+  i18n: Record<LocaleCode, { name: string; summary: string; day?: string; why?: string }>
 }
-export interface Route { path: string; locale: LocaleCode; page: 'home' | 'job'; slug?: string; alternates: Record<string, string> }
+export type PageName = 'home' | 'job' | 'future' | 'atlas' | 'occupation' | 'emerging' | 'report'
+export interface Route { path: string; locale: LocaleCode; page: PageName; slug?: string; alternates: Record<string, string> }
+export interface Evidence { title: string; url: string; year?: number; publisher?: string }
+export interface Occupation {
+  id: string; isco08: string; group: number; zh: string; en: string
+  exposure: { source: string | null; level: 'high' | 'medium' | 'low' | 'minimal' | null; detail?: string; url?: string } | null
+  employment: { value: number | null; unit: string; year: number; url: string } | null
+  changing_zh: string; changing_en: string; staying_zh: string; staying_en: string
+  evidence: Evidence[]; growsInto: string[]; emergingInto: string[]
+}
+export interface Emerging {
+  id: string; zh: string; en: string; category: string; since: number; status: 'growing' | 'established' | 'fading'
+  what_zh: string; what_en: string; from_zh: string; from_en: string; evidence: Evidence[]; fromOccupations?: string[]
+}
+export interface Finding {
+  id: string; topic: string; claim_en: string; claim_zh: string; figure: string
+  source: { title: string; publisher: string; year: number; url: string; locator?: string }; caveat_en: string; caveat_zh: string
+}
+export type ReportBlock = { type: 'html'; html: string } | { type: 'widget'; name: string }
 export interface MapToday { id: string; 'zh-TW': string; en: string }
 export interface MapFuture {
   id: string; fromConversation?: boolean; jobSlug?: string
@@ -22,6 +41,14 @@ export const DEFAULT_LOCALE = LOCALES[0]
 export const JOBS = content.jobs as Job[]
 export const ROUTES = routesJson as Route[]
 export const MAP = content.map as { today: MapToday[]; future: MapFuture[]; links: [string, string][] }
+export const BUILT = content.built as string
+export const OCCUPATIONS = (content as unknown as { occupations: Occupation[] }).occupations
+export const EMERGING = (content as unknown as { emerging: Emerging[] }).emerging
+export const FINDINGS = (content as unknown as { findings: Finding[] }).findings
+export const REPORT = (content as unknown as { report: Partial<Record<LocaleCode, { title: string; subtitle: string; blocks: ReportBlock[] }>> }).report
+/** 依語系取 zh／en 欄位（資料檔用 _zh、_en 後綴） */
+export const pick = (o: object, field: string, l: LocaleCode) => String((o as Record<string, unknown>)[`${field}_${l === 'en' ? 'en' : 'zh'}`] ?? '')
+export const occName = (o: Occupation, l: LocaleCode) => (l === 'en' ? o.en : o.zh)
 export const PEOPLE = content.ui.people as Record<string, Record<LocaleCode, string>>
 export const origin = (l: LocaleCode) => content.origin[l]
 export const ui = (l: LocaleCode): Ui => content.ui[l] as Ui

@@ -1,4 +1,4 @@
-import { JOBS, origin, ui, type LocaleCode } from '../content'
+import { EMERGING, FINDINGS, JOBS, OCCUPATIONS, REPORT, localePath, origin, ui, type LocaleCode } from '../content'
 import { Field } from '../components/Field'
 import { JobCard } from '../components/JobCard'
 import { EngineerMap } from '../components/EngineerMap'
@@ -26,7 +26,23 @@ export function Home({ l }: { l: LocaleCode }) {
         <section className="jobs" id="jobs">
           <h2>{u.jobsTitle}</h2>
           <p className="section-lede">{u.jobsLede}</p>
-          <ol className="job-list">{JOBS.map(j => <JobCard key={j.slug} job={j} l={l} />)}</ol>
+          <ol className="job-list">{JOBS.filter(j => j.kind === 'conversation').map(j => <JobCard key={j.slug} job={j} l={l} />)}</ol>
+        </section>
+        <section className="explore" aria-labelledby="explore-title">
+          <h2 id="explore-title">{u.explore.title}</h2>
+          <ul>
+            {([['atlas', OCCUPATIONS.length], ['emerging', EMERGING.length], ['future', JOBS.length], ['report', REPORT[l] ? FINDINGS.length : 0]] as const)
+              .filter(([, n]) => n > 0)
+              .map(([k, n]) => (
+                <li key={k}>
+                  <a href={localePath(l, `/${k}/`)}>
+                    <span className="ex-n">{n}<small>{u.explore.unit[k]}</small></span>
+                    <strong>{u.nav[k]}</strong>
+                    <span>{u.explore[k]}</span>
+                  </a>
+                </li>
+              ))}
+          </ul>
         </section>
       </main>
     </>

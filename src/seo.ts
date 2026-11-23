@@ -1,6 +1,6 @@
 // 每一頁的 <head>：標題、描述、canonical、hreflang、Open Graph、JSON-LD、GA4。只在預渲染時產生。
 import { GA_ID, SITE_URL } from './config'
-import { JOBS, LOCALES, fill, locale, origin, ui, type Route, type LocaleCode } from './content'
+import { JOBS, LOCALES, OCCUPATIONS, REPORT, fill, locale, occName, origin, pick, ui, type Route, type LocaleCode } from './content'
 
 const esc = (s: string) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;')
 
@@ -11,6 +11,15 @@ export function pageMeta(route: Route | null, l: LocaleCode) {
     const job = JOBS.find(j => j.slug === route.slug)!
     const t = job.i18n[l]
     return { title: `${t.name}｜${u.siteTitle}｜${u.siteName}`, description: fill(u.jobPageDescription, { name: t.name, summary: t.summary }) }
+  }
+  const pg = (t: string, d: string) => ({ title: `${t}｜${u.siteTitle}｜${u.siteName}`, description: d })
+  if (route.page === 'future') return pg(u.pages.future.title, u.pages.future.lede)
+  if (route.page === 'atlas') return pg(u.pages.atlas.title, u.pages.atlas.lede)
+  if (route.page === 'emerging') return pg(u.pages.emerging.title, u.pages.emerging.lede)
+  if (route.page === 'report') return pg(REPORT[l]?.title ?? u.pages.report.title, REPORT[l]?.subtitle || u.pages.report.lede)
+  if (route.page === 'occupation') {
+    const o = OCCUPATIONS.find(x => x.id === route.slug)!
+    return pg(occName(o, l), `${pick(o, 'changing', l)} ${pick(o, 'staying', l)}`.trim())
   }
   return { title: `${u.siteTitle}｜${u.siteName}`, description: u.siteDescription }
 }
@@ -36,14 +45,18 @@ export function buildHead(route: Route | null, l: LocaleCode): string {
       `<meta property="og:type" content="${route.page === 'job' ? 'article' : 'website'}" />`)
     for (const [hl, p] of Object.entries(route.alternates)) tags.push(`<link rel="alternate" hreflang="${hl}" href="${SITE_URL + p}" />`)
     tags.push(`<link rel="alternate" hreflang="x-default" href="${SITE_URL + route.alternates[LOCALES[0].hreflang]}" />`)
-    const schema = route.page === 'job'
-      ? { '@context': 'https://schema.org', '@type': 'CreativeWork', name: JOBS.find(j => j.slug === route.slug)!.i18n[l].name, description, url, inLanguage: loc.htmlLang, isPartOf: { '@type': 'WebSite', name: 'futurehuman.work', url: SITE_URL + '/' } }
-      : { '@context': 'https://schema.org', '@type': 'WebSite', name: 'futurehuman.work', alternateName: ui(l).siteTitle, description, url, inLanguage: loc.htmlLang, about: origin(l).title, author: [{ '@type': 'Person', name: 'Che-Yu Wu' }, { '@type': 'Person', name: 'Jenny' }] }
+    const site = { '@type': 'WebSite', name: 'futurehuman.work', url: SITE_URL + '/' }
+    const authors = [{ '@type': 'Person', name: 'Che-Yu Wu' }, { '@type': 'Person', name: 'Jenny' }]
+    const base = { '@context': 'https://schema.org', description, url, inLanguage: loc.htmlLang, isPartOf: site }
+    const schema =
+      route.page === 'home' ? { '@context': 'https://schema.org', '@type': 'WebSite', name: 'futurehuman.work', alternateName: ui(l).siteTitle, description, url, inLanguage: loc.htmlLang, about: origin(l).title, author: authors }
+      : route.page === 'job' ? { ...base, '@type': 'CreativeWork', name: JOBS.find(j => j.slug === route.slug)!.i18n[l].name }
+      : route.page === 'occupation' ? { ...base, '@type': 'Occupation', name: occName(OCCUPATIONS.find(x => x.id === route.slug)!, l) }
+      : route.page === 'report' ? { ...base, '@type': 'Report', name: REPORT[l]?.title, author: authors }
+      : { ...base, '@type': 'CollectionPage', name: title }
     tags.push(`<script type="application/ld+json">${JSON.stringify(schema).replace(/</g, '\\u003c')}</script>`)
   }
-  tags.push(
-    `<script async src="https://www.googletagmanager.com/gtag/js?id=${GA_ID}"></script>`,
-    `<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','${GA_ID}',{lang:'${l}'});</script>`,
-  )
+  // GA4 只在正式網域送資料（照 openaudiovisual 的做法），本機預覽、wrangler dev、fork 都不會回報
+  tags.push(`<script>if(/(^|\\.)futurehuman\\.work$/.test(location.hostname)){window.dataLayer=window.dataLayer||[];window.gtag=function(){dataLayer.push(arguments)};gtag('js',new Date());gtag('config','${GA_ID}',{lang:'${l}'});var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=${GA_ID}';document.head.appendChild(s)}</script>`)
   return tags.join('\n    ')
 }

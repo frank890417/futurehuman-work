@@ -37,8 +37,35 @@ export function buildContent() {
     for (const l of LOCALES) if (!data[l.code]?.name || !data[l.code]?.summary) fail(`${f} 缺 ${l.code} 的 name 或 summary`)
     if (data.proposer && !ui.people[data.proposer]) fail(`${f} 的 proposer「${data.proposer}」不在 ui.json 的 people`)
     const added = data.added instanceof Date ? data.added.toISOString().slice(0, 10) : String(data.added || '')
-    return { slug, order: data.order ?? 999, proposer: data.proposer || null, added, source: data.source || null, namePending: !!data.namePending, i18n: Object.fromEntries(LOCALES.map(l => [l.code, data[l.code]])) }
+    return { slug, order: data.order ?? 999, kind: data.kind || 'conversation', theme: data.theme || null, proposer: data.proposer || null, added, source: data.source || null, namePending: !!data.namePending, growsFrom: data.growsFrom || [], i18n: Object.fromEntries(LOCALES.map(l => [l.code, data[l.code]])) }
   }).sort((a, b) => a.order - b.order || a.slug.localeCompare(b.slug))
+
+  // 百種職業、正在出現的職業、報告（檔案還沒有就是空的，網站照樣建得起來）
+  const readJson = (f, fallback) => fs.existsSync(C(f)) ? JSON.parse(fs.readFileSync(C(f), 'utf8')) : fallback
+  const occupations = readJson('atlas/occupations.json', [])
+  const emerging = readJson('emerging.json', [])
+  const findings = readJson('report/findings.json', [])
+  const occIds = new Set(occupations.map(o => o.id))
+  if (occIds.size !== occupations.length) fail('atlas/occupations.json 有重複的 id')
+  for (const o of occupations) if (!/^[a-z0-9-]+$/.test(o.id)) fail(`職業 id 只能用小寫英文、數字、連字號：${o.id}`)
+  for (const j of jobs) for (const g of j.growsFrom) if (!occIds.has(g)) fail(`jobs/${j.slug}.md 的 growsFrom「${g}」不在 atlas/occupations.json`)
+  for (const em of emerging) for (const g of em.fromOccupations || []) if (!occIds.has(g)) fail(`emerging.json ${em.id} 的 fromOccupations「${g}」不在 atlas/occupations.json`)
+  // 反向連結：每種舊職業可能長成哪些未來職業／正在出現的職業
+  for (const o of occupations) {
+    o.growsInto = jobs.filter(j => j.growsFrom.includes(o.id)).map(j => j.slug)
+    o.emergingInto = emerging.filter(em => (em.fromOccupations || []).includes(o.id)).map(em => em.id)
+  }
+  // 報告：md 裡的 {{chart:名稱}}、{{findings}} 會被換成 React 元件，其餘照 markdown 轉 HTML
+  const report = {}
+  for (const l of LOCALES) {
+    const f = C(`report/report.${l.code}.md`)
+    if (!fs.existsSync(f)) continue
+    const { data, content } = matter(fs.readFileSync(f, 'utf8'))
+    const parts = content.split(/^\{\{(.+?)\}\}\s*$/m)
+    const blocks = parts.map((t, i) => i % 2 ? { type: 'widget', name: t.trim() } : { type: 'html', html: marked.parse(t.trim()) }).filter(b => b.type === 'widget' || b.html)
+    report[l.code] = { title: data.title, subtitle: data.subtitle || '', blocks }
+  }
+  const hasReport = LOCALES.every(l => report[l.code])
 
   // 圖譜的連線要指到存在的節點
   const todayIds = new Set(map.today.map(r => r.id)), futureIds = new Set(map.future.map(r => r.id))
@@ -52,6 +79,13 @@ export function buildContent() {
     const alt = p => Object.fromEntries(LOCALES.map(x => [x.hreflang, `${x.prefix}${p}`]))
     routes.push({ path: `${l.prefix}/`, locale: l.code, page: 'home', alternates: alt('/') })
     for (const j of jobs) routes.push({ path: `${l.prefix}/jobs/${j.slug}/`, locale: l.code, page: 'job', slug: j.slug, alternates: alt(`/jobs/${j.slug}/`) })
+    routes.push({ path: `${l.prefix}/future/`, locale: l.code, page: 'future', alternates: alt('/future/') })
+    if (occupations.length) {
+      routes.push({ path: `${l.prefix}/atlas/`, locale: l.code, page: 'atlas', alternates: alt('/atlas/') })
+      for (const o of occupations) routes.push({ path: `${l.prefix}/atlas/${o.id}/`, locale: l.code, page: 'occupation', slug: o.id, alternates: alt(`/atlas/${o.id}/`) })
+    }
+    if (emerging.length) routes.push({ path: `${l.prefix}/emerging/`, locale: l.code, page: 'emerging', alternates: alt('/emerging/') })
+    if (hasReport) routes.push({ path: `${l.prefix}/report/`, locale: l.code, page: 'report', alternates: alt('/report/') })
   }
 
   fs.mkdirSync(OUT, { recursive: true })
@@ -59,12 +93,12 @@ export function buildContent() {
     const file = path.join(OUT, name), next = JSON.stringify(obj, null, 2) + '\n'
     if (!fs.existsSync(file) || fs.readFileSync(file, 'utf8') !== next) fs.writeFileSync(file, next)
   }
-  write('content.json', { locales: LOCALES, ui, origin, jobs, map })
+  write('content.json', { locales: LOCALES, ui, origin, jobs, map, occupations, emerging, findings, report, built: new Date().toISOString().slice(0, 10) })
   write('routes.json', routes)
-  return { jobs: jobs.length, routes: routes.length }
+  return { jobs: jobs.length, occupations: occupations.length, emerging: emerging.length, findings: findings.length, routes: routes.length }
 }
 
 if (process.argv[1] && path.resolve(process.argv[1]) === path.resolve(new URL(import.meta.url).pathname)) {
   const r = buildContent()
-  console.log(`✅ content：${r.jobs} 個職業、${r.routes} 條路由 → src/generated/`)
+  console.log(`✅ content：未來職業 ${r.jobs}、百種職業 ${r.occupations}、正在出現 ${r.emerging}、研究摘錄 ${r.findings}、${r.routes} 條路由 → src/generated/`)
 }

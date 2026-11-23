@@ -15,7 +15,7 @@ let failed = false
 const fail = m => { console.error('❌ ' + m); failed = true }
 const attrs = tag => Object.fromEntries([...tag.matchAll(/([\w:-]+)="([^"]*)"/g)].map(m => [m[1], m[2]]))
 
-for (const f of ['index.html', 'sitemap.xml', 'robots.txt', 'favicon.svg', ...locales.map(l => path.join(l.prefix.slice(1), '404.html'))])
+for (const f of ['index.html', 'sitemap.xml', 'robots.txt', 'favicon.svg', 'llms.txt', 'llms-full.txt', ...locales.map(l => path.join(l.prefix.slice(1), '404.html'))])
   if (!fs.existsSync(path.join(DIST, f))) fail(`缺 ${f}`)
 
 for (const r of routes) {
