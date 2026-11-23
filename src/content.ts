@@ -27,6 +27,18 @@ export interface Finding {
   id: string; topic: string; claim_en: string; claim_zh: string; figure: string
   source: { title: string; publisher: string; year: number; url: string; locator?: string }; caveat_en: string; caveat_zh: string
 }
+type L10n = { 'zh-TW': string; en: string }
+export interface Chart {
+  id: string; type: 'dots' | 'bars' | 'pairs' | 'timeline' | 'tiles'; finding: string; also?: string[]; unit?: string
+  'zh-TW': { title: string; note?: string }; en: { title: string; note?: string }
+  segments?: (L10n & { value: number; tone: string })[]
+  rows?: (L10n & { value: number; tone: string })[]
+  series?: (L10n & { key: string; tone: string })[]
+  groups?: (L10n & Record<string, string | number>)[]
+  points?: ({ date: string } & Record<string, string | number>)[]
+  marker?: L10n & { date: string }
+  tiles?: (L10n & { value: string })[]
+}
 export type ReportBlock = { type: 'html'; html: string } | { type: 'widget'; name: string }
 export interface MapToday { id: string; 'zh-TW': string; en: string }
 export interface MapFuture {
@@ -45,6 +57,7 @@ export const BUILT = content.built as string
 export const OCCUPATIONS = (content as unknown as { occupations: Occupation[] }).occupations
 export const EMERGING = (content as unknown as { emerging: Emerging[] }).emerging
 export const FINDINGS = (content as unknown as { findings: Finding[] }).findings
+export const CHARTS = (content as unknown as { charts: Chart[] }).charts
 export const REPORT = (content as unknown as { report: Partial<Record<LocaleCode, { title: string; subtitle: string; blocks: ReportBlock[] }>> }).report
 /** 依語系取 zh／en 欄位（資料檔用 _zh、_en 後綴） */
 export const pick = (o: object, field: string, l: LocaleCode) => String((o as Record<string, unknown>)[`${field}_${l === 'en' ? 'en' : 'zh'}`] ?? '')

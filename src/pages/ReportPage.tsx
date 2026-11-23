@@ -1,11 +1,16 @@
 import { FINDINGS, REPORT, pick, ui, type LocaleCode } from '../content'
 import { ExposureByGroup, PageHead } from '../components/Bits'
+import { ChartById } from '../components/Charts'
+import { JobLookup } from '../components/JobLookup'
 
 function Findings({ l, topic }: { l: LocaleCode; topic?: string }) {
   const p = ui(l).pages.report
-  const rows = FINDINGS.filter(f => !topic || f.topic === topic)
+  const topics = topic ? topic.split(',') : null
+  const rows = FINDINGS.filter(f => !topics || topics.includes(f.topic))
   const sep = l === 'en' ? ', ' : '，'
   return (
+    <details className="findings-box">
+      <summary>{l === 'en' ? `${rows.length} findings and sources for this section` : `這一節的 ${rows.length} 筆研究摘錄與出處`}</summary>
     <ol className="findings">
       {rows.map(f => (
         <li key={f.id} id={`f-${f.id}`}>
@@ -15,6 +20,7 @@ function Findings({ l, topic }: { l: LocaleCode; topic?: string }) {
         </li>
       ))}
     </ol>
+    </details>
   )
 }
 
@@ -26,6 +32,8 @@ export function ReportPage({ l }: { l: LocaleCode }) {
       {r.blocks.map((b, i) => {
         if (b.type === 'html') return <div key={i} className="report-body" dangerouslySetInnerHTML={{ __html: b.html }} />
         if (b.name === 'chart:exposure-by-group') return <ExposureByGroup key={i} l={l} />
+        if (b.name.startsWith('chart:')) return <ChartById key={i} id={b.name.slice(6)} l={l} />
+        if (b.name === 'lookup') return <JobLookup key={i} l={l} />
         if (b.name.startsWith('findings')) return <Findings key={i} l={l} topic={b.name.split(':')[1]} />
         return null
       })}

@@ -45,6 +45,9 @@ export function buildContent() {
   const occupations = readJson('atlas/occupations.json', [])
   const emerging = readJson('emerging.json', [])
   const findings = readJson('report/findings.json', [])
+  const charts = readJson('report/charts.json', { charts: [] }).charts
+  const findingIds = new Set(findings.map(f => f.id))
+  for (const c of charts) for (const id of [c.finding, ...(c.also || [])]) if (!findingIds.has(id)) fail(`report/charts.json 的 ${c.id} 指到不存在的研究摘錄 ${id}`)
   const occIds = new Set(occupations.map(o => o.id))
   if (occIds.size !== occupations.length) fail('atlas/occupations.json 有重複的 id')
   for (const o of occupations) if (!/^[a-z0-9-]+$/.test(o.id)) fail(`職業 id 只能用小寫英文、數字、連字號：${o.id}`)
@@ -61,6 +64,8 @@ export function buildContent() {
     const f = C(`report/report.${l.code}.md`)
     if (!fs.existsSync(f)) continue
     const { data, content } = matter(fs.readFileSync(f, 'utf8'))
+    for (const m of content.matchAll(/^\{\{chart:(.+?)\}\}/gm)) if (m[1] !== 'exposure-by-group' && !charts.some(c => c.id === m[1])) fail(`report.${l.code}.md 用了不存在的圖表 ${m[1]}`)
+    for (const m of content.matchAll(/^\{\{findings:(.+?)\}\}/gm)) for (const t of m[1].split(',')) if (!findings.some(f => f.topic === t)) fail(`report.${l.code}.md 的 findings:${t} 沒有任何摘錄`)
     const parts = content.split(/^\{\{(.+?)\}\}\s*$/m)
     const blocks = parts.map((t, i) => i % 2 ? { type: 'widget', name: t.trim() } : { type: 'html', html: marked.parse(t.trim()) }).filter(b => b.type === 'widget' || b.html)
     report[l.code] = { title: data.title, subtitle: data.subtitle || '', blocks }
@@ -93,7 +98,7 @@ export function buildContent() {
     const file = path.join(OUT, name), next = JSON.stringify(obj, null, 2) + '\n'
     if (!fs.existsSync(file) || fs.readFileSync(file, 'utf8') !== next) fs.writeFileSync(file, next)
   }
-  write('content.json', { locales: LOCALES, ui, origin, jobs, map, occupations, emerging, findings, report, built: new Date().toISOString().slice(0, 10) })
+  write('content.json', { locales: LOCALES, ui, origin, jobs, map, occupations, emerging, findings, charts, report, built: new Date().toISOString().slice(0, 10) })
   write('routes.json', routes)
   return { jobs: jobs.length, occupations: occupations.length, emerging: emerging.length, findings: findings.length, routes: routes.length }
 }

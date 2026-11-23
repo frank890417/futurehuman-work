@@ -408,3 +408,65 @@ main.wide { max-width: 1180px; margin: 0 auto; padding: 72px clamp(24px, 5vw, 64
 .ex-n small { font-size: 13px; font-weight: 400; color: var(--muted); margin-left: 6px; letter-spacing: 0; }
 .explore strong { font-size: 20px; }
 .explore span:last-child { font-size: 15px; color: var(--muted); line-height: 1.7; }
+
+/* ── 報告圖表 ─────────────────────────────── */
+.viz { margin: 36px 0 40px; padding: 24px 24px 18px; border: 1px solid var(--line); background: var(--paper-2); font-family: var(--sans); }
+.viz-title { font-family: var(--serif); font-size: 18px; font-weight: 600; line-height: 1.5; margin: 0 0 18px; color: var(--ink); }
+.viz-note { margin: 16px 0 0; font-size: 12.5px; line-height: 1.7; color: var(--muted); text-align: left !important; }
+.viz-src a { color: var(--muted); }
+.viz-legend { list-style: none; margin: 14px 0 0; padding: 0; display: grid; gap: 6px; font-size: 14px; }
+.viz-legend li { display: flex; align-items: baseline; gap: 8px; cursor: default; outline: none; }
+.viz-legend li strong { font-family: var(--mono); min-width: 2.2em; text-align: right; }
+.viz-pairs .viz-legend, .viz-pairs .viz-legend { display: flex; flex-wrap: wrap; gap: 6px 18px; margin: 0 0 14px; }
+
+.dots { display: grid; grid-template-columns: repeat(20, 1fr); gap: 5px; max-width: 520px; }
+.dot { aspect-ratio: 1; border-radius: 50%; transition: opacity 0.2s, transform 0.2s; }
+.dot.lv-none { background: var(--line-2); }
+.dot.faint { opacity: 0.15; transform: scale(0.8); }
+
+.hbars, .pairs { display: grid; gap: 12px; }
+.hbar, .pair { display: grid; grid-template-columns: minmax(110px, 13em) 1fr; gap: 14px; align-items: center; font-size: 14px; }
+.hbar-label { color: var(--muted); line-height: 1.5; }
+.hbar-track { position: relative; display: flex; align-items: center; height: 26px; }
+.hbar-fill { display: block; height: 100%; border-radius: 2px; min-width: 2px; }
+.hbar-track b { font-family: var(--mono); font-weight: 500; font-size: 13px; margin-left: 8px; color: var(--ink); white-space: nowrap; }
+.pair-bars { display: grid; gap: 4px; }
+.pair-bars .hbar-track { height: 18px; }
+.diverging .hbar-track { justify-content: flex-start; padding-left: 50%; }
+.diverging .hbar-track::before { content: ""; position: absolute; left: 50%; top: -4px; bottom: -4px; border-left: 1px solid var(--line-2); }
+.diverging .hbar-fill.neg { position: absolute; right: 50%; }
+.diverging .hbar { grid-template-columns: minmax(110px, 13em) 1fr 4.5em; }
+.hbar-val { font-family: var(--mono); font-weight: 500; font-size: 14px; color: var(--ink); text-align: right; }
+
+.tl { width: 100%; height: auto; overflow: visible; font-family: var(--mono); font-size: 12px; }
+.tl text { fill: var(--muted); }
+.tl .grid { stroke: var(--line); stroke-width: 1; }
+.tl .mark { stroke: var(--accent); stroke-dasharray: 3 4; }
+.tl .mark-t { fill: var(--accent); font-family: var(--sans); }
+.tl-s polyline { fill: none; stroke-width: 2.5; }
+.tl-s.lv-low polyline, .tl-s.lv-low circle { stroke: var(--lv-low); } .tl-s.lv-low circle { fill: var(--lv-low); }
+.tl-s.lv-high polyline, .tl-s.lv-high circle { stroke: var(--lv-high); } .tl-s.lv-high circle { fill: var(--lv-high); }
+.tl-s { background: none !important; }
+.tl-s text { fill: var(--ink); }
+.tl-label { font-family: var(--sans); font-size: 13px; }
+
+.tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; }
+.tile { display: grid; gap: 8px; align-content: start; padding: 16px; border: 1px solid var(--line); background: var(--paper); }
+.tile strong { font: 600 40px/1 var(--sans); color: var(--accent); letter-spacing: -0.02em; }
+.tile span { font-size: 13.5px; line-height: 1.6; color: var(--muted); }
+
+.findings-box { margin: 8px 0 40px; font-family: var(--sans); }
+.findings-box summary { cursor: pointer; font-size: 14px; color: var(--accent); padding: 8px 0; }
+.findings-box[open] summary { margin-bottom: 8px; }
+
+.lookup select { font: inherit; font-size: 15px; padding: 8px 10px; border: 1px solid var(--line); border-radius: 6px; background: var(--paper); color: var(--ink); max-width: 100%; }
+.lookup-card { margin-top: 16px; }
+.lookup-card p { font-family: var(--serif); font-size: 16px; line-height: 1.85; margin: 0 0 10px; text-align: left !important; }
+.lookup-top { display: flex; align-items: center; gap: 12px; }
+.lookup-top strong { font-size: 20px; }
+.h-inline { display: block; font-family: var(--sans); font-size: 12px; letter-spacing: 0.12em; color: var(--accent); }
+
+@media (max-width: 600px) {
+  .dots { gap: 3px; }
+  .hbar, .pair { grid-template-columns: 1fr; gap: 4px; }
+}

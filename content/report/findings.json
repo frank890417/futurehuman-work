@@ -1,0 +1,642 @@
+[
+  {
+    "id": "ilo-global-exposure-one-in-four",
+    "topic": "exposure",
+    "claim_en": "The ILO's 2025 refined index finds that one in four workers worldwide (24%) is in an occupation with some generative-AI exposure, and 3.3% of global employment falls in the highest exposure gradient.",
+    "claim_zh": "國際勞工組織 2025 年更新的指數發現，全球每四名工作者就有一人（24%）從事具有某種程度生成式 AI 曝露的職業，其中 3.3% 的全球就業落在最高曝露等級。",
+    "figure": "one in four workers (24%); 3.3% in Gradient 4",
+    "source": {
+      "title": "Generative AI and Jobs: A Refined Global Index of Occupational Exposure (ILO Working Paper 140)",
+      "publisher": "International Labour Organization (with NASK-PIB)",
+      "year": 2025,
+      "url": "https://doi.org/10.54394/HETP0387",
+      "locator": "Abstract, p. 1; Section 10 'Revised global employment estimates' and Conclusions, pp. 43-47"
+    },
+    "caveat_en": "Exposure is an upper bound on tasks GenAI could technically perform as of early 2025, not a forecast of job loss; the ILO stresses transformation of jobs is the most likely impact and the estimate ignores new jobs created.",
+    "caveat_zh": "曝露度是指生成式 AI 在 2025 年初技術上可能執行的任務上限，不是失業預測。國際勞工組織強調最可能的影響是工作內容轉型，而且這個估計沒有計入新創造的工作。"
+  },
+  {
+    "id": "ilo-exposure-by-income",
+    "topic": "exposure",
+    "claim_en": "Exposure rises with national income: 34% of employment in high-income countries is in an exposed occupation, versus 11% in low-income countries.",
+    "claim_zh": "曝露程度隨國家所得提高而上升，高所得國家有 34% 的就業屬於曝露職業，低所得國家只有 11%。",
+    "figure": "34% (HICs) vs 11% (LICs)",
+    "source": {
+      "title": "Generative AI and Jobs: A Refined Global Index of Occupational Exposure (ILO Working Paper 140)",
+      "publisher": "International Labour Organization (with NASK-PIB)",
+      "year": 2025,
+      "url": "https://doi.org/10.54394/HETP0387",
+      "locator": "Abstract, p. 1; Section 10, p. 44 (Figure 20)"
+    },
+    "caveat_en": "Reflects occupational structure, not adoption; ILO WP166 (2026) argues these occupation-based measures overstate exposure in developing countries because workers there perform fewer non-routine analytical tasks within the same occupation.",
+    "caveat_zh": "這反映的是職業結構而非實際採用。國際勞工組織 2026 年的第 166 號工作論文指出，以職業為基礎的指標會高估開發中國家的曝露度，因為同一職業在當地執行的非例行分析任務較少。"
+  },
+  {
+    "id": "ilo-clerical-highest-professional-rising",
+    "topic": "exposure",
+    "claim_en": "Clerical occupations remain the most exposed in the ILO index, while some professional roles moved up: financial analysts and web and multimedia developers entered Gradient 4, and bank tellers, translators, applications programmers and investment advisers rose into Gradient 3.",
+    "claim_zh": "在國際勞工組織的指數中，文書職業仍是曝露度最高的類別，同時部分專業職務的曝露度上升：財務分析師與網頁及多媒體開發人員進入第 4 級，銀行櫃員、翻譯人員、應用程式設計師與投資顧問升至第 3 級。",
+    "figure": "Clerical highest; 4 occupations named in Gradient 3, 2 in Gradient 4 with increased exposure",
+    "source": {
+      "title": "Generative AI and Jobs: A Refined Global Index of Occupational Exposure (ILO Working Paper 140)",
+      "publisher": "International Labour Organization (with NASK-PIB)",
+      "year": 2025,
+      "url": "https://doi.org/10.54394/HETP0387",
+      "locator": "Abstract, p. 1; Conclusions, pp. 46-47"
+    },
+    "caveat_en": "Gradient placement is based on task scoring by surveyed workers, experts and an AI model; it describes technical potential, and the ILO notes the 'bundle of tasks' in most jobs buffers against full automation.",
+    "caveat_zh": "曝露等級是依受訪工作者、專家與 AI 模型對任務的評分而定，描述的是技術潛力。國際勞工組織也指出，多數工作由一組任務構成，這本身就能緩衝完全自動化。"
+  },
+  {
+    "id": "imf-ai-exposure-40-percent",
+    "topic": "exposure",
+    "claim_en": "IMF staff analysis estimates that almost 40% of global employment is exposed to AI, about 60% of jobs in advanced economies, 40% in emerging markets and 26% in low-income countries, with roughly half of exposed jobs likely to benefit from AI integration.",
+    "claim_zh": "國際貨幣基金組織的分析估計，全球近 40% 的就業曝露於 AI，先進經濟體約 60%，新興市場 40%，低所得國家 26%，而曝露的工作中大約一半可能因導入 AI 而受益。",
+    "figure": "almost 40% global; about 60% advanced; 40% emerging; 26% low-income; roughly half of exposed jobs may benefit",
+    "source": {
+      "title": "AI Will Transform the Global Economy. Let's Make Sure It Benefits Humanity (blog summarising Staff Discussion Note SDN/2024/001, 'Gen-AI: Artificial Intelligence and the Future of Work')",
+      "publisher": "International Monetary Fund (Kristalina Georgieva)",
+      "year": 2024,
+      "url": "https://www.imf.org/en/Blogs/Articles/2024/01/14/ai-will-transform-the-global-economy-lets-make-sure-it-benefits-humanity",
+      "locator": "Blog body, paragraphs on exposure and complementarity"
+    },
+    "caveat_en": "Covers 'AI' broadly with a different method from the ILO's GenAI index, so the 40% and the ILO's 24% are not directly comparable. Figures were read from the IMF blog; the Staff Discussion Note PDF itself could not be accessed (403).",
+    "caveat_zh": "這裡的 AI 是廣義定義，方法也和國際勞工組織的生成式 AI 指數不同，因此 40% 與 24% 不能直接比較。數字取自 IMF 部落格文章，原始的工作人員討論文件 PDF 無法開啟。"
+  },
+  {
+    "id": "eloundou-gpts-task-exposure",
+    "topic": "exposure",
+    "claim_en": "OpenAI and University of Pennsylvania researchers estimate that about 80% of the US workforce could have at least 10% of their work tasks affected by LLMs, and about 19% could see at least half of their tasks affected.",
+    "claim_zh": "OpenAI 與賓州大學的研究人員估計，美國約 80% 的勞動力至少有 10% 的工作任務可能受到大型語言模型影響，約 19% 的工作者可能有一半以上的任務受影響。",
+    "figure": "about 80% (>=10% of tasks); about 19% (>=50% of tasks)",
+    "source": {
+      "title": "GPTs are GPTs: An Early Look at the Labor Market Impact Potential of Large Language Models (arXiv v5 working paper; later published in Science, 2024)",
+      "publisher": "OpenAI / OpenResearch / University of Pennsylvania (Eloundou, Manning, Mishkin, Rock)",
+      "year": 2023,
+      "url": "https://arxiv.org/abs/2303.10130",
+      "locator": "Abstract, p. 1"
+    },
+    "caveat_en": "Figures are from the August 2023 working paper; the Science 2024 version could not be accessed and its headline numbers may differ. 'Affected' means a task could be done at least 50% faster at equal quality, not that it will be automated; no adoption timeline is implied.",
+    "caveat_zh": "數字來自 2023 年 8 月的工作論文版本，2024 年刊登於 Science 的版本無法開啟，標題數字可能不同。「受影響」指任務在同等品質下可快至少一半完成，不代表會被自動化，也不含任何採用時程。"
+  },
+  {
+    "id": "anthropic-observed-exposure-top-occupations",
+    "topic": "exposure",
+    "claim_en": "Anthropic's 'observed exposure' measure, which combines theoretical capability with real Claude usage, puts Computer Programmers at 75% task coverage and Data Entry Keyers at 67%, while 30% of US workers have zero coverage.",
+    "claim_zh": "Anthropic 提出結合理論能力與實際 Claude 使用資料的「觀察曝露」指標，電腦程式設計師的任務涵蓋率為 75%，資料輸入人員為 67%，而美國有 30% 的工作者涵蓋率為零。",
+    "figure": "75% (programmers); 67% (data entry keyers); 30% of workers at zero coverage",
+    "source": {
+      "title": "Labor market impacts of AI: A new measure and early evidence",
+      "publisher": "Anthropic (Massenkoff, McCrory)",
+      "year": 2026,
+      "url": "https://www.anthropic.com/research/labor-market-impacts",
+      "locator": "Section on most exposed occupations (Figure 3) and zero-coverage discussion"
+    },
+    "caveat_en": "Based on one company's product usage, so it reflects who uses Claude; zero coverage partly reflects tasks too rare in the data to pass a minimum threshold, not proof that AI cannot do them.",
+    "caveat_zh": "這是單一公司產品的使用資料，反映的是誰在用 Claude。涵蓋率為零有一部分是因為相關任務在資料中太少，未達最低門檻，不代表 AI 做不到。"
+  },
+  {
+    "id": "ilo-wb-digital-divide-augmentation",
+    "topic": "exposure",
+    "claim_en": "An ILO and World Bank study of 135 countries finds 441.8 million jobs in augmentation-oriented exposure gradients, of which 66.9 million (15.1%) lack internet access, so developing countries may feel GenAI's disruption faster than its productivity benefits.",
+    "claim_zh": "國際勞工組織與世界銀行針對 135 個國家的研究發現，有 4 億 4180 萬個工作屬於以增強為主的曝露等級，其中 6690 萬個（15.1%）沒有網路連線，因此開發中國家可能先感受到生成式 AI 的衝擊，之後才享受到生產力的好處。",
+    "figure": "441.8 million jobs; 66.9 million (15.1%) without internet",
+    "source": {
+      "title": "Disruption without Dividend? How the Digital Divide and Task Differences Split GenAI's Global Impact (ILO Working Paper 166)",
+      "publisher": "International Labour Organization and World Bank",
+      "year": 2026,
+      "url": "https://www.ilo.org/sites/default/files/2026-03/wp166_web.pdf",
+      "locator": "Abstract, p. 1; Section on digital gap, p. 16 (PDF p. 19)"
+    },
+    "caveat_en": "Internet access is a coarse proxy for ability to use GenAI; the sample is limited to countries with detailed microdata (about two-thirds of global employment).",
+    "caveat_zh": "有無網路只是能否使用生成式 AI 的粗略指標，樣本也只涵蓋有詳細微觀資料的國家，約占全球就業三分之二。"
+  },
+  {
+    "id": "ilo-gender-gap-gradient4",
+    "topic": "gender",
+    "claim_en": "Women are more exposed than men: 4.7% of female employment worldwide is in the highest GenAI exposure gradient versus 2.4% of male employment, widening to 9.6% versus 3.5% in high-income countries.",
+    "claim_zh": "女性的曝露程度高於男性，全球女性就業有 4.7% 落在生成式 AI 最高曝露等級，男性為 2.4%，在高所得國家差距擴大為 9.6% 對 3.5%。",
+    "figure": "4.7% female vs 2.4% male (world); 9.6% vs 3.5% (HICs)",
+    "source": {
+      "title": "Generative AI and Jobs: A Refined Global Index of Occupational Exposure (ILO Working Paper 140)",
+      "publisher": "International Labour Organization (with NASK-PIB)",
+      "year": 2025,
+      "url": "https://doi.org/10.54394/HETP0387",
+      "locator": "Abstract, p. 1; Section 10, pp. 43-44"
+    },
+    "caveat_en": "Driven by women's over-representation in clerical work; exposure is not displacement, and in HICs 41% of female versus 28% of male employment is exposed overall.",
+    "caveat_zh": "差距主要來自女性在文書工作中比例較高。曝露不等於被取代。在高所得國家，女性就業整體有 41% 具曝露性，男性為 28%。"
+  },
+  {
+    "id": "anthropic-exposed-workers-profile",
+    "topic": "gender",
+    "claim_en": "In US data from just before ChatGPT's launch, workers in the most AI-exposed quartile were 16 percentage points more likely to be female, earned 47% more on average, and were nearly four times as likely to hold a graduate degree (17.4% versus 4.5%) as workers with zero exposure.",
+    "claim_zh": "根據 ChatGPT 推出前夕的美國資料，AI 曝露度最高四分之一的工作者，女性比例比零曝露者高 16 個百分點，平均收入高 47%，擁有研究所學歷的比例約為四倍（17.4% 對 4.5%）。",
+    "figure": "+16 pp female; +47% earnings; 17.4% vs 4.5% graduate degrees",
+    "source": {
+      "title": "Labor market impacts of AI: A new measure and early evidence",
+      "publisher": "Anthropic (Massenkoff, McCrory)",
+      "year": 2026,
+      "url": "https://www.anthropic.com/research/labor-market-impacts",
+      "locator": "Section comparing exposed and unexposed workers (CPS, Aug-Oct 2022)"
+    },
+    "caveat_en": "US Current Population Survey only; describes who is exposed, not who has lost work.",
+    "caveat_zh": "只使用美國當期人口調查資料，描述的是誰曝露，不是誰失去工作。"
+  },
+  {
+    "id": "wef-ai-jobs-11m-created-9m-displaced",
+    "topic": "displacement",
+    "claim_en": "Employers surveyed by the WEF expect AI and information-processing technology to create 11 million jobs and displace 9 million between 2025 and 2030.",
+    "claim_zh": "世界經濟論壇調查的雇主預期，AI 與資訊處理技術在 2025 至 2030 年間將創造 1100 萬個工作，同時取代 900 萬個工作。",
+    "figure": "11 million created; 9 million displaced",
+    "source": {
+      "title": "Future of Jobs Report 2025",
+      "publisher": "World Economic Forum",
+      "year": 2025,
+      "url": "https://reports.weforum.org/docs/WEF_Future_of_Jobs_Report_2025.pdf",
+      "locator": "Chapter 2, 'Technological change', p. 24 (PDF p. 25)"
+    },
+    "caveat_en": "An extrapolation of employer expectations onto ILO employment data, not observed outcomes; robotics and autonomous systems are the largest net displacer (-5 million).",
+    "caveat_zh": "這是把雇主預期套用到國際勞工組織就業資料的推估，不是實際結果。淨取代最多的技術其實是機器人與自主系統（淨減 500 萬個）。"
+  },
+  {
+    "id": "wef-fastest-declining-clerical",
+    "topic": "displacement",
+    "claim_en": "Clerical and secretarial workers such as cashiers, ticket clerks and administrative assistants are expected to see the largest absolute decline to 2030, and the fastest-declining roles include postal service clerks, bank tellers and data entry clerks, with graphic designers and legal secretaries just outside the top 10 fastest-declining for the first time.",
+    "claim_zh": "到 2030 年，收銀員、售票員、行政助理等文書與秘書人員預計是絕對人數減少最多的職類，衰退最快的職務包括郵務人員、銀行櫃員與資料輸入人員，平面設計師與法務秘書也首次出現在衰退最快前 10 名的邊緣。",
+    "figure": "largest absolute decline: clerical and secretarial; graphic designers just outside top 10 fastest-declining",
+    "source": {
+      "title": "Future of Jobs Report 2025",
+      "publisher": "World Economic Forum",
+      "year": 2025,
+      "url": "https://reports.weforum.org/docs/WEF_Future_of_Jobs_Report_2025.pdf",
+      "locator": "Key findings, p. 5 (PDF p. 6); Chapter 2, pp. 24-25 (PDF pp. 25-26)"
+    },
+    "caveat_en": "Employer-survey expectations; the report notes graphic designers were a moderately growing job in its 2023 edition, showing how quickly these projections shift.",
+    "caveat_zh": "這是雇主調查的預期。報告指出平面設計師在 2023 年版還被列為溫和成長的職業，可見這類預測變動很快。"
+  },
+  {
+    "id": "wef-employers-reduce-workforce-ai",
+    "topic": "displacement",
+    "claim_en": "40% of employers surveyed by the WEF anticipate reducing their workforce where AI can automate tasks, while half plan to reorient their business in response to AI and two-thirds plan to hire talent with specific AI skills.",
+    "claim_zh": "世界經濟論壇調查中有 40% 的雇主預期在 AI 能自動化任務的地方縮減人力，同時有一半計畫因應 AI 調整業務方向，三分之二計畫招募具備特定 AI 技能的人才。",
+    "figure": "40% reduce workforce; 50% reorient; two-thirds hire AI skills",
+    "source": {
+      "title": "Future of Jobs Report 2025",
+      "publisher": "World Economic Forum",
+      "year": 2025,
+      "url": "https://reports.weforum.org/docs/WEF_Future_of_Jobs_Report_2025.pdf",
+      "locator": "Key findings, p. 5 (PDF p. 6)"
+    },
+    "caveat_en": "Intentions of over 1,000 large employers, not realised cuts; large firms are not representative of all employers.",
+    "caveat_zh": "這是 1000 多家大型雇主的意向，不是已發生的裁員，大型企業也不能代表所有雇主。"
+  },
+  {
+    "id": "yale-occupational-mix-modest",
+    "topic": "displacement",
+    "claim_en": "Nearly three years after ChatGPT's launch, the US occupational mix has shifted only about 1 percentage point faster than during the early internet era, and measures of AI exposure, automation and augmentation show no relationship to changes in employment or unemployment.",
+    "claim_zh": "ChatGPT 推出近三年後，美國職業結構的變動速度只比網際網路普及初期快約 1 個百分點，而 AI 曝露、自動化與增強等指標都和就業或失業的變化沒有關聯。",
+    "figure": "about 1 percentage point higher than the internet era path",
+    "source": {
+      "title": "Evaluating the Impact of AI on the Labor Market: Current State of Affairs",
+      "publisher": "The Budget Lab at Yale (with Brookings)",
+      "year": 2025,
+      "url": "https://budgetlab.yale.edu/research/evaluating-impact-ai-labor-market-current-state-affairs",
+      "locator": "Key Takeaways 1-2; occupational-mix section, pp. 3-4 (published 1 Oct 2025)"
+    },
+    "caveat_en": "Aggregate data can mask concentrated effects (e.g. on young workers); the shift began in 2021, before GenAI. The Budget Lab's tracker updated 15 Sept 2026 still reports no clear AI-related labour-market footprint (https://budgetlab.yale.edu/sites/default/files/page_to_pdf/1419/publication_1419.pdf).",
+    "caveat_zh": "總體資料可能掩蓋集中在特定族群的影響，例如年輕工作者。職業結構的變化從 2021 年就開始，早於生成式 AI。耶魯預算實驗室 2026 年 9 月 15 日更新的追蹤報告仍表示看不到明確與 AI 相關的勞動市場痕跡。"
+  },
+  {
+    "id": "aiindex-orgs-expect-workforce-cuts",
+    "topic": "displacement",
+    "claim_en": "One-third of organisations surveyed for the 2026 AI Index expect AI to reduce their workforce in the coming year, even though large-scale job losses have not yet appeared in overall employment data, and almost half expect little or no change.",
+    "claim_zh": "2026 年 AI 指數報告中，有三分之一受訪組織預期 AI 會在未來一年減少其人力，但整體就業資料目前還沒有出現大規模失業，另有近一半的組織預期幾乎沒有變化。",
+    "figure": "one-third expect reductions; almost half expect little or no change",
+    "source": {
+      "title": "AI Index Report 2026, Chapter 4: Economy",
+      "publisher": "Stanford HAI",
+      "year": 2026,
+      "url": "https://hai.stanford.edu/assets/files/ai_index_report_2026_chapter_4_economy.pdf",
+      "locator": "Chapter 4 Highlights, item 8, p. 173"
+    },
+    "caveat_en": "Self-reported expectations from a corporate survey reproduced in the AI Index; anticipated reductions exceed those already observed in nearly all functions.",
+    "caveat_zh": "這是 AI 指數引用的企業調查自評預期，幾乎所有部門預期的減幅都大於已經觀察到的減幅。"
+  },
+  {
+    "id": "canaries-young-workers-19pct-gap",
+    "topic": "young-workers",
+    "claim_en": "Using ADP payroll data through June 2026, Stanford researchers find employment of 22-25-year-olds in the most AI-exposed occupations now stands 19% below where it would be had it kept pace with less-exposed peers, with no comparable gap for experienced workers; in levels it fell about 11% from November 2022 while the least-exposed group grew about 10%.",
+    "claim_zh": "史丹佛研究者使用至 2026 年 6 月的 ADP 薪資資料發現，AI 曝露度最高職業中 22 至 25 歲工作者的就業，比照曝露度較低同齡者的成長軌跡低了 19%，資深工作者則沒有類似落差。以絕對數字看，這群人自 2022 年 11 月以來減少約 11%，曝露度最低的群組則成長約 10%。",
+    "figure": "19% below kept-pace counterfactual; about -11% vs about +10% in levels",
+    "source": {
+      "title": "Canaries in the Coal Mine? Six Facts about the Recent Employment Effects of Artificial Intelligence (August 2026 version)",
+      "publisher": "Stanford Digital Economy Lab (Brynjolfsson, Chandar, Chen)",
+      "year": 2026,
+      "url": "https://digitaleconomy.stanford.edu/app/uploads/2026/08/Canaries_August2026.pdf",
+      "locator": "Abstract, p. 1; Introduction, pp. 2-3; Section on age, pp. 10-11"
+    },
+    "caveat_en": "Descriptive, not causal; the gap attenuates when controlling for education, shows some pre-GenAI divergence, and is larger in ADP than in national survey benchmarks. Earlier versions headlined regression estimates of 13% (July 2025 data) and 16% (Sept 2025 data), which measure something different. Overall employment of 22-25-year-olds was roughly flat (-1.9%).",
+    "caveat_zh": "這是描述性結果而非因果推論。控制教育程度後差距會縮小，部分落差在生成式 AI 出現前就已存在，ADP 樣本的落差也大於全國調查。早期版本的 13%（2025 年 7 月資料）與 16%（2025 年 9 月資料）是迴歸估計，衡量方式不同。22 至 25 歲整體就業大致持平（減少 1.9%）。"
+  },
+  {
+    "id": "canaries-substitution-vs-complement",
+    "topic": "young-workers",
+    "claim_en": "The Stanford study finds the decline for young workers operates mainly through reduced hiring rather than more separations, and is concentrated in occupations where AI usage primarily substitutes for human tasks, while employment is flat or rising where AI primarily complements workers; about 60% of occupations in the least-exposed quintile saw rising early-career employment versus about 30% in the most-exposed quintile.",
+    "claim_zh": "史丹佛的研究發現，年輕工作者就業下滑主要來自招募減少而非離職增加，而且集中在 AI 主要用來替代人力任務的職業，在 AI 主要用來輔助工作者的職業中，就業持平或上升。曝露度最低的五分位中約 60% 的職業早期職涯就業上升，曝露度最高的五分位只有約 30%。",
+    "figure": "about 60% (Q1) vs about 30% (Q5) of occupations with rising early-career employment; facts (4) and (5)",
+    "source": {
+      "title": "Canaries in the Coal Mine? Six Facts about the Recent Employment Effects of Artificial Intelligence (August 2026 version)",
+      "publisher": "Stanford Digital Economy Lab (Brynjolfsson, Chandar, Chen)",
+      "year": 2026,
+      "url": "https://digitaleconomy.stanford.edu/app/uploads/2026/08/Canaries_August2026.pdf",
+      "locator": "Abstract, p. 1 (facts 4 and 5); Section on age, p. 11"
+    },
+    "caveat_en": "Automation/augmentation classification comes from Anthropic Economic Index usage data mapped to occupations, which reflects one platform's users.",
+    "caveat_zh": "自動化與增強的分類來自 Anthropic 經濟指數的使用資料對應到職業，只反映單一平台的使用者。"
+  },
+  {
+    "id": "aiindex-young-software-developers",
+    "topic": "young-workers",
+    "claim_en": "By September 2025, US employment of software developers aged 22-25 had fallen close to 20% from its 2022 peak, even as headcount for older age groups continued to grow.",
+    "claim_zh": "到 2025 年 9 月，美國 22 至 25 歲軟體開發人員的就業人數已比 2022 年高峰減少將近 20%，而年長族群的人數仍持續成長。",
+    "figure": "close to 20% decline from 2022 peak",
+    "source": {
+      "title": "AI Index Report 2026, Chapter 4: Economy",
+      "publisher": "Stanford HAI",
+      "year": 2026,
+      "url": "https://hai.stanford.edu/assets/files/ai_index_report_2026_chapter_4_economy.pdf",
+      "locator": "Section 4.4, discussion of Figure 4.4.29, p. 221 (PDF p. 51)"
+    },
+    "caveat_en": "Reproduces the Brynjolfsson et al. ADP analysis rather than independent data; the chapter highlight (p. 173) words the same figure as 'nearly 20% from 2024', an internal inconsistency, so cite the body text.",
+    "caveat_zh": "這是轉引 Brynjolfsson 等人的 ADP 分析，不是獨立資料。章節重點頁（第 173 頁）把同一數字寫成「較 2024 年下降近 20%」，前後不一致，引用時應以內文為準。"
+  },
+  {
+    "id": "anthropic-job-finding-rate-young",
+    "topic": "young-workers",
+    "claim_en": "Anthropic finds no systematic rise in unemployment for highly exposed US workers since late 2022, but the job-finding rate of 22-25-year-olds entering the most exposed occupations is about 14% lower than in 2022.",
+    "claim_zh": "Anthropic 發現，自 2022 年底以來，高曝露美國工作者的失業率沒有系統性上升，但 22 至 25 歲年輕人進入高曝露職業的求職成功率比 2022 年低約 14%。",
+    "figure": "14% drop in job-finding rate (ages 22-25)",
+    "source": {
+      "title": "Labor market impacts of AI: A new measure and early evidence",
+      "publisher": "Anthropic (Massenkoff, McCrory)",
+      "year": 2026,
+      "url": "https://www.anthropic.com/research/labor-market-impacts",
+      "locator": "Section on unemployment and young workers"
+    },
+    "caveat_en": "The authors call the 14% estimate 'just barely statistically significant'; no comparable decline is seen for workers over 25.",
+    "caveat_zh": "作者自己形容這個 14% 的估計「勉強達到統計顯著」，25 歲以上的工作者則沒有類似下降。"
+  },
+  {
+    "id": "anthropic-survey-job-loss-expectations",
+    "topic": "young-workers",
+    "claim_en": "In Anthropic's 2026 survey of about 9,700 Claude users, 10% rated losing their own job in the next year as likely or very likely, but respondents worried more about junior colleagues, with over a third putting the probability that a junior colleague loses their job above 60%.",
+    "claim_zh": "在 Anthropic 2026 年對約 9700 名 Claude 使用者的調查中，10% 認為自己明年可能或很可能失去工作，但受訪者更擔心資淺同事，超過三分之一認為資淺同事明年失業的機率高於 60%。",
+    "figure": "10% (own job); over one third (junior colleague >60%)",
+    "source": {
+      "title": "Anthropic Economic Index report: Cadences",
+      "publisher": "Anthropic",
+      "year": 2026,
+      "url": "https://www.anthropic.com/research/economic-index-june-2026-report",
+      "locator": "Section 'Perceptions', subsection 'AI and jobs' (published 26 June 2026)"
+    },
+    "caveat_en": "Respondents are Claude users skewed toward knowledge and computing work (about 30% in Computer and Mathematical occupations versus 4% of US employment); not representative of all workers.",
+    "caveat_zh": "受訪者是 Claude 使用者，偏重知識與電腦相關工作（約 30% 屬於電腦與數學職業，美國整體只有 4%），不能代表所有工作者。"
+  },
+  {
+    "id": "anthropic-automation-exceeds-augmentation-2025",
+    "topic": "augmentation",
+    "claim_en": "In Anthropic's August 2025 data, 'directive' conversations in which users delegate whole tasks rose from 27% to 39% in eight months, making automation more common than augmentation on Claude.ai for the first time, while 77% of business API transcripts showed automation patterns.",
+    "claim_zh": "在 Anthropic 2025 年 8 月的資料中，使用者把整件任務交給 AI 的「指令型」對話在八個月內從 27% 升到 39%，Claude.ai 上的自動化使用首次多於增強使用，企業 API 紀錄中則有 77% 呈現自動化模式。",
+    "figure": "27% to 39% directive; 77% automation on API",
+    "source": {
+      "title": "Anthropic Economic Index report: Uneven geographic and enterprise AI adoption",
+      "publisher": "Anthropic",
+      "year": 2025,
+      "url": "https://www.anthropic.com/research/anthropic-economic-index-september-2025-report",
+      "locator": "Introduction and Chapter 1; Chapter 3 (API) (published 15 Sept 2025)"
+    },
+    "caveat_en": "Reflects one platform's users and product changes; API automation share partly reflects the programmatic nature of API access. The trend reversed by November 2025 (see next finding).",
+    "caveat_zh": "這只反映單一平台使用者與產品變化，API 的高自動化比例部分來自程式化串接的使用方式。這個趨勢到 2025 年 11 月又反轉（見下一則）。"
+  },
+  {
+    "id": "anthropic-augmentation-rebound-nov-2025",
+    "topic": "augmentation",
+    "claim_en": "By November 2025, augmented use of Claude.ai rebounded to 52% of conversations while automated use fell to 45%, after augmentation had been 56% versus 41% automated in January 2025.",
+    "claim_zh": "到 2025 年 11 月，Claude.ai 的增強型使用回升到 52%，自動化使用降到 45%，而 2025 年 1 月時增強型為 56%、自動化為 41%。",
+    "figure": "52% augmented vs 45% automated (Nov 2025); 56% vs 41% (Jan 2025)",
+    "source": {
+      "title": "Anthropic Economic Index report: Economic primitives",
+      "publisher": "Anthropic",
+      "year": 2026,
+      "url": "https://www.anthropic.com/research/anthropic-economic-index-january-2026-report",
+      "locator": "Introduction and Chapter 1 (published 15 Jan 2026)"
+    },
+    "caveat_en": "Anthropic attributes part of the swing to product changes such as file creation and memory; the split is sensitive to classifier design and to the mix of users.",
+    "caveat_zh": "Anthropic 認為部分變動來自檔案生成與記憶等產品功能，這個比例也容易受分類器設計與使用者組成影響。"
+  },
+  {
+    "id": "gdpval-expert-parity",
+    "topic": "augmentation",
+    "claim_en": "On OpenAI's GDPval benchmark of real work products from 44 occupations, expert graders judged 47.6% of Claude Opus 4.1's deliverables as better than or as good as those of human professionals averaging 14 years of experience.",
+    "claim_zh": "在 OpenAI 以 44 種職業真實工作成果建立的 GDPval 評測中，專家評審認為 Claude Opus 4.1 有 47.6% 的成果優於或等同平均具 14 年經驗的人類專業人士。",
+    "figure": "47.6% wins or ties (220-task gold subset)",
+    "source": {
+      "title": "GDPval: Evaluating AI Model Performance on Real-World Economically Valuable Tasks",
+      "publisher": "OpenAI (Patwardhan et al.)",
+      "year": 2025,
+      "url": "https://arxiv.org/abs/2510.04374",
+      "locator": "Abstract; Section 3.1, p. 5 (PDF p. 6)"
+    },
+    "caveat_en": "Tasks are well-specified, one-shot and digital; they exclude the ambiguity, iteration and interpersonal parts of real jobs. When review and redo time is counted, GPT-5's speed gain shrinks to about 1.39x and cost gain to 1.63x (Table 2), far below naive estimates.",
+    "caveat_zh": "評測任務都已清楚定義、一次完成且為數位形式，不包含真實工作中的模糊、反覆修改與人際互動。若計入審查與重做時間，GPT-5 的速度提升只剩約 1.39 倍、成本約 1.63 倍（表 2），遠低於單純估算。"
+  },
+  {
+    "id": "stlfed-time-savings",
+    "topic": "augmentation",
+    "claim_en": "A nationally representative US survey found 28% of workers used generative AI at work; users saved on average 5.4% of work hours, which equals 1.4% of total hours across all workers and implies about a 1.1% rise in aggregate productivity.",
+    "claim_zh": "一項具美國全國代表性的調查發現，28% 的工作者曾在工作中使用生成式 AI，使用者平均節省 5.4% 的工時，換算到全體工作者為總工時的 1.4%，推估可使整體生產力提高約 1.1%。",
+    "figure": "28% used; 5.4% of hours saved (users); 1.4% (all workers); 1.1% productivity",
+    "source": {
+      "title": "The Impact of Generative AI on Work Productivity",
+      "publisher": "Federal Reserve Bank of St. Louis, On the Economy blog (Bick, Blandin, Deming)",
+      "year": 2025,
+      "url": "https://www.stlouisfed.org/on-the-economy/2025/feb/impact-generative-ai-work-productivity",
+      "locator": "Blog body (27 Feb 2025), November 2024 survey results"
+    },
+    "caveat_en": "Self-reported time savings; the 1.1% productivity figure is model-based. Read via a fetch tool because the page blocks direct download.",
+    "caveat_zh": "節省工時是受訪者自評，1.1% 的生產力數字是模型推算。網頁無法直接下載，是透過擷取工具閱讀。"
+  },
+  {
+    "id": "anthropic-survey-productivity-gains",
+    "topic": "augmentation",
+    "claim_en": "Among about 9,700 surveyed Claude users, 86% report speed gains, 82% scope gains and 69% quality gains in their work, 68% say they learn more with AI, and 57% feel AI has made their skills more valuable.",
+    "claim_zh": "約 9700 名受訪的 Claude 使用者中，86% 表示工作速度提升，82% 表示能做的範圍擴大，69% 表示品質提升，68% 表示透過 AI 學到更多，57% 認為 AI 讓自己的技能更有價值。",
+    "figure": "86% speed; 82% scope; 69% quality; 68% learn more; 57% skills more valuable",
+    "source": {
+      "title": "Anthropic Economic Index report: Cadences",
+      "publisher": "Anthropic",
+      "year": 2026,
+      "url": "https://www.anthropic.com/research/economic-index-june-2026-report",
+      "locator": "Section 'Perceptions' (published 26 June 2026)"
+    },
+    "caveat_en": "Self-selected, self-reported sample of active users; likely to overstate benefits relative to the general workforce.",
+    "caveat_zh": "樣本是自願參與且自我評估的活躍使用者，相較一般勞動力可能高估好處。"
+  },
+  {
+    "id": "wef-human-machine-task-split",
+    "topic": "augmentation",
+    "claim_en": "Employers estimate that today 47% of work tasks are performed mainly by humans, 22% mainly by technology and 30% by a combination, and expect these three shares to be nearly evenly split by 2030.",
+    "claim_zh": "雇主估計目前 47% 的工作任務主要由人完成，22% 主要由技術完成，30% 由人機協作完成，並預期到 2030 年三者將接近各占三分之一。",
+    "figure": "47% human / 22% technology / 30% combination (2025)",
+    "source": {
+      "title": "Future of Jobs Report 2025",
+      "publisher": "World Economic Forum",
+      "year": 2025,
+      "url": "https://reports.weforum.org/docs/WEF_Future_of_Jobs_Report_2025.pdf",
+      "locator": "Chapter 2, 'The shifting human-machine frontier', p. 25 (PDF p. 26), Figure 2.7"
+    },
+    "caveat_en": "Employer perceptions of task allocation, not measured time use.",
+    "caveat_zh": "這是雇主對任務分配的主觀判斷，不是實際量測的工時。"
+  },
+  {
+    "id": "wef-skill-instability-39pct",
+    "topic": "skills",
+    "claim_en": "Workers can expect 39% of their existing skill sets to be transformed or become outdated over 2025-2030; if the world's workforce were 100 people, 59 would need training by 2030 and 11 would be unlikely to receive it.",
+    "claim_zh": "工作者現有技能中預計有 39% 會在 2025 至 2030 年間改變或過時，如果全球勞動力只有 100 人，到 2030 年有 59 人需要培訓，其中 11 人可能得不到所需的培訓。",
+    "figure": "39% skill instability; 59 of 100 need training; 11 unlikely to receive it",
+    "source": {
+      "title": "Future of Jobs Report 2025",
+      "publisher": "World Economic Forum",
+      "year": 2025,
+      "url": "https://reports.weforum.org/docs/WEF_Future_of_Jobs_Report_2025.pdf",
+      "locator": "Key findings, p. 5 (PDF p. 6)"
+    },
+    "caveat_en": "Skill instability has fallen from 57% (2020) and 44% (2023); the WEF links this partly to more workers (50%) having completed training. Analytical thinking remains the top core skill (7 in 10 companies) and AI and big data the fastest-growing.",
+    "caveat_zh": "技能不穩定度已從 2020 年的 57% 與 2023 年的 44% 下降，世界經濟論壇認為部分原因是完成培訓的工作者增加到 50%。分析思考仍是最重要的核心技能（10 家公司中有 7 家），AI 與大數據則是成長最快的技能。"
+  },
+  {
+    "id": "indeed-skills-transformation",
+    "topic": "skills",
+    "claim_en": "Indeed's analysis of about 2,900 skills in US job postings finds 26% of jobs posted in the past year could be 'highly' transformed by GenAI and 54% 'moderately', yet only 1% of skills fall into the 'fully transformable' category.",
+    "claim_zh": "Indeed 分析美國職缺中約 2900 項技能，發現過去一年刊登的職缺有 26% 可能被生成式 AI「高度」改變，54%「中度」改變，但只有 1% 的技能屬於可被「完全取代」的類別。",
+    "figure": "26% highly; 54% moderately; 1% of skills fully transformable; 46% of skills in a typical posting 'hybrid'",
+    "source": {
+      "title": "AI at Work Report 2025: How GenAI is Rewiring the DNA of Jobs",
+      "publisher": "Indeed Hiring Lab",
+      "year": 2025,
+      "url": "https://www.hiringlab.org/2025/09/23/ai-at-work-report-2025-how-genai-is-rewiring-the-dna-of-jobs/",
+      "locator": "Key points; Conclusion; Methodology"
+    },
+    "caveat_en": "Transformation scores were assessed using GenAI models themselves; US postings only. The full PDF could not be downloaded, so figures come from the report's web version.",
+    "caveat_zh": "轉型程度是用生成式 AI 模型本身評估的，而且只涵蓋美國職缺。完整 PDF 無法下載，數字取自報告網頁版。"
+  },
+  {
+    "id": "anthropic-deskilling-net",
+    "topic": "skills",
+    "claim_en": "Tasks Claude is observed performing require on average 14.4 years of predicted education versus 13.2 years for all tasks in the economy, so removing them would on net deskill jobs, for example travel agents and technical writers, while upskilling others such as property managers.",
+    "claim_zh": "Claude 被觀察到執行的任務，平均需要 14.4 年的教育程度，高於整體經濟所有任務的 13.2 年，因此移除這些任務的淨效果是讓工作去技能化，例如旅行社人員與技術文件寫作者，但對物業經理等職業則是提升技能層次。",
+    "figure": "14.4 vs 13.2 years of education",
+    "source": {
+      "title": "Anthropic Economic Index report: Economic primitives",
+      "publisher": "Anthropic",
+      "year": 2026,
+      "url": "https://www.anthropic.com/research/anthropic-economic-index-january-2026-report",
+      "locator": "Section 'Deskilling and upskilling of occupations' (published 15 Jan 2026)"
+    },
+    "caveat_en": "A mechanical task-removal exercise that assumes covered tasks disappear from jobs; it ignores new tasks workers might take on.",
+    "caveat_zh": "這是機械式的任務移除推演，假設被涵蓋的任務會從工作中消失，沒有考慮工作者可能承接的新任務。"
+  },
+  {
+    "id": "wef-170m-created-net-78m",
+    "topic": "creation",
+    "claim_en": "The WEF projects that macrotrends will create 170 million jobs (14% of today's employment) and displace 92 million (8%) between 2025 and 2030, a net gain of 78 million jobs (7%).",
+    "claim_zh": "世界經濟論壇推估，2025 至 2030 年間各項大趨勢將創造 1 億 7000 萬個工作（相當於現有就業的 14%），並取代 9200 萬個（8%），淨增加 7800 萬個工作（7%）。",
+    "figure": "170 million created; 92 million displaced; net 78 million",
+    "source": {
+      "title": "Future of Jobs Report 2025",
+      "publisher": "World Economic Forum",
+      "year": 2025,
+      "url": "https://reports.weforum.org/docs/WEF_Future_of_Jobs_Report_2025.pdf",
+      "locator": "Key findings, p. 4; Section 2.1 and Figure 2.1, p. 17 (PDF p. 18)"
+    },
+    "caveat_en": "Covers all macrotrends (technology, green transition, demographics, economics), not AI alone; based on 1.2 billion formal jobs in the dataset and on employer expectations. Largest absolute growth is in frontline roles such as farmworkers and delivery drivers, not tech.",
+    "caveat_zh": "涵蓋所有大趨勢，包括科技、綠色轉型、人口與經濟，不是只算 AI。推估基礎是資料集中的 12 億個正式工作與雇主預期。絕對數量成長最多的是農場工人與外送司機等第一線職務，而非科技職。"
+  },
+  {
+    "id": "aiindex-ai-skill-postings",
+    "topic": "creation",
+    "claim_en": "In 2025, 2.6% of US job postings required AI skills, versus 4.69% in Singapore, and mentions of generative AI skills in US AI job postings grew 111% from 2024 to 2025.",
+    "claim_zh": "2025 年美國有 2.6% 的職缺要求 AI 技能，新加坡為 4.69%，美國 AI 職缺中提到生成式 AI 技能的次數在 2024 至 2025 年間成長 111%。",
+    "figure": "2.6% (US); 4.69% (Singapore); +111% GenAI skill mentions",
+    "source": {
+      "title": "AI Index Report 2026, Chapter 4: Economy",
+      "publisher": "Stanford HAI",
+      "year": 2026,
+      "url": "https://hai.stanford.edu/assets/files/ai_index_report_2026_chapter_4_economy.pdf",
+      "locator": "Section 4.4 'AI Labor Demand Across Geographies', p. 204 (PDF p. 34); skill clusters discussion"
+    },
+    "caveat_en": "Lightcast posting data; a posting mentioning AI skills is not necessarily a new kind of job, and shares remain small.",
+    "caveat_zh": "資料來自 Lightcast 職缺資料庫。提到 AI 技能的職缺不一定是新型態的工作，而且占比仍然很小。"
+  },
+  {
+    "id": "autor-new-work-60pct",
+    "topic": "history",
+    "claim_en": "Roughly 60% of US employment in 2018 was in job titles that did not exist in 1940, rising to 74% among professionals and 46% in production occupations.",
+    "claim_zh": "2018 年美國約 60% 的就業屬於 1940 年時還不存在的職稱，專業人員類別達 74%，生產類職業為 46%。",
+    "figure": "roughly 60%; 74% professionals; 46% production",
+    "source": {
+      "title": "New Frontiers: The Origins and Content of New Work, 1940-2018 (NBER Working Paper 30389; published in the Quarterly Journal of Economics, 2024)",
+      "publisher": "NBER (Autor, Chin, Salomons, Seegmiller)",
+      "year": 2022,
+      "url": "https://www.nber.org/papers/w30389",
+      "locator": "Section 2, discussion of Figure 2, p. 12 (PDF p. 14)"
+    },
+    "caveat_en": "Figures from the 2022 NBER working paper; the QJE print version was not accessed. The paper also finds augmentation innovations create new work while automation innovations slow it, and that since 1980 new work has concentrated in high-paid professional and, secondarily, low-paid service jobs.",
+    "caveat_zh": "數字取自 2022 年 NBER 工作論文，未查閱 QJE 正式版本。論文也發現增強型創新會帶來新工作，自動化創新則會減緩新工作出現，而且 1980 年後新工作集中在高薪專業職，其次是低薪服務職。"
+  },
+  {
+    "id": "yale-internet-era-7pp",
+    "topic": "history",
+    "claim_en": "During the computer and internet wave, the US occupational mix in 2002 was at most about 7 percentage points different from 1996, meaning only about 7% of workers would have needed to switch occupations to match the earlier structure.",
+    "claim_zh": "在電腦與網際網路浪潮期間，美國 2002 年的職業結構與 1996 年相比最多只差約 7 個百分點，也就是只需約 7% 的工作者轉換職業，就能回到原本的結構。",
+    "figure": "at most around 7 percentage points (1996-2002)",
+    "source": {
+      "title": "Evaluating the Impact of AI on the Labor Market: Current State of Affairs",
+      "publisher": "The Budget Lab at Yale (with Brookings)",
+      "year": 2025,
+      "url": "https://budgetlab.yale.edu/research/evaluating-impact-ai-labor-market-current-state-affairs",
+      "locator": "Occupational-mix section, p. 3"
+    },
+    "caveat_en": "A dissimilarity index captures net compositional change, not churn within occupations or changes in task content.",
+    "caveat_zh": "相異指數只衡量職業組成的淨變化，不包含職業內部的流動或任務內容的改變。"
+  },
+  {
+    "id": "cisac-music-av-revenue-risk",
+    "topic": "creative",
+    "claim_en": "A CISAC-commissioned study projects that 24% of music creators' revenues and 21% of audiovisual creators' revenues are at risk by 2028, a cumulative loss of 22 billion euros over five years, as the market for GenAI music and audiovisual content grows from 3 billion euros to 64 billion euros. Translators and adaptors for dubbing and subtitling face the strongest impact, with 56% of their revenue at risk, while screenwriters and directors could lose 15 to 20%.",
+    "claim_zh": "CISAC 委託的研究推估，到 2028 年音樂創作者 24% 與影音創作者 21% 的收入面臨風險，五年累計損失 220 億歐元，同時生成式 AI 音樂與影音內容市場將從 30 億歐元成長到 640 億歐元。其中配音與字幕的翻譯及改編人員受衝擊最大，有 56% 的收入面臨風險，編劇與導演則可能損失 15% 至 20%。",
+    "figure": "24% (music); 21% (audiovisual); 22 billion euros cumulative; 56% (dubbing/subtitling translators and adaptors); 15-20% (screenwriters, directors)",
+    "source": {
+      "title": "Global economic study shows human creators' future at risk from generative AI (CISAC / PMP Strategy study, news release)",
+      "publisher": "CISAC",
+      "year": 2024,
+      "url": "https://www.cisac.org/Newsroom/news-releases/global-economic-study-shows-human-creators-future-risk-generative-ai",
+      "locator": "News release, 4 Dec 2024, opening paragraphs and audiovisual section"
+    },
+    "caveat_en": "Industry-commissioned projection (PMP Strategy) measured against a no-GenAI counterfactual 'in an unchanged regulatory framework'; it estimates foregone revenue, not observed income decline. Full study not read.",
+    "caveat_zh": "這是產業團體委託的推估，比較基準是沒有生成式 AI 且法規不變的情境，估計的是可能損失的收入，不是已觀察到的收入下降。完整研究報告未閱讀。"
+  },
+  {
+    "id": "soa-translators-illustrators-lost-work",
+    "topic": "creative",
+    "claim_en": "In a January 2024 Society of Authors survey of 787 UK creators, 36% of translators and 26% of illustrators said they had already lost work due to generative AI, and 43% of translators and 37% of illustrators said the income from their work had decreased in value.",
+    "claim_zh": "英國作家協會 2024 年 1 月對 787 名創作者的調查中，36% 的翻譯者與 26% 的插畫家表示已因生成式 AI 失去工作，43% 的翻譯者與 37% 的插畫家表示作品收入的價值下降。",
+    "figure": "36% translators / 26% illustrators lost work; 43% / 37% income decreased",
+    "source": {
+      "title": "SoA Survey UK: A third of translators and quarter of illustrators losing work to AI",
+      "publisher": "European Writers' Council, reporting the Society of Authors (UK) survey",
+      "year": 2024,
+      "url": "https://europeanwriterscouncil.eu/soa-survey-uk-ai-2024/",
+      "locator": "Article of 9 May 2024, survey results list"
+    },
+    "caveat_en": "Self-selected member survey with 787 responses out of 12,500 members; attributions of lost work to AI are respondents' own. The Society of Authors' own page blocked automated access, so the EWC reproduction was used.",
+    "caveat_zh": "這是會員自願填答的調查，1 萬 2500 名會員中只有 787 份回覆，失去工作是否因為 AI 是受訪者自己的判斷。英國作家協會官網無法自動讀取，因此採用歐洲作家委員會轉載的版本。"
+  },
+  {
+    "id": "hui-freelancers-earnings",
+    "topic": "creative",
+    "claim_en": "After ChatGPT's release, freelancers on a large online platform in the most affected occupations saw a 2% drop in monthly jobs and a 5.2% drop in monthly earnings relative to less-affected freelancers, with similar effects for image and design freelancers after DALL-E 2 and Midjourney.",
+    "claim_zh": "ChatGPT 推出後，大型線上接案平台上受影響最大職業的自由工作者，每月案件數比受影響較小者減少 2%，月收入減少 5.2%，DALL-E 2 與 Midjourney 推出後，影像與設計類接案者也出現類似效果。",
+    "figure": "-2% monthly jobs; -5.2% monthly earnings",
+    "source": {
+      "title": "The Short-Term Effects of Generative Artificial Intelligence on Employment: Evidence from an Online Labor Market (CESifo WP 10601; later in Organization Science)",
+      "publisher": "CESifo (Hui, Reshef, Zhou)",
+      "year": 2023,
+      "url": "https://www.cesifo.org/DocDL/cesifo1_wp10601.pdf",
+      "locator": "Abstract; Introduction, pp. 2-3 (PDF p. 5)"
+    },
+    "caveat_en": "Short-run effects on one platform's freelance market; the authors note results on skill heterogeneity are suggestive, and freelancers may shift to other channels.",
+    "caveat_zh": "這是單一平台接案市場的短期效果，作者也說明關於技能差異的結果只是初步跡象，自由工作者也可能轉往其他管道。"
+  },
+  {
+    "id": "msr-translators-top-applicability",
+    "topic": "creative",
+    "claim_en": "Microsoft Research's analysis of 200,000 Bing Copilot conversations ranks Interpreters and Translators as the occupation with the highest AI applicability score (0.49), followed by roles such as historians and writers and authors, and finds only a weak correlation between AI applicability and wages (r = 0.13).",
+    "claim_zh": "微軟研究院分析 20 萬筆 Bing Copilot 對話，口譯與翻譯人員是 AI 適用分數最高的職業（0.49），其後包括歷史學者、作家等，並發現 AI 適用度與薪資只有微弱相關（r = 0.13）。",
+    "figure": "0.49 (Interpreters and Translators); r = 0.13 with wages",
+    "source": {
+      "title": "Working with AI: Measuring the Applicability of Generative AI to Occupations",
+      "publisher": "Microsoft Research (Tomlinson, Jaffe, Wang, Counts, Suri)",
+      "year": 2025,
+      "url": "https://arxiv.org/abs/2507.07935",
+      "locator": "Introduction, p. 2; Figure 3, p. 7 (arXiv v7, Oct 2026)"
+    },
+    "caveat_en": "Applicability measures overlap between what users do with Copilot and an occupation's work activities; the authors explicitly do not claim it implies job loss or wage effects. Data are from January to September 2024.",
+    "caveat_zh": "適用度衡量的是使用者在 Copilot 上做的事與職業工作活動的重疊程度，作者明確表示這不代表失業或薪資影響。資料期間為 2024 年 1 月至 9 月。"
+  },
+  {
+    "id": "tw-104-genai-usage-generations",
+    "topic": "taiwan",
+    "claim_en": "A 2025 survey of 1,653 employed Taiwanese by 104 Job Bank found 53% had used generative AI, ranging from 80% of those born after 1991 to 22% of those born in the 1950s-60s, mostly for document writing (47%) and report generation (44%).",
+    "claim_zh": "104 人力銀行 2025 年對 1653 名在職者的調查發現，53% 曾使用生成式 AI，八年級後高達 80%，四、五年級只有 22%，主要用途是文件撰寫（47%）與報告生成（44%）。",
+    "figure": "53% overall; 80% (8年級後) vs 22% (4、5年級); 47% documents; 44% reports",
+    "source": {
+      "title": "2025員工C.E.O.工作價值認知調查報告",
+      "publisher": "104人力銀行",
+      "year": 2025,
+      "url": "https://blog.104.com.tw/wp-content/uploads/2025/07/02143949/2025%E5%93%A1%E5%B7%A5C.E.O.%E5%B7%A5%E4%BD%9C%E5%83%B9%E5%80%BC%E8%AA%8D%E7%9F%A5%E8%AA%BF%E6%9F%A5%E5%A0%B1%E5%91%8A__104%E4%BA%BA%E5%8A%9B%E9%8A%80%E8%A1%8C.pdf",
+      "locator": "主要發現5, pp. 25-26 (fieldwork 17 Jan-14 Mar 2025)"
+    },
+    "caveat_en": "Online survey of a job-platform's users (sampling error +/-2.41%); measures any use, not intensity or job effects. '8年級後' means born 1991 or later in the ROC calendar; '4、5年級' means born 1951-1970.",
+    "caveat_zh": "這是求職平台使用者的線上調查（抽樣誤差正負 2.41%），只衡量是否用過，不代表使用強度或對工作的影響。八年級後指民國 80 年後出生，四、五年級指民國 40 至 59 年出生。"
+  },
+  {
+    "id": "tw-104-ai-job-openings",
+    "topic": "taiwan",
+    "claim_en": "104 Job Bank counted 99,000 AI-related job openings in Taiwan in November 2025, up 38% from 71,000 a year earlier, with sales roles becoming the second-largest AI job category (nearly 10,000 openings, up 76%).",
+    "claim_zh": "104 人力銀行統計，2025 年 11 月台灣 AI 相關工作機會有 9.9 萬個，比前一年同期的 7.1 萬個成長 38%，業務銷售人員成為 AI 相關工作的第二大職類，工作機會近 1 萬個，年增 76%。",
+    "figure": "9.9萬 (Nov 2025) vs 7.1萬; +38%; sales +76%",
+    "source": {
+      "title": "104推出「AI職涯平台」超過萬種職缺一鍵搜尋",
+      "publisher": "104人力銀行（104職場力）",
+      "year": 2025,
+      "url": "https://blog.104.com.tw/104data-ai-career/",
+      "locator": "Section「AI工作機會9.9萬個 跨域AI業務成新寵兒」(29 Dec 2025)"
+    },
+    "caveat_en": "Platform count published alongside a product launch; the definition of an 'AI-related' opening is not disclosed, and one opening can be posted for multiple roles.",
+    "caveat_zh": "這是平台自家統計，與產品上線一併發布，「AI 相關」職缺的定義沒有公開。"
+  },
+  {
+    "id": "tw-moda-ai-talent-demand",
+    "topic": "taiwan",
+    "claim_en": "Taiwan's Ministry of Digital Affairs projects that the IT services industry will need about 3,750 additional AI professionals in 2026 under a baseline scenario (3,380 to 4,130 across scenarios), and 73.8% of surveyed firms report a shortage of AI talent.",
+    "claim_zh": "數位發展部推估，在持平情境下，資訊服務業 2026 年約需新增 3750 名 AI 專業人才（各情境介於 3380 至 4130 人），且 73.8% 的受訪廠商表示 AI 人才不足。",
+    "figure": "3,750 (baseline, 2026); 3,380-4,130 range; 73.8% firms short of talent",
+    "source": {
+      "title": "數位經濟：人工智慧應用服務產業 2026-2028 專業人才需求推估調查",
+      "publisher": "數位發展部數位產業署（執行單位：資策會數位教育研究所），刊於國家發展委員會網站",
+      "year": 2025,
+      "url": "https://ws.ndc.gov.tw/001/administrator/18/relfile/6037/9935/802bf3b8-6761-412c-9649-5a007a672d29.pdf",
+      "locator": "參、人才需求量化分析, pp. 8-9, 表2 (dated 114年12月)"
+    },
+    "caveat_en": "Covers only IT services and AI start-ups; the report notes new demand eased from the previous year because firms increasingly upskill existing staff instead of hiring dedicated AI staff.",
+    "caveat_zh": "只涵蓋資訊服務業與 AI 新創。報告指出新增需求比前一年略為下修，因為企業愈來愈多以提升現有員工技能取代增聘 AI 專職人力。"
+  },
+  {
+    "id": "tw-ai-diffusion-28pct",
+    "topic": "taiwan",
+    "claim_en": "Microsoft AI Economy Institute data in the 2026 AI Index put Taiwan's population-level AI adoption at 28.4% in the second half of 2025 (up from 26.4%), ranking 23rd, just ahead of the United States (28.3%) and far behind the UAE (64.0%) and Singapore (60.9%).",
+    "claim_zh": "2026 年 AI 指數報告引用微軟 AI 經濟研究所的資料，台灣 2025 年下半年的人口 AI 採用率為 28.4%（上半年為 26.4%），排名第 23，略高於美國的 28.3%，遠低於阿拉伯聯合大公國的 64.0% 與新加坡的 60.9%。",
+    "figure": "28.4% (H2 2025), rank 23; 26.4% (H1 2025)",
+    "source": {
+      "title": "AI Index Report 2026, Chapter 4: Economy",
+      "publisher": "Stanford HAI",
+      "year": 2026,
+      "url": "https://hai.stanford.edu/assets/files/ai_index_report_2026_chapter_4_economy.pdf",
+      "locator": "Section 4.3, Figure 4.3.12 'AI diffusion by top 30 geographic areas', p. 201 (PDF p. 31)"
+    },
+    "caveat_en": "Diffusion is estimated by Microsoft from product telemetry; the exact definition was not reviewed, and it measures use, not effects on jobs. No Taiwan government (國發會, 勞動部, 主計總處) estimate of occupational AI exposure was found.",
+    "caveat_zh": "採用率是微軟依產品使用資料推估，確切定義未經查閱，而且衡量的是使用情形而非對就業的影響。本次沒有找到國發會、勞動部或主計總處對職業 AI 曝露度的官方估計。"
+  }
+]

@@ -1,0 +1,154 @@
+{
+  "_說明": "分析報告的圖表。每張圖的數字都要跟 findings.json 裡 finding 那一筆一致，建置時會檢查 finding 存在。type：dots（100 格點陣）、bars（橫條，可正可負）、pairs（兩兩一組的橫條）、timeline（兩條數列的時間點）、tiles（大數字）。",
+  "charts": [
+    {
+      "id": "exposure-100",
+      "type": "dots",
+      "finding": "ilo-global-exposure-one-in-four",
+      "zh-TW": { "title": "全球每 100 個工作者裡", "note": "點數四捨五入到整數，3.3% 畫成 3 格。曝露指的是技術上可能，不是失業。" },
+      "en": { "title": "Out of every 100 workers worldwide", "note": "Rounded to whole dots: 3.3% is drawn as 3. Exposure means technically possible, not job loss." },
+      "segments": [
+        { "value": 3, "tone": "high", "zh-TW": "最高曝露等級（3.3%）", "en": "Highest exposure gradient (3.3%)" },
+        { "value": 21, "tone": "medium", "zh-TW": "其他曝露等級（約 20.7%）", "en": "Other exposure gradients (about 20.7%)" },
+        { "value": 76, "tone": "none", "zh-TW": "沒有曝露（約 76%）", "en": "Not exposed (about 76%)" }
+      ]
+    },
+    {
+      "id": "exposure-income",
+      "type": "bars",
+      "finding": "ilo-exposure-by-income",
+      "unit": "%",
+      "zh-TW": { "title": "就業中屬於曝露職業的比例", "note": "反映的是各國的職業結構，不是實際採用。" },
+      "en": { "title": "Share of employment in exposed occupations", "note": "Reflects each economy's job structure, not actual adoption." },
+      "rows": [
+        { "value": 34, "tone": "high", "zh-TW": "高所得國家", "en": "High-income countries" },
+        { "value": 11, "tone": "low", "zh-TW": "低所得國家", "en": "Low-income countries" }
+      ]
+    },
+    {
+      "id": "young-workers",
+      "type": "bars",
+      "finding": "canaries-young-workers-19pct-gap",
+      "unit": "%",
+      "zh-TW": { "title": "22 到 25 歲工作者的就業變化，2022 年 11 月到 2026 年 6 月", "note": "美國 ADP 薪資資料，約略數字。描述性結果，不是因果推論。" },
+      "en": { "title": "Employment change for workers aged 22 to 25, Nov 2022 to Jun 2026", "note": "US ADP payroll data, approximate. Descriptive, not causal." },
+      "rows": [
+        { "value": -11, "tone": "high", "zh-TW": "在曝露最高的職業", "en": "In the most exposed jobs" },
+        { "value": 10, "tone": "low", "zh-TW": "在曝露最低的職業", "en": "In the least exposed jobs" }
+      ]
+    },
+    {
+      "id": "aug-auto",
+      "type": "timeline",
+      "finding": "anthropic-augmentation-rebound-nov-2025",
+      "also": ["anthropic-automation-exceeds-augmentation-2025"],
+      "unit": "%",
+      "zh-TW": { "title": "Claude.ai 對話裡，人和 AI 一起做（增強）與整件交給 AI（自動化）的比例", "note": "2025 年 8 月自動化一度多於增強，當時把整件事交給 AI 的指令型對話從 27% 升到 39%。單一平台資料。" },
+      "en": { "title": "Share of Claude.ai conversations: working with AI (augmentation) vs handing the task over (automation)", "note": "In August 2025 automation briefly overtook augmentation, as directive conversations rose from 27% to 39%. Single-platform data." },
+      "series": [
+        { "key": "aug", "tone": "low", "zh-TW": "增強", "en": "Augmentation" },
+        { "key": "auto", "tone": "high", "zh-TW": "自動化", "en": "Automation" }
+      ],
+      "points": [
+        { "date": "2025-01", "aug": 56, "auto": 41 },
+        { "date": "2025-11", "aug": 52, "auto": 45 }
+      ],
+      "marker": { "date": "2025-08", "zh-TW": "自動化一度多於增強", "en": "Automation briefly ahead" }
+    },
+    {
+      "id": "capability-gap",
+      "type": "tiles",
+      "finding": "gdpval-expert-parity",
+      "also": ["stlfed-time-savings"],
+      "zh-TW": { "title": "能力很強，省下的時間還不多", "note": "前兩個數字來自 OpenAI 的 GDPval 評測，第三個來自聖路易聯邦準備銀行的全國調查。" },
+      "en": { "title": "Strong capability, little time saved so far", "note": "The first two figures are from OpenAI's GDPval; the third from a St. Louis Fed national survey." },
+      "tiles": [
+        { "value": "47.6%", "zh-TW": "專家認為最好的模型做得和資深專業人士一樣好或更好的比例", "en": "of the best model's work judged as good as or better than experienced professionals" },
+        { "value": "1.4×", "zh-TW": "把審查與重做時間算進去後，實際的速度提升", "en": "actual speed-up once review and redo time are counted" },
+        { "value": "1.4%", "zh-TW": "生成式 AI 替全體美國工作者省下的總工時", "en": "of total US work hours saved by generative AI" }
+      ]
+    },
+    {
+      "id": "task-split",
+      "type": "bars",
+      "finding": "wef-human-machine-task-split",
+      "unit": "%",
+      "zh-TW": { "title": "雇主估計目前工作任務由誰完成", "note": "雇主的主觀判斷。他們預期到 2030 年三者會接近各占三分之一。" },
+      "en": { "title": "Who employers say does work tasks today", "note": "Employers' own estimates. They expect the three to approach a third each by 2030." },
+      "rows": [
+        { "value": 47, "tone": "low", "zh-TW": "主要由人", "en": "Mainly people" },
+        { "value": 30, "tone": "medium", "zh-TW": "人機協作", "en": "People and technology together" },
+        { "value": 22, "tone": "high", "zh-TW": "主要由技術", "en": "Mainly technology" }
+      ]
+    },
+    {
+      "id": "gender",
+      "type": "pairs",
+      "finding": "ilo-gender-gap-gradient4",
+      "unit": "%",
+      "zh-TW": { "title": "就業落在最高曝露等級的比例", "note": "差距主要來自女性在文書工作中的比例較高。" },
+      "en": { "title": "Share of employment in the highest exposure gradient", "note": "The gap mostly reflects women's larger share of clerical work." },
+      "series": [
+        { "key": "w", "tone": "high", "zh-TW": "女性", "en": "Women" },
+        { "key": "m", "tone": "minimal", "zh-TW": "男性", "en": "Men" }
+      ],
+      "groups": [
+        { "w": 4.7, "m": 2.4, "zh-TW": "全球", "en": "World" },
+        { "w": 9.6, "m": 3.5, "zh-TW": "高所得國家", "en": "High-income countries" }
+      ]
+    },
+    {
+      "id": "creators-lost-work",
+      "type": "pairs",
+      "finding": "soa-translators-illustrators-lost-work",
+      "unit": "%",
+      "zh-TW": { "title": "英國創作者說的（2024 年 1 月，787 人）", "note": "會員自願填答，是不是因為 AI 是受訪者自己的判斷。" },
+      "en": { "title": "What UK creators reported (January 2024, 787 respondents)", "note": "Voluntary member survey. Whether AI was the cause is the respondents' own judgement." },
+      "series": [
+        { "key": "lost", "tone": "high", "zh-TW": "已因生成式 AI 失去工作", "en": "Already lost work to generative AI" },
+        { "key": "value", "tone": "medium", "zh-TW": "作品收入的價值下降", "en": "Income from their work fell in value" }
+      ],
+      "groups": [
+        { "lost": 36, "value": 43, "zh-TW": "翻譯者", "en": "Translators" },
+        { "lost": 26, "value": 37, "zh-TW": "插畫家", "en": "Illustrators" }
+      ]
+    },
+    {
+      "id": "creators-at-risk",
+      "type": "bars",
+      "finding": "cisac-music-av-revenue-risk",
+      "unit": "%",
+      "zh-TW": { "title": "到 2028 年收入面臨風險的比例（推估）", "note": "CISAC 委託的推估，比較基準是沒有生成式 AI 的情境，不是已觀察到的下降。" },
+      "en": { "title": "Share of income at risk by 2028 (projection)", "note": "CISAC-commissioned projection against a no-generative-AI baseline, not an observed decline." },
+      "rows": [
+        { "value": 56, "tone": "high", "zh-TW": "配音與字幕的翻譯及改編人員", "en": "Dubbing and subtitling translators and adaptors" },
+        { "value": 24, "tone": "medium", "zh-TW": "音樂創作者", "en": "Music creators" },
+        { "value": 21, "tone": "medium", "zh-TW": "影音創作者", "en": "Audiovisual creators" }
+      ]
+    },
+    {
+      "id": "new-work-history",
+      "type": "dots",
+      "finding": "autor-new-work-60pct",
+      "zh-TW": { "title": "2018 年美國每 100 個工作者裡", "note": "專業人員類別高達 74%，生產類職業為 46%。" },
+      "en": { "title": "Out of every 100 US workers in 2018", "note": "74% among professionals, 46% in production occupations." },
+      "segments": [
+        { "value": 60, "tone": "low", "zh-TW": "做的工作在 1940 年還沒有名字", "en": "Do work that had no job title in 1940" },
+        { "value": 40, "tone": "none", "zh-TW": "職稱在 1940 年已經存在", "en": "Job title already existed in 1940" }
+      ]
+    },
+    {
+      "id": "taiwan-generations",
+      "type": "bars",
+      "finding": "tw-104-genai-usage-generations",
+      "unit": "%",
+      "zh-TW": { "title": "台灣在職者用過生成式 AI 的比例（2025）", "note": "104 人力銀行調查 1653 人。八年級後指民國 80 年後出生，四、五年級指民國 40 至 59 年出生。" },
+      "en": { "title": "Taiwanese workers who have used generative AI (2025)", "note": "104 Job Bank survey of 1,653 people. Born from 1991 on vs born 1951 to 1970." },
+      "rows": [
+        { "value": 80, "tone": "high", "zh-TW": "八年級後", "en": "Born 1991 or later" },
+        { "value": 53, "tone": "medium", "zh-TW": "全體", "en": "All respondents" },
+        { "value": 22, "tone": "low", "zh-TW": "四、五年級", "en": "Born 1951 to 1970" }
+      ]
+    }
+  ]
+}
