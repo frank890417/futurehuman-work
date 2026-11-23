@@ -85,7 +85,7 @@ export function OccupationEvolution({ l, id }: { l: LocaleCode; id: string }) {
   const cols: GCol[] = [
     { title: kin.length ? `${t.today}・${t.kin}` : t.today, nodes: [{ id: `o:${o.id}`, label: occName(o, l), kind: 'focus' }, ...kin.map(k => ({ id: `o:${k.id}`, label: occName(k, l), href: localePath(l, `/atlas/${k.id}/`), kind: 'kin' as const }))] },
   ]
-  if (em.length) cols.push({ title: t.emerging, nodes: em.map(e => ({ id: `e:${e.id}`, label: l === 'en' ? e.en : e.zh, href: localePath(l, `/emerging/#${e.id}`), kind: 'emerging' })) })
+  if (em.length) cols.push({ title: t.emerging, nodes: em.map(e => ({ id: `e:${e.id}`, label: l === 'en' ? e.en : e.zh, href: localePath(l, `/emerging/${e.id}/`), kind: 'emerging' })) })
   if (fut.length) cols.push({ title: t.future, nodes: fut.map(j => ({ id: `j:${j.slug}`, label: j.i18n[l].name, href: localePath(l, `/jobs/${j.slug}/`), kind: 'future' })) })
   const edges: GEdge[] = []
   for (const k of kin) edges.push({ from: `o:${o.id}`, to: `o:${k.id}`, dashed: true })
@@ -114,7 +114,7 @@ export function JobEvolution({ l, slug }: { l: LocaleCode; slug: string }) {
     : JOBS.filter(j => j.slug !== slug && j.theme && j.theme === job.theme).slice(0, 5)
   const cols: GCol[] = []
   if (origins.length) cols.push({ title: t.from, nodes: origins.map(o => ({ id: `o:${o.id}`, label: occName(o, l), href: localePath(l, `/atlas/${o.id}/`), kind: 'old' })) })
-  if (em.length) cols.push({ title: t.emerging, nodes: em.map(e => ({ id: `e:${e.id}`, label: l === 'en' ? e.en : e.zh, href: localePath(l, `/emerging/#${e.id}`), kind: 'emerging' })) })
+  if (em.length) cols.push({ title: t.emerging, nodes: em.map(e => ({ id: `e:${e.id}`, label: l === 'en' ? e.en : e.zh, href: localePath(l, `/emerging/${e.id}/`), kind: 'emerging' })) })
   cols.push({ title: t.today, nodes: [{ id: `j:${slug}`, label: job.i18n[l].name, kind: 'focus' }] })
   if (sibs.length) cols.push({ title: origins.length ? t.siblings : t.themeSiblings, nodes: sibs.map(j => ({ id: `s:${j.slug}`, label: j.i18n[l].name, href: localePath(l, `/jobs/${j.slug}/`), kind: 'kin' })) })
   const edges: GEdge[] = []
@@ -132,3 +132,28 @@ export function JobEvolution({ l, slug }: { l: LocaleCode; slug: string }) {
   )
 }
 
+
+/** 正在出現的職業頁的演化圖譜：來源舊職業 → 這份工作 → 同源的未來職業 */
+export function EmergingEvolution({ l, id }: { l: LocaleCode; id: string }) {
+  const t = T(l)
+  const e = EMERGING.find(x => x.id === id)!
+  const origins = OCCUPATIONS.filter(o => (e.fromOccupations || []).includes(o.id))
+  const fut = JOBS.filter(j => j.growsFrom.some(g => (e.fromOccupations || []).includes(g))).slice(0, 8)
+  const peers = EMERGING.filter(x => x.id !== id && (x.fromOccupations || []).some(g => (e.fromOccupations || []).includes(g))).slice(0, 5)
+  const cols: GCol[] = []
+  if (origins.length) cols.push({ title: t.from, nodes: origins.map(o => ({ id: `o:${o.id}`, label: occName(o, l), href: localePath(l, `/atlas/${o.id}/`), kind: 'old' })) })
+  cols.push({ title: t.today, nodes: [{ id: `e:${id}`, label: l === 'en' ? e.en : e.zh, kind: 'focus' }, ...peers.map(p => ({ id: `p:${p.id}`, label: l === 'en' ? p.en : p.zh, href: localePath(l, `/emerging/${p.id}/`), kind: 'kin' as const }))] })
+  if (fut.length) cols.push({ title: t.future, nodes: fut.map(j => ({ id: `j:${j.slug}`, label: j.i18n[l].name, href: localePath(l, `/jobs/${j.slug}/`), kind: 'future' })) })
+  const edges: GEdge[] = []
+  for (const o of origins) {
+    edges.push({ from: `o:${o.id}`, to: `e:${id}` })
+    for (const p of peers) if ((p.fromOccupations || []).includes(o.id)) edges.push({ from: `o:${o.id}`, to: `p:${p.id}`, dashed: true })
+  }
+  for (const j of fut) edges.push({ from: `e:${id}`, to: `j:${j.slug}`, dashed: !j.growsFrom.some(g => (e.fromOccupations || []).includes(g)) })
+  return (
+    <section className="evo-wrap" aria-label={t.title}>
+      <h2 className="h-small">{t.title}</h2>
+      <Graph cols={cols} edges={edges} note={peers.length ? (l === 'en' ? 'Dashed boxes are other emerging roles that grow out of the same jobs.' : '虛線框是從同一批舊職業長出來的其他新職業。') : undefined} />
+    </section>
+  )
+}

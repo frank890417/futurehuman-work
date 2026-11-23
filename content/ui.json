@@ -44,7 +44,8 @@
       "future": "未來職業",
       "report": "分析報告",
       "label": "主要頁面",
-      "openings": "職缺版"
+      "openings": "職缺版",
+      "tree": "族譜"
     },
     "theme": {
       "toggle": "切換深色與淺色"
@@ -164,9 +165,11 @@
         "emerging": "個新職業",
         "future": "個未來職業",
         "report": "筆研究摘錄",
-        "openings": "個職缺"
+        "openings": "個職缺",
+        "tree": "條血緣"
       },
-      "openings": "真的在徵人、幾年前還不存在的工作，連到公司原始職缺"
+      "openings": "真的在徵人、幾年前還不存在的工作，連到公司原始職缺",
+      "tree": "一百種舊職業、已在出現的新職業與未來職業，畫成一張族譜"
     }
   },
   "en": {
@@ -214,7 +217,8 @@
       "future": "Future jobs",
       "report": "Report",
       "label": "Main pages",
-      "openings": "Openings"
+      "openings": "Openings",
+      "tree": "Family tree"
     },
     "theme": {
       "toggle": "Toggle dark and light"
@@ -334,9 +338,11 @@
         "emerging": "new roles",
         "future": "future jobs",
         "report": "findings",
-        "openings": "openings"
+        "openings": "openings",
+        "tree": "lines of descent"
       },
-      "openings": "Real jobs being hired for now that barely existed a few years ago, linked to each company's posting"
+      "openings": "Real jobs being hired for now that barely existed a few years ago, linked to each company's posting",
+      "tree": "A hundred old jobs, the emerging roles and future jobs, drawn as one family tree"
     }
   },
   "people": {

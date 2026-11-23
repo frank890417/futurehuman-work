@@ -128,6 +128,8 @@ export function buildContent() {
       for (const o of occupations) routes.push({ path: `${l.prefix}/atlas/${o.id}/`, locale: l.code, page: 'occupation', slug: o.id, alternates: alt(`/atlas/${o.id}/`) })
     }
     if (emerging.length) routes.push({ path: `${l.prefix}/emerging/`, locale: l.code, page: 'emerging', alternates: alt('/emerging/') })
+    for (const e of emerging) routes.push({ path: `${l.prefix}/emerging/${e.id}/`, locale: l.code, page: 'emergingJob', slug: e.id, alternates: alt(`/emerging/${e.id}/`) })
+    if (occupations.length) routes.push({ path: `${l.prefix}/tree/`, locale: l.code, page: 'tree', alternates: alt('/tree/') })
     if (openings.length) routes.push({ path: `${l.prefix}/openings/`, locale: l.code, page: 'openings', alternates: alt('/openings/') })
     if (hasReport) routes.push({ path: `${l.prefix}/report/`, locale: l.code, page: 'report', alternates: alt('/report/') })
   }

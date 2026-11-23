@@ -101,7 +101,7 @@ h1 {
 
 .lede {
   font-size: clamp(18px, 2.2vw, 22px);
-  max-width: 32em;
+  max-width: 40em;
   margin: 0 0 16px;
 }
 
@@ -117,7 +117,7 @@ main {
 }
 
 .essay {
-  max-width: 34em;
+  max-width: 44em;
   margin: 96px auto;
 }
 
@@ -139,7 +139,7 @@ h2 {
 }
 
 .jobs {
-  max-width: 1080px;
+  max-width: 1320px;
   margin: 0 auto 120px;
   padding-top: 72px;
   border-top: 1px solid var(--line);
@@ -211,10 +211,10 @@ a { color: inherit; text-decoration-color: var(--accent); text-underline-offset:
 
 
 /* 工程師的未來圖譜 */
-.map { max-width: 1080px; margin: 0 auto 120px; padding-top: 72px; border-top: 1px solid var(--line); }
+.map { max-width: 1320px; margin: 0 auto 120px; padding-top: 72px; border-top: 1px solid var(--line); }
 .map .eyebrow { margin-bottom: 8px; }
 .map h2 { margin-bottom: 40px; }
-.map .section-lede { max-width: 42em; }
+.map .section-lede { max-width: 52em; }
 
 .map-path { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin: 0 0 32px; font-family: var(--sans); font-size: 15px; }
 .map-path select { font: inherit; padding: 6px 10px; border: 1px solid var(--line); border-radius: 6px; background: var(--paper-2); color: var(--ink); }
@@ -250,7 +250,7 @@ a { color: inherit; text-decoration-color: var(--accent); text-underline-offset:
 .map-detail .practice { font-family: var(--sans); font-size: 14px; color: var(--muted); }
 
 /* 職業單頁 */
-.job-page { max-width: 34em; margin: 0 auto; padding: 72px clamp(24px, 5vw, 0px) 40px; min-height: 60vh; }
+.job-page { max-width: 64em; margin: 0 auto; padding: 72px clamp(24px, 5vw, 64px) 40px; min-height: 60vh; }
 .job-page h1 { font-size: clamp(36px, 6vw, 56px); }
 .crumbs { font-family: var(--sans); font-size: 14px; color: var(--muted); }
 .job-summary { font-size: 20px; }
@@ -288,7 +288,7 @@ a { color: inherit; text-decoration-color: var(--accent); text-underline-offset:
 .lang:hover { border-color: var(--accent); color: var(--accent) !important; }
 
 /* footer（參考 openaudiovisual）：大字描邊網站名＋三欄 */
-.foot { max-width: 1180px; margin: clamp(96px, 12vw, 160px) auto 0; padding: 0 clamp(24px, 5vw, 64px) 40px; overflow: hidden; font-family: var(--sans); }
+.foot { max-width: 1400px; margin: clamp(96px, 12vw, 160px) auto 0; padding: 0 clamp(24px, 5vw, 64px) 40px; overflow: hidden; font-family: var(--sans); }
 .foot-mark { margin: 0 0 -0.1em; font: 800 clamp(40px, 9vw, 132px)/1 var(--sans); letter-spacing: -0.04em;
   color: transparent; -webkit-text-stroke: 1px var(--line-2); white-space: nowrap; user-select: none; }
 .foot-grid { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr) minmax(0, 1fr); gap: 32px 48px;
@@ -312,8 +312,8 @@ a { color: inherit; text-decoration-color: var(--accent); text-underline-offset:
 }
 
 /* ── 新頁面 ─────────────────────────────── */
-main.wide { max-width: 1180px; margin: 0 auto; padding: 72px clamp(24px, 5vw, 64px) 0; }
-.page-head { margin: 0 0 48px; max-width: 46em; }
+main.wide { max-width: 1400px; margin: 0 auto; padding: 72px clamp(24px, 5vw, 64px) 0; }
+.page-head { margin: 0 0 48px; max-width: 60em; }
 .page-head h1 { font-size: clamp(36px, 6vw, 64px); line-height: 1.2; margin: 0 0 20px; }
 .page-head .lede { color: var(--muted); }
 .byline { font-family: var(--sans); font-size: 13px; color: var(--muted); }
@@ -381,7 +381,7 @@ main.wide { max-width: 1180px; margin: 0 auto; padding: 72px clamp(24px, 5vw, 64
 .mini { font-family: var(--sans); font-size: 12px; margin-left: 8px; }
 
 /* 報告 */
-.report { max-width: 40em; margin: 72px auto 0; }
+.report { max-width: 52em; margin: 72px auto 0; padding: 0 clamp(20px, 4vw, 0px); }
 .report .page-head h1 { font-size: clamp(30px, 5vw, 48px); }
 .report-body h2 { font-size: 24px; margin: 56px 0 16px; letter-spacing: 0.04em; }
 .report-body h3 { font-size: 19px; margin: 32px 0 10px; }
@@ -403,7 +403,7 @@ main.wide { max-width: 1180px; margin: 0 auto; padding: 72px clamp(24px, 5vw, 64
   .bar-label { text-align: left; }
 }
 .jobs .theme-h { font-family: var(--sans); font-size: 14px; font-weight: 500; letter-spacing: 0.14em; color: var(--accent); margin: 0 0 16px; }
-.explore { max-width: 1080px; margin: 0 auto 40px; padding-top: 72px; border-top: 1px solid var(--line); }
+.explore { max-width: 1320px; margin: 0 auto 40px; padding-top: 72px; border-top: 1px solid var(--line); }
 .explore ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 16px; }
 .explore a { display: grid; gap: 8px; height: 100%; padding: 24px; border: 1px solid var(--line); text-decoration: none; color: inherit; background: var(--paper-2); }
 .explore a:hover { border-color: var(--accent); }
@@ -494,7 +494,7 @@ a.fn-ref:hover, a.fn-ref:focus { background: var(--accent); color: var(--paper);
 .fn-card-title { display: block; color: var(--ink); font-weight: 500; margin-bottom: 6px; }
 .fn-card-desc { margin: 0 0 8px; color: var(--muted); }
 .fn-card-jump { font-size: 12.5px; color: var(--muted); }
-.essay-refs { max-width: 46em; }
+.essay-refs { max-width: 60em; }
 .em-links { margin-top: 4px !important; }
 .em-links .mini:first-child { margin-left: 0; }
 .notice { margin: 48px 0 0; padding-top: 16px; border-top: 1px solid var(--line); font-family: var(--sans); font-size: 12px; line-height: 1.7; color: var(--muted); max-width: 60em; }
@@ -539,3 +539,37 @@ a.evo-node:hover { border-color: var(--accent); color: var(--accent); }
 .evo-node.kin { border-style: dashed; color: var(--muted); }
 .evo-note { margin: 8px 0 0; font-family: var(--sans); font-size: 12.5px; color: var(--muted); line-height: 1.7; }
 @media (max-width: 600px) { .evo { column-gap: 18px; padding: 12px 10px; } .evo-node { font-size: 12px; padding: 5px 7px; } }
+.job-page > p, .job-page > dl, .job-page .page-head, .job-page > h1, .job-page > .h-small { max-width: 46em; }
+
+/* 職業全圖譜 /tree/ */
+.tree-page .page-head { max-width: 56em; }
+.tree-legend { display: flex; flex-wrap: wrap; gap: 8px 18px; align-items: center; margin: 0 0 12px; font-family: var(--sans); font-size: 13px; color: var(--muted); }
+.tl-dot { display: inline-block; width: 9px; height: 9px; border-radius: 50%; margin-right: 6px; vertical-align: 0; }
+.tl-dot.old { background: var(--lv-minimal); } .tl-dot.emerging { background: var(--lv-low); } .tl-dot.future { background: var(--accent); } .tl-dot.conversation { background: var(--ink); box-shadow: 0 0 0 2px var(--accent); }
+.tl-groups { display: flex; flex-wrap: wrap; gap: 6px; width: 100%; }
+.tl-groups button { font: inherit; font-size: 12px; padding: 3px 10px; border: 1px solid var(--line); border-radius: 999px; background: none; color: var(--muted); cursor: pointer; }
+.tl-groups button b { font-family: var(--mono); color: var(--accent); margin-right: 6px; }
+.tl-groups button:hover, .tl-groups button[aria-pressed="true"] { border-color: var(--accent); color: var(--ink); }
+.tree-scroll { overflow-x: auto; margin: 0 -12px; }
+.tree { display: block; width: 100%; min-width: 880px; height: auto; font-family: var(--sans); }
+.tree-ring { fill: none; stroke: var(--line); stroke-width: 1; }
+.tree-side { fill: var(--accent); font-family: var(--mono); font-size: 13px; letter-spacing: 0.12em; }
+.tree-group path { fill: none; stroke: var(--line-2); stroke-width: 3; stroke-linecap: round; }
+.tree-group text { fill: var(--muted); font-family: var(--mono); font-size: 11px; }
+.tree-group.hot path { stroke: var(--accent); }
+.tree-edges path { fill: none; stroke-width: 0.8; opacity: 0.28; transition: opacity 0.2s, stroke-width 0.2s; }
+.tree-edges path.emerging { stroke: var(--lv-low); }
+.tree-edges path.future { stroke: var(--accent); }
+.tree-edges path.off { opacity: 0.04; }
+.tree-edges path.on { opacity: 0.95; stroke-width: 1.8; }
+.tree-node { cursor: pointer; text-decoration: none; }
+.tree-node circle { stroke: var(--paper); stroke-width: 1; transition: r 0.15s; }
+.tree-node.old circle { fill: var(--lv-minimal); }
+.tree-node.old.k-high circle { fill: var(--lv-high); } .tree-node.old.k-medium circle { fill: var(--lv-medium); } .tree-node.old.k-low circle { fill: var(--lv-low); }
+.tree-node.k-emerging circle { fill: var(--lv-low); } .tree-node.k-future circle { fill: var(--accent); }
+.tree-node.k-conversation circle { fill: var(--ink); stroke: var(--accent); stroke-width: 2; }
+.tree-node text { fill: var(--ink); opacity: 0.82; transition: opacity 0.2s; }
+.tree-node.k-conversation text { font-weight: 700; fill: var(--accent); opacity: 1; }
+.tree-node.off text { opacity: 0.12; } .tree-node.off circle { opacity: 0.2; }
+.tree-node:hover text, .tree-node.focus text { opacity: 1; font-weight: 700; }
+.tree.has-focus .tree-node:not(.off) text { opacity: 1; }

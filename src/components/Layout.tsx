@@ -3,7 +3,7 @@ import { BUILT, LOCALES, ROUTES, localePath, ui, type LocaleCode, type Route } f
 import { track } from '../analytics'
 import { FootnoteCard } from './FootnoteCard'
 
-const PAGES = ['home', 'atlas', 'emerging', 'openings', 'future', 'report'] as const
+const PAGES = ['home', 'tree', 'atlas', 'emerging', 'openings', 'future', 'report'] as const
 type PageKey = typeof PAGES[number]
 const pagePath = (p: PageKey) => (p === 'home' ? '/' : `/${p}/`)
 // 資料還沒進來的頁面（例如百種職業）先不出現在導覽
@@ -22,7 +22,7 @@ export function Layout({ l, route, children }: { l: LocaleCode; route: Route | n
   const u = ui(l)
   const other = LOCALES.find(x => x.code !== l)!
   const otherHref = route ? route.alternates[other.hreflang] : localePath(other.code, '/')
-  const current: PageKey | null = route ? (route.page === 'job' ? 'future' : (route.page as PageKey)) : null
+  const current: PageKey | null = route ? (route.page === 'job' ? 'future' : route.page === 'emergingJob' ? 'emerging' : route.page === 'occupation' ? 'atlas' : (route.page as PageKey)) : null
   return (
     <>
       <header className="topbar">

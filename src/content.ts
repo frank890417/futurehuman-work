@@ -9,7 +9,7 @@ export interface Job {
   source: string | null; namePending: boolean; growsFrom: string[]
   i18n: Record<LocaleCode, { name: string; summary: string; day?: string; why?: string }>
 }
-export type PageName = 'home' | 'job' | 'future' | 'atlas' | 'occupation' | 'emerging' | 'report' | 'openings'
+export type PageName = 'home' | 'job' | 'future' | 'atlas' | 'occupation' | 'emerging' | 'report' | 'openings' | 'emergingJob' | 'tree'
 export interface Route { path: string; locale: LocaleCode; page: PageName; slug?: string; alternates: Record<string, string> }
 export interface Evidence { title: string; url: string; year?: number; publisher?: string }
 export interface Occupation {

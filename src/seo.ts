@@ -1,6 +1,6 @@
 // 每一頁的 <head>：標題、描述、canonical、hreflang、Open Graph、JSON-LD、GA4。只在預渲染時產生。
 import { GA_ID, SITE_URL } from './config'
-import { JOBS, LOCALES, OCCUPATIONS, REPORT, fill, locale, occName, origin, pick, ui, type Route, type LocaleCode } from './content'
+import { EMERGING, JOBS, LOCALES, OCCUPATIONS, REPORT, fill, locale, occName, origin, pick, ui, type Route, type LocaleCode } from './content'
 
 const esc = (s: string) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;')
 
@@ -17,6 +17,8 @@ export function pageMeta(route: Route | null, l: LocaleCode) {
   if (route.page === 'atlas') return pg(u.pages.atlas.title, u.pages.atlas.lede)
   if (route.page === 'emerging') return pg(u.pages.emerging.title, u.pages.emerging.lede)
   if (route.page === 'openings') return pg(u.pages.openings.title, u.pages.openings.lede)
+  if (route.page === 'tree') return pg(l === 'en' ? 'The family tree of work' : '職業全圖譜', l === 'en' ? 'Nine occupational groups, a hundred common jobs, the roles already emerging and the future jobs they might grow into, drawn as one family tree.' : '九個職業大類、一百種常見職業、已經在出現的新職業，和它們可能長成的未來工作，畫成一張族譜。')
+  if (route.page === 'emergingJob') { const e = EMERGING.find(x => x.id === route.slug)!; return pg(l === 'en' ? e.en : e.zh, pick(e, 'what', l)) }
   if (route.page === 'report') return pg(REPORT[l]?.title ?? u.pages.report.title, REPORT[l]?.subtitle || u.pages.report.lede)
   if (route.page === 'occupation') {
     const o = OCCUPATIONS.find(x => x.id === route.slug)!
@@ -53,6 +55,7 @@ export function buildHead(route: Route | null, l: LocaleCode): string {
       route.page === 'home' ? { '@context': 'https://schema.org', '@type': 'WebSite', name: 'futurehuman.work', alternateName: ui(l).siteTitle, description, url, inLanguage: loc.htmlLang, about: origin(l).title, author: authors }
       : route.page === 'job' ? { ...base, '@type': 'CreativeWork', name: JOBS.find(j => j.slug === route.slug)!.i18n[l].name }
       : route.page === 'occupation' ? { ...base, '@type': 'Occupation', name: occName(OCCUPATIONS.find(x => x.id === route.slug)!, l) }
+      : route.page === 'emergingJob' ? { ...base, '@type': 'Occupation', name: (l === 'en' ? EMERGING.find(x => x.id === route.slug)!.en : EMERGING.find(x => x.id === route.slug)!.zh) }
       : route.page === 'report' ? { ...base, '@type': 'Report', name: REPORT[l]?.title, author: authors }
       : { ...base, '@type': 'CollectionPage', name: title }
     tags.push(`<script type="application/ld+json">${JSON.stringify(schema).replace(/</g, '\\u003c')}</script>`)

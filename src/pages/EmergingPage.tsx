@@ -25,7 +25,7 @@ export function EmergingPage({ l }: { l: LocaleCode }) {
               {rows.map(e => (
                 <li key={e.id} id={e.id} className={`em st-${e.status}`}>
                   <div className="em-top">
-                    <h3>{l === 'en' ? e.en : e.zh}</h3>
+                    <h3><a href={localePath(l, `/emerging/${e.id}/`)}>{l === 'en' ? e.en : e.zh}</a></h3>
                     <span className="em-meta">{p.since} {e.since}　·　<span className="st">{u.status[e.status]}</span></span>
                   </div>
                   <p className="em-alt">{l === 'en' ? e.zh : e.en}</p>

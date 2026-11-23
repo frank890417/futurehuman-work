@@ -31,7 +31,7 @@ export function Home({ l }: { l: LocaleCode }) {
         <section className="explore" aria-labelledby="explore-title">
           <h2 id="explore-title">{u.explore.title}</h2>
           <ul>
-            {([['atlas', OCCUPATIONS.length], ['emerging', EMERGING.length], ['openings', OPENINGS.filter(o => o.status === 'open').length], ['future', JOBS.length], ['report', REPORT[l] ? FINDINGS.length : 0]] as const)
+            {([['tree', JOBS.reduce((n, j) => n + j.growsFrom.length, 0) + EMERGING.reduce((n, e) => n + (e.fromOccupations || []).length, 0)], ['atlas', OCCUPATIONS.length], ['emerging', EMERGING.length], ['openings', OPENINGS.filter(o => o.status === 'open').length], ['future', JOBS.length], ['report', REPORT[l] ? FINDINGS.length : 0]] as const)
               .filter(([, n]) => n > 0)
               .map(([k, n]) => (
                 <li key={k}>
