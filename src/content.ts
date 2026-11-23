@@ -43,6 +43,7 @@ export interface Opening {
   id: string; company: string; company_zh?: string; title: string; title_zh?: string; location?: string; category: string
   url: string; status: 'open' | 'closed'; firstSeen?: string; lastChecked: string; closedOn?: string | null; posted?: string | null
   salary?: string | null; why_zh: string; why_en: string; quote?: string | null; related_emerging?: string | null; region?: string | null
+  domain?: string; logo?: string | null
 }
 export type ReportBlock = { type: 'html'; html: string } | { type: 'widget'; name: string }
 export interface MapToday { id: string; 'zh-TW': string; en: string }

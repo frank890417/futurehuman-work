@@ -53,6 +53,7 @@ export function buildContent() {
     for (const k of ['id', 'company', 'title', 'url', 'category', 'why_zh', 'why_en', 'lastChecked']) if (!o[k]) fail(`openings.json ${o.id || '?'} 缺 ${k}`)
     if (!['open', 'closed'].includes(o.status)) fail(`openings.json ${o.id} 的 status 要是 open 或 closed`)
     if (!/^https?:\/\//.test(o.url)) fail(`openings.json ${o.id} 的網址不對`)
+    if (o.logo && !fs.existsSync(path.join(ROOT, 'public', o.logo))) fail(`openings.json ${o.id} 的 logo ${o.logo} 不在 public/`)
   }
   const charts = readJson('report/charts.json', { charts: [] }).charts
   const findingIds = new Set(findings.map(f => f.id))

@@ -12,7 +12,12 @@ function Card({ o, l }: { o: Opening; l: LocaleCode }) {
   return (
     <li className={`op ${o.status}`} id={o.id}>
       <div className="op-top">
-        <span className="op-company">{company}</span>
+        <span className="op-brand">
+          {o.logo
+            ? <img className="op-logo" src={o.logo} alt="" width={28} height={28} loading="lazy" decoding="async" />
+            : <span className="op-logo op-initial" aria-hidden="true">{o.company.replace(/[^A-Za-z0-9\u4e00-\u9fff]/g, '').slice(0, 2).toUpperCase()}</span>}
+          <span className="op-company">{company}</span>
+        </span>
         <span className={`op-status ${o.status}`}>{o.status === 'open' ? p.open : p.closed}</span>
       </div>
       <h3><a href={o.url} target="_blank" rel="noopener noreferrer" onClick={() => track('opening_click', { widget: 'openings', job: o.id })}>{o.title}</a></h3>
