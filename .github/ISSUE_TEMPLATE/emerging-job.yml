@@ -1,0 +1,53 @@
+name: 回報正在出現的職業 / Report an emerging job
+description: AI 時代已經真的有人在做的工作，需附公開出處 / A job people already do in the AI era, with a public source
+title: "[正在出現] "
+labels: ["emerging-job"]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: 職稱 / Job title
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: 這份工作實際在做什麼 / What the job actually involves
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: 出處（至少一個，網址要指到具體頁面）/ Sources (at least one link to a specific page)
+      description: 徵才頁、公司公告、勞動市場報告或可信的新聞 / Job posting, company announcement, labour-market report or reputable news
+      placeholder: |
+        - https://...
+        - https://...
+    validations:
+      required: true
+  - type: input
+    id: since
+    attributes:
+      label: 大約從哪一年開始出現 / Roughly since which year
+  - type: input
+    id: from
+    attributes:
+      label: 多半從哪些職業的人轉來 / People usually come from which jobs
+  - type: dropdown
+    id: region
+    attributes:
+      label: 地區 / Region
+      options:
+        - 台灣 / Taiwan
+        - 亞洲其他地區 / Elsewhere in Asia
+        - 歐美 / Europe or North America
+        - 其他或全球 / Other or global
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: 確認 / Confirm
+      options:
+        - label: 出處都是公開可查的，沒有放私人資料 / Sources are public and contain no personal data
+          required: true
+        - label: 我同意這份投稿以 CC BY 4.0 授權 / I agree to license this contribution under CC BY 4.0
+          required: true

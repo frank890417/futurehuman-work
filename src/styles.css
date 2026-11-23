@@ -494,3 +494,4 @@ a.fn-ref:hover, a.fn-ref:focus { background: var(--accent); color: var(--paper);
 .essay-refs { max-width: 46em; }
 .em-links { margin-top: 4px !important; }
 .em-links .mini:first-child { margin-left: 0; }
+.notice { margin: 48px 0 0; padding-top: 16px; border-top: 1px solid var(--line); font-family: var(--sans); font-size: 12px; line-height: 1.7; color: var(--muted); max-width: 60em; }

@@ -37,6 +37,7 @@ export function OccupationPage({ l, id }: { l: LocaleCode; id: string }) {
         </>
       )}
       <References l={l} refs={refs} />
+      <p className="notice">{p.iloNotice}</p>
     </main>
   )
 }

@@ -40,6 +40,7 @@ export function AtlasPage({ l }: { l: LocaleCode }) {
           </section>
         )
       })}
+      <p className="notice">{p.iloNotice}</p>
     </main>
   )
 }

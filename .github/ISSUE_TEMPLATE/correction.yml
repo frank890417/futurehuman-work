@@ -1,0 +1,28 @@
+name: 更正資料 / Correction
+description: 數字錯了、出處失效、翻譯不自然 / A wrong number, dead link or awkward translation
+title: "[更正] "
+labels: ["correction"]
+body:
+  - type: input
+    id: page
+    attributes:
+      label: 哪一頁（貼網址）/ Which page (URL)
+      placeholder: https://futurehuman.work/...
+    validations:
+      required: true
+  - type: textarea
+    id: current
+    attributes:
+      label: 現在寫的是 / What it says now
+    validations:
+      required: true
+  - type: textarea
+    id: correct
+    attributes:
+      label: 應該是 / What it should say
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: 依據（出處網址）/ Evidence (source link)

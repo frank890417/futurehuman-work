@@ -76,3 +76,8 @@ wrangler.toml           Cloudflare 設定：只公開 dist/，網域 futurehuman
 - GitHub Actions（`.github/workflows/deploy.yml`）：推上 `main` → 建置＋閘門 → 部署 → 比對線上 `/` 與 `/en/` 是不是這一版。Pull Request 只跑建置與閘門。
 - 部署 token「futurehuman-work GitHub Actions deploy」（2026-11-23 建）只有兩項權限：帳號的 Workers Scripts 寫入、futurehuman.work 的 Workers Routes 寫入。要換掉時在 Cloudflare 後台撤銷再重建，更新 repo secret。
 - 網域：Cloudflare Registrar，2026-11-23 註冊，到 2027-11-23，自動續約開啟。
+
+## 投稿與授權
+
+- 歡迎投稿未來職業、回報正在出現的職業、更正資料，見 [CONTRIBUTING.md](CONTRIBUTING.md)。GitHub 上有三種投稿表單，不用寫程式。
+- 程式碼：MIT（[LICENSE](LICENSE)）。文字與資料（`content/`）：CC BY 4.0（[LICENSE-CONTENT.md](LICENSE-CONTENT.md)）。第三方資料依各自條款：國際勞工組織的曝露資料（CC BY 4.0，改作聲明見 LICENSE-CONTENT）、微軟研究院的適用度分數（CC BY 4.0）、美國勞工統計局的就業人數（公共領域）。

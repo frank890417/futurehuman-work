@@ -37,7 +37,7 @@ export function buildContent() {
     for (const l of LOCALES) if (!data[l.code]?.name || !data[l.code]?.summary) fail(`${f} 缺 ${l.code} 的 name 或 summary`)
     if (data.proposer && !ui.people[data.proposer]) fail(`${f} 的 proposer「${data.proposer}」不在 ui.json 的 people`)
     const added = data.added instanceof Date ? data.added.toISOString().slice(0, 10) : String(data.added || '')
-    return { slug, order: data.order ?? 999, kind: data.kind || 'conversation', theme: data.theme || null, proposer: data.proposer || null, added, source: data.source || null, namePending: !!data.namePending, growsFrom: data.growsFrom || [], i18n: Object.fromEntries(LOCALES.map(l => [l.code, data[l.code]])) }
+    return { slug, order: data.order ?? 999, kind: data.kind || 'conversation', theme: data.theme || null, proposer: data.proposer || null, credit: data.credit || null, added, source: data.source || null, namePending: !!data.namePending, growsFrom: data.growsFrom || [], i18n: Object.fromEntries(LOCALES.map(l => [l.code, data[l.code]])) }
   }).sort((a, b) => a.order - b.order || a.slug.localeCompare(b.slug))
 
   // 百種職業、正在出現的職業、報告（檔案還沒有就是空的，網站照樣建得起來）

@@ -1,0 +1,63 @@
+name: 提一個未來職業 / Propose a future job
+description: 一個還沒出現、你想像的未來工作 / An imagined job that doesn't exist yet
+title: "[未來職業] "
+labels: ["future-job"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        謝謝你！只會寫中文或英文其中一種也可以，我們會補另一種。收錄原則見 [CONTRIBUTING.md](https://github.com/frank890417/futurehuman-work/blob/main/CONTRIBUTING.md)。
+        Thanks! Writing in just one language is fine; we'll add the other.
+  - type: input
+    id: name
+    attributes:
+      label: 職業名稱 / Job title
+      placeholder: 例如：機器人班長 / e.g. Robot class leader
+    validations:
+      required: true
+  - type: textarea
+    id: summary
+    attributes:
+      label: 它在做什麼（一兩句）/ What it does (one or two sentences)
+    validations:
+      required: true
+  - type: textarea
+    id: day
+    attributes:
+      label: 這個人一天在做什麼 / A day in the job
+      description: 寫具體的場景：早上、下午、晚上各在做什麼 / Concrete scenes from a day
+  - type: textarea
+    id: why
+    attributes:
+      label: 為什麼這件事還需要人 / Why people are still needed
+    validations:
+      required: true
+  - type: dropdown
+    id: theme
+    attributes:
+      label: 主題 / Theme
+      options:
+        - 信任與驗證 / Trust and verification
+        - 照顧與陪伴 / Care and presence
+        - 創作與文化 / Creation and culture
+        - 身體與實體世界 / Bodies and the physical world
+        - 學習與傳承 / Learning and passing on
+        - 社群與意義 / Community and meaning
+        - 不確定 / Not sure
+  - type: input
+    id: grows-from
+    attributes:
+      label: 可能從哪些現在的職業長出來 / Which of today's jobs it might grow out of
+      placeholder: 例如：護理師、照顧服務員 / e.g. nurse, care aide
+  - type: input
+    id: credit
+    attributes:
+      label: 收錄時掛的名字（可留白不具名）/ Name to credit (leave blank to stay anonymous)
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: 確認 / Confirm
+      options:
+        - label: 我同意這份投稿以 CC BY 4.0 授權 / I agree to license this contribution under CC BY 4.0
+          required: true
+        - label: 有用 AI 協助的話，我已在上面註明 / If I used AI assistance, I've said so above

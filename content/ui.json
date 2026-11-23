@@ -55,7 +55,8 @@
       "research": "研究資料由 AI 協助搜集與整理，每一筆都附出處，歡迎指正。",
       "pages": "頁面",
       "machine": "給機器讀的",
-      "updated": "最後建置"
+      "updated": "最後建置",
+      "license": "程式碼以 MIT 授權，文字與資料以 CC BY 4.0 授權，第三方資料依各自條款。"
     },
     "isco": {
       "0": "軍人",
@@ -102,7 +103,8 @@
         "employment": "美國就業人數",
         "sources": "資料來源",
         "exposureSource": "曝露程度出處",
-        "count": "{n} 種職業"
+        "count": "{n} 種職業",
+        "iloNotice": "曝露程度改作自國際勞工組織《Generative AI and Jobs: A Refined Global Index of Occupational Exposure》（ILO Working Paper 140，2025，CC BY 4.0），我們把原本的等級換算成四級並另寫了說明。This is an adaptation of a copyrighted work of the International Labour Organization (ILO). This adaptation has not been prepared, reviewed or endorsed by the ILO and should not be considered an official ILO adaptation. The ILO disclaims all responsibility for its content and accuracy. Responsibility rests solely with the author(s) of the adaptation."
       },
       "emerging": {
         "title": "正在出現的職業",
@@ -207,7 +209,8 @@
       "research": "Research gathered and organised with AI assistance. Every entry links its source. Corrections welcome.",
       "pages": "Pages",
       "machine": "For machines",
-      "updated": "Last built"
+      "updated": "Last built",
+      "license": "Code under MIT, text and data under CC BY 4.0, third-party data under their own terms."
     },
     "isco": {
       "0": "Armed forces",
@@ -254,7 +257,8 @@
         "employment": "US employment",
         "sources": "Sources",
         "exposureSource": "Exposure source",
-        "count": "{n} jobs"
+        "count": "{n} jobs",
+        "iloNotice": "Exposure levels are adapted from the ILO's \"Generative AI and Jobs: A Refined Global Index of Occupational Exposure\" (ILO Working Paper 140, 2025, CC BY 4.0). We converted the original gradients into four levels and wrote our own descriptions. This is an adaptation of a copyrighted work of the International Labour Organization (ILO). This adaptation has not been prepared, reviewed or endorsed by the ILO and should not be considered an official ILO adaptation. The ILO disclaims all responsibility for its content and accuracy. Responsibility rests solely with the author(s) of the adaptation."
       },
       "emerging": {
         "title": "Jobs already emerging",

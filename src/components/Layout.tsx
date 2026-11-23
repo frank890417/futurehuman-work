@@ -49,6 +49,7 @@ export function Layout({ l, route, children }: { l: LocaleCode; route: Route | n
           <div className="foot-about">
             <p>{u.foot.about}</p>
             <p className="note">{u.foot.research}</p>
+            <p className="note">{u.foot.license}</p>
             <p className="note">{u.privacy}</p>
           </div>
           <nav aria-label={u.foot.pages}>
