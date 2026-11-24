@@ -59,6 +59,11 @@ export function Layout({ l, route, children }: { l: LocaleCode; route: Route | n
             {live.map(p => <a key={p} href={localePath(l, pagePath(p))}>{u.nav[p]}</a>)}
             <a href={otherHref} hrefLang={other.hreflang} lang={other.htmlLang}>{u.switchTo}</a>
           </nav>
+          <nav aria-label={u.foot.people}>
+            <p className="foot-h">{u.foot.people}</p>
+            <a href={l === 'en' ? 'https://cheyuwu.com/' : 'https://cheyuwu.com/zh/'}>{l === 'en' ? 'Che-Yu Wu' : '吳哲宇'}<span className="foot-url">cheyuwu.com</span></a>
+            <a href="https://bugni.cc/">Jenny<span className="foot-url">bugni.cc</span></a>
+          </nav>
           <nav aria-label={u.foot.machine}>
             <p className="foot-h">{u.foot.machine}</p>
             <a href="/llms.txt">llms.txt</a>

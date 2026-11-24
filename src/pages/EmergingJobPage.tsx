@@ -2,6 +2,7 @@ import { EMERGING, localePath, pick, ui, type LocaleCode } from '../content'
 import { PageHead } from '../components/Bits'
 import { Cites, References, numberSources } from '../components/References'
 import { EmergingEvolution } from '../components/EvolutionGraph'
+import { Hiring } from '../components/Hiring'
 
 export function EmergingJobPage({ l, id }: { l: LocaleCode; id: string }) {
   const u = ui(l), p = u.pages.emerging
@@ -17,6 +18,7 @@ export function EmergingJobPage({ l, id }: { l: LocaleCode; id: string }) {
       <h2 className="h-small">{p.from}</h2>
       <p>{pick(e, 'from', l)}</p>
       <EmergingEvolution l={l} id={id} />
+      <Hiring l={l} emergingIds={[id]} />
       <References l={l} refs={refs} />
     </main>
   )
