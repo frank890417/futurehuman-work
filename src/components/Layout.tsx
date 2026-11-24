@@ -68,6 +68,7 @@ export function Layout({ l, route, children }: { l: LocaleCode; route: Route | n
             <p className="foot-h">{u.foot.machine}</p>
             <a href="/llms.txt">llms.txt</a>
             <a href="/llms-full.txt">llms-full.txt</a>
+            <a href="/ai/manifest.json">ai/manifest.json</a>
             <a href="/sitemap.xml">sitemap.xml</a>
             <a href="/robots.txt">robots.txt</a>
           </nav>

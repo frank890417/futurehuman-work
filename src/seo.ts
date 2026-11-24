@@ -83,8 +83,8 @@ function jsonLd(route: Route, l: LocaleCode, title: string, description: string)
     graph.push(
       { '@type': 'WebSite', '@id': SITE_ID, url: SITE_URL + '/', name: 'futurehuman.work', alternateName: [ui('zh-TW').siteTitle, ui('en').siteTitle],
         description, inLanguage: LOCALES.map(x => x.htmlLang), creator: [CHEYU, JENNY], license: LICENSE },
-      { '@type': 'Person', ...CHEYU, name: 'Che-Yu Wu', alternateName: '吳哲宇', url: 'https://cheyuwu.com/' },
-      { '@type': 'Person', ...JENNY, name: 'Jenny', url: 'https://bugni.cc/' },
+      { '@type': 'Person', ...CHEYU, name: 'Che-Yu Wu', alternateName: '吳哲宇', url: 'https://cheyuwu.com/', sameAs: ['https://www.wikidata.org/wiki/Q138836579', 'https://github.com/frank890417'] },
+      { '@type': 'Person', ...JENNY, name: 'Jenny', url: 'https://bugni.cc/', sameAs: ['https://github.com/bugnimusic'] },
     )
     page.about = origin(l).title
   } else if (route.page === 'job') {
