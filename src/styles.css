@@ -127,6 +127,30 @@ h1 {
   margin: 0;
 }
 
+/* 從你的工作出發：首頁頁首與百種職業頁的職業搜尋 */
+.job-search { position: relative; margin: 28px 0 0; max-width: 34em; font-family: var(--sans); }
+.job-search label { display: block; font-size: 13px; letter-spacing: 0.14em; color: var(--accent); margin: 0 0 8px; }
+.job-search input { width: 100%; font: inherit; font-size: 17px; padding: 13px 16px; border: 1px solid var(--line-2); border-radius: 10px; background: var(--glass); color: var(--ink); -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px); }
+.job-search input::placeholder { color: var(--faint); }
+.job-search input:focus { outline: 2px solid var(--accent); outline-offset: 1px; border-color: transparent; }
+.job-search-results { list-style: none; margin: 6px 0 0; padding: 0; }
+.job-search-results:empty { display: none; }
+.job-search-results li { border: 1px solid var(--line); border-top: 0; background: var(--paper-2); }
+.job-search-results li:first-child { border-top: 1px solid var(--line); border-radius: 10px 10px 0 0; }
+.job-search-results li:last-child { border-radius: 0 0 10px 10px; }
+.job-search-results li:only-child { border-radius: 10px; }
+.job-search-results a { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; padding: 12px 16px; min-height: 44px; text-decoration: none; color: var(--ink); }
+.job-search-results a:hover, .job-search-results a:focus { background: var(--paper); outline: none; }
+.job-search-results a:focus-visible { box-shadow: inset 0 0 0 2px var(--accent); }
+.job-search-results strong { font-weight: 600; font-size: 16px; }
+.js-paths { margin-left: auto; font-size: 13px; color: var(--muted); }
+.js-none { padding: 12px 16px; font-size: 14px; color: var(--muted); }
+.hero-doors { display: flex; flex-wrap: wrap; gap: 8px 22px; margin: 22px 0 0; font-family: var(--sans); font-size: 15px; }
+.hero-doors a { display: inline-flex; gap: 6px; align-items: center; min-height: 44px; color: var(--ink); text-decoration: none; border-bottom: 1px solid var(--line-2); }
+.hero-doors a:hover { color: var(--accent); border-color: var(--accent); }
+.hero-doors span { color: var(--accent); }
+.wide > .job-search { margin: 0 0 32px; }
+
 main {
   padding: 0 clamp(24px, 7vw, 96px);
 }
@@ -328,6 +352,7 @@ a { color: inherit; text-decoration-color: var(--accent); text-underline-offset:
   .topnav { position: fixed; left: 0; right: 0; top: 56px; padding: 8px 16px; gap: 18px; background: var(--glass);
     -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); border-bottom: 1px solid var(--line); }
   .hero { min-height: calc(80vh - 56px); }
+  .hero-text { padding-top: 72px; } /* 手機的第二排導覽是固定在上面的，頁首內容加了搜尋之後會頂到它 */
   .foot-grid { grid-template-columns: 1fr 1fr; }
   .foot-about { grid-column: 1 / -1; }
 }

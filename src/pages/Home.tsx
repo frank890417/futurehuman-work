@@ -2,6 +2,7 @@ import { EMERGING, FINDINGS, JOBS, OCCUPATIONS, OPENINGS, REPORT, localePath, or
 import { Field } from '../components/Field'
 import { JobCard } from '../components/JobCard'
 import { EngineerMap } from '../components/EngineerMap'
+import { JobSearch } from '../components/JobSearch'
 
 export function Home({ l }: { l: LocaleCode }) {
   const u = ui(l), o = origin(l)
@@ -14,6 +15,12 @@ export function Home({ l }: { l: LocaleCode }) {
           <h1>{u.heroTitleLines.map((line, i) => <span key={i}>{line}<br /></span>)}</h1>
           <p className="lede">{u.heroLede}</p>
           <p className="byline">{u.byline}</p>
+          <JobSearch l={l} id="hero-search" />
+          <nav className="hero-doors" aria-label={l === 'en' ? 'Where to start' : '從哪裡開始'}>
+            <a href={localePath(l, '/tree/')}>{l === 'en' ? 'The family tree of work' : '看職業全圖譜'}<span aria-hidden="true">→</span></a>
+            <a href={localePath(l, '/future/')}>{l === 'en' ? 'Future jobs' : '看未來職業'}<span aria-hidden="true">→</span></a>
+            <a href={localePath(l, '/openings/')}>{l === 'en' ? 'Hiring now' : '正在徵人的新工作'}<span aria-hidden="true">→</span></a>
+          </nav>
         </div>
       </header>
       <main>
