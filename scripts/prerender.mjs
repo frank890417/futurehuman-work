@@ -8,6 +8,10 @@ import { pathToFileURL } from 'node:url'
 const DIST = path.resolve('dist'), SITE = 'https://futurehuman.work'
 const template = fs.readFileSync(path.join(DIST, 'index.html'), 'utf8')
 const { render, ROUTES } = await import(pathToFileURL(path.resolve('.ssr/entry-server.js')).href)
+import { contentLastmod } from './content-lastmod.mjs'
+// 內容真實修改日：sitemap 的 lastmod 與頁面 JSON-LD 的 dateModified 共用（seo.ts 從 globalThis 讀）
+const LASTMOD = contentLastmod(ROUTES)
+globalThis.__FH_LASTMOD = LASTMOD
 const CONTENT = JSON.parse(fs.readFileSync('src/generated/content.json', 'utf8'))
 const LOCALES = CONTENT.locales
 
@@ -28,11 +32,11 @@ for (const r of ROUTES) {
 }
 for (const l of LOCALES) fs.writeFileSync(path.join(DIST, l.prefix.slice(1), '404.html'), page(`${l.prefix}/404`))
 
-const today = new Date().toLocaleDateString('sv-SE')
 const urls = ROUTES.map(r => {
   const alts = Object.entries(r.alternates).map(([hl, p]) => `    <xhtml:link rel="alternate" hreflang="${hl}" href="${SITE}${p}"/>`)
   alts.push(`    <xhtml:link rel="alternate" hreflang="x-default" href="${SITE}${r.alternates[LOCALES[0].hreflang]}"/>`)
-  return `  <url>\n    <loc>${SITE}${r.path}</loc>\n    <lastmod>${today}</lastmod>\n${alts.join('\n')}\n  </url>`
+  const lm = LASTMOD[r.path] ? `\n    <lastmod>${LASTMOD[r.path]}</lastmod>` : ''
+  return `  <url>\n    <loc>${SITE}${r.path}</loc>${lm}\n${alts.join('\n')}\n  </url>`
 })
 fs.writeFileSync(path.join(DIST, 'sitemap.xml'),
   `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n${urls.join('\n')}\n</urlset>\n`)
@@ -41,25 +45,7 @@ const strip = h => h.replace(/<[^>]+>/g, '').replace(/&quot;/g, '"').replace(/&#
 const { ui, origin, jobs, occupations, emerging, findings, report } = CONTENT
 const en = ui.en, zh = ui['zh-TW']
 const list = (rows) => rows.join('\n')
-fs.writeFileSync(path.join(DIST, 'llms.txt'), `# futurehuman.work
-
-> ${en.siteDescription}
-> ${zh.siteDescription}
-
-Bilingual (Traditional Chinese at /, English at /en/). Research entries cite their sources. Speculative future jobs are labelled as drafts.
-
-## Pages
-- [Home / 首頁](${SITE}/): origin essay, engineer future map experiment, first jobs
-- [100 jobs / 百種職業](${SITE}/atlas/): ${occupations.length} common occupations with generative-AI exposure and what is changing
-- [Emerging / 竄起職業](${SITE}/emerging/): ${emerging.length} jobs the AI era has already created, with sources
-- [Future jobs / 未來職業](${SITE}/future/): ${jobs.length} future jobs
-- [Report / 分析報告](${SITE}/report/): analysis of how work is changing, ${findings.length} sourced findings
-- English versions: prefix any path with /en
-
-## Full text
-- [llms-full.txt](${SITE}/llms-full.txt)
-- [sitemap.xml](${SITE}/sitemap.xml)
-`)
+// llms.txt 由 scripts/ai-layer.mjs 寫（單一寫入點，頁面段從路由清單導出）
 const full = [
   `# futurehuman.work — full text (English)`, '', en.siteDescription, '',
   `## ${origin.en.title}`, strip(origin.en.html), '',

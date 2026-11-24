@@ -1,0 +1,89 @@
+#!/usr/bin/env node
+// 給 AI 代理讀的資料層（seo-geo-aeo 技能 §L3 最小版）：在預渲染之後跑，來源只有已渲染的公開頁面與 content/。
+//   /ai/pages/…md   每一頁 <main> 的 Markdown 版（頁面 <head> 有 rel="alternate" type="text/markdown" 指過來）
+//   /ai/manifest.json 版本、涵蓋範圍、每頁的正式網址、語言、Markdown 網址、修改時間
+//   /llms.txt        精選目錄。頁面段從路由清單導出，新頁不會只進 sitemap 而漏掉這裡（技能反模式 27）
+// 長度上限 5,000 字元寫在這裡，超過就讓建置失敗。不放隱藏指示、不寫會過期的數字（數字都從資料算）。
+import fs from 'node:fs'
+import path from 'node:path'
+import crypto from 'node:crypto'
+import { pathToFileURL } from 'node:url'
+import TurndownService from 'turndown'
+
+const DIST = path.resolve('dist'), SITE = 'https://futurehuman.work'
+const { ROUTES, og } = await import(pathToFileURL(path.resolve('.ssr/entry-server.js')).href)
+const CONTENT = JSON.parse(fs.readFileSync('src/generated/content.json', 'utf8'))
+const LASTMOD = (() => { // 從 sitemap 讀回 prerender 算好的修改時間（不重算）
+  const xml = fs.readFileSync(path.join(DIST, 'sitemap.xml'), 'utf8'), out = {}
+  for (const m of xml.matchAll(/<loc>([^<]+)<\/loc>\s*<lastmod>([^<]+)<\/lastmod>/g)) out[m[1].replace(SITE, '')] = m[2]
+  return out
+})()
+
+const md = new TurndownService({ headingStyle: 'atx', bulletListMarker: '-', codeBlockStyle: 'fenced' })
+md.remove(['script', 'style', 'svg', 'canvas', 'button', 'form', 'input', 'select', 'noscript'])
+md.addRule('absLinks', { filter: 'a', replacement: (text, node) => { const h = node.getAttribute('href') || ''; const t = text.trim(); if (!t) return ''; return h && !h.startsWith('#') ? `[${t}](${h.startsWith('/') ? SITE + h : h})` : t } })
+md.addRule('dropImg', { filter: 'img', replacement: () => '' })
+const mdFile = p => `/ai/pages${p === '/' ? '/index' : p.replace(/\/$/, '')}.md`
+
+const pages = []
+for (const r of ROUTES) {
+  const html = fs.readFileSync(path.join(DIST, r.path.slice(1), 'index.html'), 'utf8')
+  // 首頁的頁首（標題、引言）在 <main> 外面，一起收；其他頁只收 <main>
+  const hero = r.page === 'home' ? (html.match(/<header class="hero">([\s\S]*?)<\/header>\s*<main/)?.[1] ?? '') : ''
+  const main = html.match(/<main[^>]*>([\s\S]*?)<\/main>/)?.[1]
+  if (!main) throw new Error(`${r.path}: 找不到 <main>`)
+  const d = og(r.path)
+  const url = SITE + r.path
+  const body = md.turndown(hero + main).replace(/\n{3,}/g, '\n\n').trim()
+  const head = [`---`, `title: ${JSON.stringify(d.title)}`, `url: ${url}`, `lang: ${r.locale}`, ...(LASTMOD[r.path] ? [`modified: ${LASTMOD[r.path]}`] : []), `license: CC BY 4.0 (text and data), third-party data under their own terms`, `---`, '']
+  const text = head.join('\n') + body + '\n'
+  const file = path.join(DIST, mdFile(r.path))
+  fs.mkdirSync(path.dirname(file), { recursive: true })
+  fs.writeFileSync(file, text)
+  pages.push({ url, lang: r.locale, page: r.page, title: d.title, markdown: SITE + mdFile(r.path), modified: LASTMOD[r.path] ?? null, sha256: crypto.createHash('sha256').update(text).digest('hex').slice(0, 16) })
+}
+
+const revision = crypto.createHash('sha256').update(pages.map(p => p.sha256).join('')).digest('hex').slice(0, 12)
+fs.mkdirSync(path.join(DIST, 'ai'), { recursive: true })
+fs.writeFileSync(path.join(DIST, 'ai', 'manifest.json'), JSON.stringify({
+  name: 'futurehuman.work', description: CONTENT.ui.en.siteDescription, revision, generated: new Date().toISOString(),
+  languages: CONTENT.locales.map(l => l.code), license: { text: 'CC BY 4.0', code: 'MIT', thirdParty: 'ILO WP140 data CC BY 4.0 (adapted), BLS public domain, company logos are trademarks' },
+  scope: 'Only what is published on futurehuman.work. Future jobs are speculative and labelled as such; research entries link their sources.',
+  llms: `${SITE}/llms.txt`, sitemap: `${SITE}/sitemap.xml`, fullText: `${SITE}/llms-full.txt`,
+  pages,
+}, null, 1) + '\n')
+
+// llms.txt：主要頁面兩種語言，各一句說明（說明取該頁自己的 description，不另寫一份）
+const { jobs, occupations, emerging, findings, openings } = CONTENT
+const mainPages = ['home', 'tree', 'atlas', 'emerging', 'openings', 'future', 'report']
+const listed = mainPages.flatMap(pg => ROUTES.filter(r => r.page === pg))
+const desc = r => { const m = fs.readFileSync(path.join(DIST, r.path.slice(1), 'index.html'), 'utf8').match(/<meta name="description" content="([^"]*)"/)?.[1] ?? ''; return m.replace(/&quot;/g, '"').replace(/&amp;/g, '&').replace(/&#39;/g, "'") }
+const line = r => `- [${og(r.path).title}](${SITE}${r.path}): ${desc(r)} Markdown: ${SITE}${mdFile(r.path)}`
+const llms = `# futurehuman.work / 未來世界的人類職業
+
+> ${CONTENT.ui.en.siteDescription}
+> ${CONTENT.ui['zh-TW'].siteDescription}
+> Traditional Chinese at /, English at /en/. Every page has a Markdown version (linked in its <head> and listed in the manifest). Cite the canonical page URL.
+
+## Read
+${listed.filter(r => r.locale === 'en').map(line).join('\n')}
+
+## 中文
+${listed.filter(r => r.locale !== 'en').map(r => `- [${og(r.path).title}](${SITE}${r.path})`).join('\n')}
+
+## Query
+- [Manifest](${SITE}/ai/manifest.json): every page with language, Markdown URL and modified time (${pages.length} pages).
+- Detail pages follow the URL patterns /atlas/<id>/ (${occupations.length} past jobs, ISCO-08), /emerging/<id>/ (${emerging.length} emerging roles), /jobs/<slug>/ (${jobs.length} future jobs). Add /en in front for English.
+
+## Scope
+Only what is published here. Future jobs are speculative (drafted with AI where marked) and say so on the page. Exposure levels come from the ILO's 2025 index (Gmyrek et al., WP140, CC BY 4.0, adapted) and describe exposure, not replacement. Openings link the employers' own postings (${openings.filter(o => o.status === 'open').length} open). ${findings.length} sourced findings back the report. Text and data CC BY 4.0, code MIT.
+
+## Optional
+- [Full text](${SITE}/llms-full.txt): all main text in English, one file.
+- [Sitemap](${SITE}/sitemap.xml)
+`
+if (llms.length > 5000) throw new Error(`llms.txt ${llms.length} 字元，超過 5,000 上限`)
+const missing = ROUTES.filter(r => mainPages.includes(r.page) && !llms.includes(`${SITE}${r.path})`))
+if (missing.length) throw new Error(`llms.txt 漏了主要頁面：${missing.map(r => r.path).join(' ')}`)
+fs.writeFileSync(path.join(DIST, 'llms.txt'), llms)
+console.log(`✅ AI 資料層：${pages.length} 頁 Markdown、manifest（revision ${revision}）、llms.txt ${llms.length} 字元`)

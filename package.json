@@ -11,7 +11,7 @@
     "dev": "vite",
     "content": "node scripts/build-content.mjs",
     "typecheck": "tsc --noEmit -p tsconfig.json",
-    "build": "npm run content && npm test && npm run typecheck && vite build && vite build --ssr src/entry-server.tsx --outDir .ssr && node scripts/prerender.mjs && node scripts/og-images.mjs && node scripts/verify-dist.mjs",
+    "build": "npm run content && npm test && npm run typecheck && vite build && vite build --ssr src/entry-server.tsx --outDir .ssr && node scripts/prerender.mjs && node scripts/og-images.mjs && node scripts/ai-layer.mjs && node scripts/verify-dist.mjs",
     "preview": "wrangler dev",
     "deploy": "npm run build && wrangler deploy",
     "test": "node --test scripts/*.test.mjs",
@@ -33,6 +33,7 @@
     "@vitejs/plugin-react": "6.1.2",
     "gray-matter": "4.0.3",
     "marked": "18.2.1",
+    "turndown": "^7.2.5",
     "typescript": "~6.0.3",
     "vite": "8.3.4",
     "wrangler": "4.166.0"
