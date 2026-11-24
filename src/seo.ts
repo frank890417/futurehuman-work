@@ -27,6 +27,19 @@ export function pageMeta(route: Route | null, l: LocaleCode) {
   return { title: `${u.siteTitle}｜${u.siteName}`, description: u.siteDescription }
 }
 
+/** 分享圖路徑：/ → /og/index.png、/jobs/x/ → /og/jobs/x.png（建置時由 scripts/og-images.mjs 產生） */
+export const ogImagePath = (path: string) => `/og${path === '/' ? '/index' : path.replace(/\/$/, '')}.png`
+
+/** 分享圖上的字：小標（哪一層）、標題、一句描述 */
+export function ogCard(route: Route, l: LocaleCode) {
+  const u = ui(l)
+  const m = pageMeta(route, l)
+  const layer: Record<string, string> = { job: u.nav.future, occupation: u.nav.atlas, emergingJob: u.nav.emerging }
+  const title = route.page === 'home' ? u.siteTitle : m.title.split('｜')[0]
+  const description = route.page === 'home' ? u.heroLede : route.page === 'job' ? JOBS.find(j => j.slug === route.slug)!.i18n[l].summary : m.description
+  return { eyebrow: route.page === 'home' ? u.byline : layer[route.page] ?? 'futurehuman.work', title, description, path: route.path }
+}
+
 export function buildHead(route: Route | null, l: LocaleCode): string {
   const { title, description } = pageMeta(route, l)
   const loc = locale(l)
@@ -37,13 +50,15 @@ export function buildHead(route: Route | null, l: LocaleCode): string {
     `<meta property="og:title" content="${esc(title)}" />`,
     `<meta property="og:description" content="${esc(description)}" />`,
     `<meta property="og:locale" content="${loc.ogLocale}" />`,
-    `<meta name="twitter:card" content="summary" />`,
+    `<meta name="twitter:card" content="${route ? 'summary_large_image' : 'summary'}" />`,
     `<meta name="theme-color" content="#0e1312" />`,
   ]
   if (!route) {
     tags.push(`<meta name="robots" content="noindex" />`)
   } else {
     const url = SITE_URL + route.path
+    const img = SITE_URL + ogImagePath(route.path)
+    tags.push(`<meta property="og:image" content="${img}" />`, `<meta property="og:image:width" content="1200" />`, `<meta property="og:image:height" content="630" />`, `<meta property="og:image:alt" content="${esc(title)}" />`, `<meta name="twitter:image" content="${img}" />`)
     tags.push(`<link rel="canonical" href="${url}" />`, `<meta property="og:url" content="${url}" />`,
       `<meta property="og:type" content="${route.page === 'job' ? 'article' : 'website'}" />`)
     for (const [hl, p] of Object.entries(route.alternates)) tags.push(`<link rel="alternate" hreflang="${hl}" href="${SITE_URL + p}" />`)

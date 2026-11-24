@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import { OCCUPATIONS, fill, localePath, occName, pick, ui, type LocaleCode } from '../content'
 import { ExposureBadge, ExposureByGroup, LEVELS, PageHead, levelOf, type Level } from '../components/Bits'
+import { JobSearch } from '../components/JobSearch'
 import { track } from '../analytics'
 
 export function AtlasPage({ l }: { l: LocaleCode }) {
@@ -12,6 +13,7 @@ export function AtlasPage({ l }: { l: LocaleCode }) {
   return (
     <main className="wide">
       <PageHead eyebrow="futurehuman.work" title={p.title} lede={p.lede} />
+      <JobSearch l={l} id="atlas-search" />
       <ExposureByGroup l={l} />
       <div className="filters" role="group" aria-label={u.exposure.label}>
         <button type="button" aria-pressed={lv === 'all'} onClick={() => choose('all')}>{p.filterAll}</button>

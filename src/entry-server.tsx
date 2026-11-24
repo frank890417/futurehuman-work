@@ -2,7 +2,7 @@ import { StrictMode } from 'react'
 import { renderToString } from 'react-dom/server'
 import { App } from './App'
 import { localeFromPath, locale, resolveRoute, ROUTES } from './content'
-import { buildHead } from './seo'
+import { buildHead, ogCard, ogImagePath } from './seo'
 
 export { ROUTES }
 
@@ -15,4 +15,10 @@ export function render(pathname: string) {
     head: buildHead(route, l),
     html: renderToString(<StrictMode><App pathname={pathname} /></StrictMode>),
   }
+}
+
+/** 分享圖要的資料（scripts/og-images.mjs 用） */
+export function og(pathname: string) {
+  const route = resolveRoute(pathname)!
+  return { ...ogCard(route, route.locale), lang: route.locale, file: ogImagePath(pathname) }
 }
