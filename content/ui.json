@@ -55,6 +55,7 @@
       "research": "研究資料由 AI 協助搜集與整理，每一筆都附出處，歡迎指正。",
       "pages": "頁面",
       "machine": "給機器讀的",
+      "people": "做的人",
       "updated": "最後建置",
       "license": "程式碼以 MIT 授權，文字與資料以 CC BY 4.0 授權，第三方資料依各自條款。"
     },
@@ -228,6 +229,7 @@
       "research": "Research gathered and organised with AI assistance. Every entry links its source. Corrections welcome.",
       "pages": "Pages",
       "machine": "For machines",
+      "people": "Made by",
       "updated": "Last built",
       "license": "Code under MIT, text and data under CC BY 4.0, third-party data under their own terms."
     },

@@ -336,7 +336,7 @@ a { color: inherit; text-decoration-color: var(--accent); text-underline-offset:
 .foot { max-width: 1400px; margin: clamp(96px, 12vw, 160px) auto 0; padding: 0 clamp(24px, 5vw, 64px) 40px; overflow: hidden; font-family: var(--sans); }
 .foot-mark { margin: 0 0 -0.1em; font: 800 clamp(40px, 9vw, 132px)/1 var(--sans); letter-spacing: -0.04em;
   color: transparent; -webkit-text-stroke: 1px var(--line-2); white-space: nowrap; user-select: none; }
-.foot-grid { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr) minmax(0, 1fr); gap: 32px 48px;
+.foot-grid { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr) minmax(0, 1fr) minmax(0, 1fr); gap: 32px 48px;
   border-top: 1px solid var(--line); padding-top: 24px; color: var(--muted); font-size: 14px; line-height: 1.8; }
 .foot-grid p { margin: 0 0 8px; }
 .foot-about p:first-child { color: var(--ink); }
@@ -344,6 +344,7 @@ a { color: inherit; text-decoration-color: var(--accent); text-underline-offset:
 .foot nav { display: flex; flex-direction: column; gap: 6px; }
 .foot nav a { color: var(--muted); text-decoration: none; font-size: 14px; }
 .foot nav a:hover { color: var(--ink); }
+.foot-url { display: block; font-family: var(--mono); font-size: 12px; color: var(--muted); }
 .foot-h { font-family: var(--mono); font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--accent); margin-bottom: 4px !important; }
 .foot-base { margin: 40px 0 0; font-family: var(--mono); font-size: 12px; color: var(--muted); }
 
@@ -645,3 +646,14 @@ a.evo-node:hover { border-color: var(--accent); color: var(--accent); }
   .tlist-group li { padding: 9px 0; }
   .tlist-kid { padding: 3px 0; }
 }
+
+/* 現在正在徵人（竄起職業頁、舊職業頁） */
+.hiring { margin: 40px 0 0; max-width: 46em; }
+.hiring-list { list-style: none; margin: 12px 0 0; padding: 0; border-top: 1px solid var(--line); }
+.hiring-list li { display: flex; gap: 12px; align-items: flex-start; padding: 12px 0; border-bottom: 1px solid var(--line); }
+.hiring-list .op-logo { margin-top: 2px; }
+.hiring-body { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+.hiring-body a { font-family: var(--sans); font-size: 15.5px; font-weight: 500; color: var(--ink); text-decoration: none; }
+.hiring-body a:hover { color: var(--accent); text-decoration: underline; }
+.hiring-meta { font-family: var(--sans); font-size: 13px; color: var(--muted); }
+.hiring-more { margin: 12px 0 0; font-family: var(--sans); font-size: 14px; color: var(--muted); }

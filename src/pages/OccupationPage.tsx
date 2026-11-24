@@ -2,6 +2,7 @@ import { OCCUPATIONS, localePath, occName, pick, ui, type LocaleCode } from '../
 import { ExposureBadge, PageHead, levelOf } from '../components/Bits'
 import { Cites, References, numberSources } from '../components/References'
 import { OccupationEvolution } from '../components/EvolutionGraph'
+import { Hiring } from '../components/Hiring'
 
 export function OccupationPage({ l, id }: { l: LocaleCode; id: string }) {
   const u = ui(l), p = u.pages.atlas
@@ -27,6 +28,7 @@ export function OccupationPage({ l, id }: { l: LocaleCode; id: string }) {
       <h2 className="h-small">{p.staying}</h2>
       <p>{pick(o, 'staying', l)}</p>
       <OccupationEvolution l={l} id={id} />
+      <Hiring l={l} emergingIds={o.emergingInto} max={4} title={l === 'en' ? 'New roles from this job, hiring now' : '從這份工作長出來的新職位，現在正在徵人'} />
       <References l={l} refs={refs} />
       <p className="notice">{p.iloNotice}</p>
     </main>

@@ -32,7 +32,7 @@ function Card({ o, l }: { o: Opening; l: LocaleCode }) {
       </dl>
       <p className="op-foot">
         <a href={o.url} target="_blank" rel="noopener noreferrer">{p.view}</a>
-        {em && <a className="mini" href={localePath(l, `/emerging/#${em.id}`)}>{p.related}：{l === 'en' ? em.en : em.zh}</a>}
+        {em && <a className="mini" href={localePath(l, `/emerging/${em.id}/`)}>{p.related}：{l === 'en' ? em.en : em.zh}</a>}
       </p>
     </li>
   )
