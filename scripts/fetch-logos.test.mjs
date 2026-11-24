@@ -1,7 +1,7 @@
 // node --test scripts/fetch-logos.test.mjs
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
-import { domainKey, pickIcon } from './fetch-logos.mjs'
+import { domainKey, pickIcon, stripDarkScheme } from './fetch-logos.mjs'
 
 const base = 'https://example.com/'
 
@@ -32,4 +32,15 @@ test('網域轉成檔名：去掉協定、www 與路徑', () => {
   assert.equal(domainKey('https://www.anthropic.com/careers'), 'anthropic.com')
   assert.equal(domainKey('tsmc.com'), 'tsmc.com')
   assert.equal(domainKey('WWW.104.com.tw'), '104.com.tw')
+})
+
+test('SVG 的深色模式換色區塊會被拿掉，白底上不會變成白色', () => {
+  const svg = '<svg><style>path { fill: #000; } @media (prefers-color-scheme: dark) { path { fill: #fff; } } .x{}</style><path/></svg>'
+  const out = stripDarkScheme(svg)
+  assert.ok(!out.includes('#fff'))
+  assert.ok(out.includes('fill: #000') && out.includes('.x{}'))
+})
+test('沒有深色區塊的 SVG 原樣不動', () => {
+  const svg = '<svg><style>@media (max-width: 10px) { a { b: c } }</style></svg>'
+  assert.equal(stripDarkScheme(svg), svg)
 })

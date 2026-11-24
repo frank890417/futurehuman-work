@@ -19,6 +19,22 @@ const MAX_BYTES = 300 * 1024
 export const domainKey = d => d.toLowerCase().replace(/^https?:\/\//, '').replace(/^www\./, '').replace(/\/.*$/, '')
 
 /** 從首頁 HTML 列出所有 icon 宣告，依清楚程度排序：SVG > apple-touch-icon > 有標尺寸的大 icon > 其他 icon */
+/** 拿掉 SVG 裡的 @media (prefers-color-scheme: dark) 區塊。
+ * 有些公司的 favicon 會依系統深淺色換色（例如 Scale AI、OpenAI 在深色模式變白色），
+ * 但職缺版的 logo 底一律是白色，用 <img> 放進來時跟著訪客的系統變白就看不到了。固定用它給白底的預設色。 */
+export function stripDarkScheme(svg) {
+  let out = '', i = 0
+  const re = /@media[^{]*prefers-color-scheme\s*:\s*dark[^{]*\{/gi
+  let m
+  while ((m = re.exec(svg))) {
+    out += svg.slice(i, m.index)
+    let depth = 1, j = m.index + m[0].length
+    while (j < svg.length && depth) { if (svg[j] === '{') depth++; else if (svg[j] === '}') depth--; j++ }
+    i = j; re.lastIndex = j
+  }
+  return out + svg.slice(i)
+}
+
 export function pickIcon(html, baseUrl) {
   const links = [...html.matchAll(/<link\b[^>]*>/gi)].map(m => {
     const tag = m[0], attr = k => tag.match(new RegExp(`\\b${k}\\s*=\\s*["']([^"']+)["']`, 'i'))?.[1] ?? ''
@@ -58,6 +74,7 @@ async function fetchLogo(domain) {
       const ext = extOf(type, u)
       if (!ext) continue
       if (ext === 'svg' && /<script/i.test(buf.toString('utf8'))) continue // 不收帶程式的 SVG
+      if (ext === 'svg') return { buf: Buffer.from(stripDarkScheme(buf.toString('utf8'))), ext, source: u }
       return { buf, ext, source: u }
     } catch { /* 換下一個候選 */ }
   }
