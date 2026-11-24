@@ -1,0 +1,13 @@
+# Cloudflare Workers 靜態資源的回應標頭（seo-geo-aeo 技能 §L3、§L5）
+# 給 AI 代理的 Markdown 與全文大檔不進搜尋索引；目錄本身（llms.txt、manifest）可以被找到
+/ai/pages/*
+  X-Robots-Tag: noindex
+/llms-full.txt
+  X-Robots-Tag: noindex
+/llms.txt
+  Link: </ai/manifest.json>; rel="describedby"
+# 帶雜湊的檔名內容不會變，可以放心長期快取
+/assets/*
+  Cache-Control: public, max-age=31536000, immutable
+/og/*
+  Cache-Control: public, max-age=86400
