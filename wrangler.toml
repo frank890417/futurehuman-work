@@ -1,6 +1,8 @@
 # Cloudflare Workers 靜態資源設定。只公開 dist/（npm run build 的產物），repo 其他檔案不會上線。
 name = "futurehuman-work"
 compatibility_date = "2026-11-23"
+# 入口 Worker：www 與 http 301 到 https://futurehuman.work/，其他交給 [assets]（2026-11-25 哲宇同意）
+main = "worker/index.js"
 
 # 部署時自動把網域綁到這個 Worker（DNS 也由 Cloudflare 自動建立）
 routes = [
@@ -10,6 +12,9 @@ routes = [
 
 [assets]
 directory = "./dist"
+binding = "ASSETS"
+# 每個請求先經過入口 Worker，才能看主機名轉址（靜態資源本身不分主機名）
+run_worker_first = true
 # 找不到的網址回最近的 404.html（/en/ 底下回英文版），狀態碼 404
 not_found_handling = "404-page"
 html_handling = "auto-trailing-slash"
