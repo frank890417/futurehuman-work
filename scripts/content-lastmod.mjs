@@ -68,6 +68,7 @@ export function contentLastmod(routes) {
       : r.page === 'openings' ? f.op
       : r.page === 'report' ? f.report
       : r.page === 'tree' ? max(f.occ, f.em, f.jobs)
+      : r.page === 'guide' ? fileDate(`content/for/${r.slug}.${lang}.md`)
       : null
     if (d) out[r.path] = d
   }

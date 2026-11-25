@@ -22,6 +22,19 @@ export function buildContent() {
   const ui = JSON.parse(fs.readFileSync(C('ui.json'), 'utf8'))
   const map = JSON.parse(fs.readFileSync(C('engineer-map.json'), 'utf8'))
 
+  // 說明書（給人、給企業、給 AI 代理）：content/for/<id>.<語言>.md，每一份都要有兩種語言
+  const GUIDES = ['people', 'companies', 'agents']
+  const guides = {}
+  for (const id of GUIDES) {
+    guides[id] = {}
+    for (const l of LOCALES) {
+      const f = C(`for/${id}.${l.code}.md`)
+      if (!fs.existsSync(f)) fail(`缺 for/${id}.${l.code}.md`)
+      const { data, content } = matter(fs.readFileSync(f, 'utf8'))
+      for (const k of ['title', 'eyebrow', 'lede', 'card', 'cta']) if (!data[k]) fail(`for/${id}.${l.code}.md 缺 ${k}`)
+      guides[id][l.code] = { title: data.title, eyebrow: data.eyebrow, lede: data.lede, card: data.card, cta: data.cta, html: marked.parse(content.trim()) }
+    }
+  }
   const origin = {}
   for (const l of LOCALES) {
     const f = C(`origin.${l.code}.md`)
@@ -132,6 +145,7 @@ export function buildContent() {
     if (occupations.length) routes.push({ path: `${l.prefix}/tree/`, locale: l.code, page: 'tree', alternates: alt('/tree/') })
     if (openings.length) routes.push({ path: `${l.prefix}/openings/`, locale: l.code, page: 'openings', alternates: alt('/openings/') })
     if (hasReport) routes.push({ path: `${l.prefix}/report/`, locale: l.code, page: 'report', alternates: alt('/report/') })
+    for (const id of GUIDES) routes.push({ path: `${l.prefix}/for/${id}/`, locale: l.code, page: 'guide', slug: id, alternates: alt(`/for/${id}/`) })
   }
 
   fs.mkdirSync(OUT, { recursive: true })
@@ -139,7 +153,7 @@ export function buildContent() {
     const file = path.join(OUT, name), next = JSON.stringify(obj, null, 2) + '\n'
     if (!fs.existsSync(file) || fs.readFileSync(file, 'utf8') !== next) fs.writeFileSync(file, next)
   }
-  write('content.json', { locales: LOCALES, ui, origin, jobs, map, occupations, emerging, openings, findings, charts, report, built: new Date().toLocaleDateString('sv-SE') })
+  write('content.json', { locales: LOCALES, ui, origin, guides, jobs, map, occupations, emerging, openings, findings, charts, report, built: new Date().toLocaleDateString('sv-SE') })
   write('routes.json', routes)
   return { jobs: jobs.length, occupations: occupations.length, emerging: emerging.length, findings: findings.length, routes: routes.length }
 }

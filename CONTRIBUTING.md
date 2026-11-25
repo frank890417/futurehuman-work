@@ -13,7 +13,7 @@ futurehuman.work 是吳哲宇與 Jenny 的藝術嘗試，記錄 AI 時代人類�
 | **更正資料**（數字錯了、出處失效、翻譯不自然） | 開一個「更正資料」的 Issue | 哪一頁、哪一句、正確的是什麼、依據 |
 | **直接改內容** | 開 Pull Request | 照下面「直接改檔案」的格式 |
 
-不會用 GitHub 也沒關係，開 Issue 只要填表單，不用寫程式。
+不會用 GitHub 也沒關係，開 Issue 只要填表單，不用寫程式。開不了 Issue（repo 目前是私人的）或想直接談，寫信到 hello@futurehuman.work。企業刊登職缺的方式在網站的 /for/companies/。
 
 ## 收錄的原則
 
@@ -76,6 +76,8 @@ futurehuman.work is an art experiment by Che-Yu Wu and Jenny that records how hu
 | **Report an emerging job** (people already do it) | Open a "Report an emerging job" issue | At least one public source: a job posting, company announcement, report or news story |
 | **Correct something** (a wrong number, a dead link, awkward translation) | Open a "Correction" issue | Which page, which sentence, what is correct, and your evidence |
 | **Edit content directly** | Open a pull request | Follow the format in "Editing files directly" above |
+
+If you cannot open an issue (the repository is private for now) or would rather talk, write to hello@futurehuman.work. Companies listing a job: see /en/for/companies/ on the site.
 
 ### Principles
 
