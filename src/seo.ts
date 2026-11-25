@@ -1,6 +1,6 @@
 // 每一頁的 <head>：標題、描述、canonical、hreflang、Open Graph、JSON-LD、GA4。只在預渲染時產生。
 import { GA_ID, SITE_URL } from './config'
-import { EMERGING, JOBS, LOCALES, localePath, OCCUPATIONS, REPORT, fill, locale, occName, origin, pick, ui, type Route, type LocaleCode } from './content'
+import { EMERGING, JOBS, LOCALES, guide, localePath, OCCUPATIONS, REPORT, fill, locale, occName, origin, pick, ui, type Route, type LocaleCode } from './content'
 
 const esc = (s: string) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;')
 
@@ -19,6 +19,7 @@ export function pageMeta(route: Route | null, l: LocaleCode) {
   if (route.page === 'openings') return pg(u.pages.openings.title, u.pages.openings.lede)
   if (route.page === 'tree') return pg(l === 'en' ? 'The family tree of work' : '職業全圖譜', l === 'en' ? 'Nine occupational groups, a hundred common jobs, the roles already emerging and the future jobs they might grow into, drawn as one family tree.' : '九個職業大類、一百種常見職業、已經在出現的新職業，和它們可能長成的未來工作，畫成一張族譜。')
   if (route.page === 'emergingJob') { const e = EMERGING.find(x => x.id === route.slug)!; return pg(l === 'en' ? e.en : e.zh, pick(e, 'what', l)) }
+  if (route.page === 'guide') { const g = guide(route.slug!, l); return pg(g.title, g.lede) }
   if (route.page === 'report') return pg(REPORT[l]?.title ?? u.pages.report.title, REPORT[l]?.subtitle || u.pages.report.lede)
   if (route.page === 'occupation') {
     const o = OCCUPATIONS.find(x => x.id === route.slug)!
@@ -35,6 +36,7 @@ export function ogCard(route: Route, l: LocaleCode) {
   const u = ui(l)
   const m = pageMeta(route, l)
   const layer: Record<string, string> = { job: u.nav.future, occupation: u.nav.atlas, emergingJob: u.nav.emerging }
+  if (route.page === 'guide') layer.guide = guide(route.slug!, l).eyebrow
   const title = route.page === 'home' ? u.siteTitle : m.title.split('｜')[0]
   const description = route.page === 'home' ? u.heroLede : route.page === 'job' ? JOBS.find(j => j.slug === route.slug)!.i18n[l].summary : m.description
   return { eyebrow: route.page === 'home' ? u.byline : layer[route.page] ?? 'futurehuman.work', title, description, path: route.path }
@@ -106,6 +108,9 @@ function jsonLd(route: Route, l: LocaleCode, title: string, description: string)
     page.mainEntity = { '@type': 'Occupation', name: l === 'en' ? e.en : e.zh, alternateName: l === 'en' ? e.zh : e.en, description }
     page.breadcrumb = { '@id': `${url}#breadcrumb` }
     graph.push(crumbs([home, list('emerging', '/emerging/'), { name, path: route.path }]))
+  } else if (route.page === 'guide') {
+    page.breadcrumb = { '@id': `${url}#breadcrumb` }
+    graph.push(crumbs([home, { name, path: route.path }]))
   } else if (route.page === 'atlas') {
     page['@type'] = 'CollectionPage'
     graph.push({ '@type': 'Dataset', '@id': `${url}#dataset`, name, description, url, inLanguage: loc.htmlLang, license: LICENSE,

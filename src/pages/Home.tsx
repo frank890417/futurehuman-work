@@ -3,6 +3,7 @@ import { Field } from '../components/Field'
 import { JobCard } from '../components/JobCard'
 import { EngineerMap } from '../components/EngineerMap'
 import { JobSearch } from '../components/JobSearch'
+import { GuideCards } from './GuidePage'
 
 export function Home({ l }: { l: LocaleCode }) {
   const u = ui(l), o = origin(l)
@@ -24,6 +25,7 @@ export function Home({ l }: { l: LocaleCode }) {
         </div>
       </header>
       <main>
+        <GuideCards l={l} title={l === 'en' ? 'Who this is for' : '這裡是給誰的'} lede={l === 'en' ? 'A short guide for each kind of visitor: what you can find here and what you can do with it.' : '每一種來到這裡的人，各有一份說明書：這裡有什麼給你、你可以怎麼用。'} />
         <article className="essay" id="origin">
           <h2>{o.title}</h2>
           <div dangerouslySetInnerHTML={{ __html: o.html }} />

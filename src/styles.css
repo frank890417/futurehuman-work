@@ -336,7 +336,7 @@ a { color: inherit; text-decoration-color: var(--accent); text-underline-offset:
 .foot { max-width: 1400px; margin: clamp(96px, 12vw, 160px) auto 0; padding: 0 clamp(24px, 5vw, 64px) 40px; overflow: hidden; font-family: var(--sans); }
 .foot-mark { margin: 0 0 -0.1em; font: 800 clamp(40px, 9vw, 132px)/1 var(--sans); letter-spacing: -0.04em;
   color: transparent; -webkit-text-stroke: 1px var(--line-2); white-space: nowrap; user-select: none; }
-.foot-grid { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr) minmax(0, 1fr) minmax(0, 1fr); gap: 32px 48px;
+.foot-grid { display: grid; grid-template-columns: minmax(0, 1.6fr) repeat(4, minmax(0, 1fr)); gap: 32px 40px;
   border-top: 1px solid var(--line); padding-top: 24px; color: var(--muted); font-size: 14px; line-height: 1.8; }
 .foot-grid p { margin: 0 0 8px; }
 .foot-about p:first-child { color: var(--ink); }
@@ -657,3 +657,36 @@ a.evo-node:hover { border-color: var(--accent); color: var(--accent); }
 .hiring-body a:hover { color: var(--accent); text-decoration: underline; }
 .hiring-meta { font-family: var(--sans); font-size: 13px; color: var(--muted); }
 .hiring-more { margin: 12px 0 0; font-family: var(--sans); font-size: 14px; color: var(--muted); }
+
+/* 說明書：首頁「這裡是給誰的」與 /for/<id>/ */
+.guides { max-width: 1320px; margin: clamp(56px, 8vw, 96px) auto 0; padding: 0 clamp(24px, 5vw, 64px); }
+.job-page .guides { padding: 0; margin-top: 64px; }
+.guides h2 { font-size: clamp(24px, 3vw, 32px); margin: 0 0 8px; }
+.guides ul { list-style: none; margin: 20px 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; }
+.guide-card a { display: flex; flex-direction: column; gap: 8px; height: 100%; padding: 22px 22px 20px; border: 1px solid var(--line); border-radius: 12px; background: var(--paper-2); color: var(--ink); text-decoration: none; transition: border-color 0.15s; }
+.guide-card a:hover, .guide-card a:focus-visible { border-color: var(--accent); }
+.guide-who { font-family: var(--mono); font-size: 12px; letter-spacing: 0.08em; color: var(--accent); }
+.guide-card strong { font-family: var(--sans); font-size: 19px; font-weight: 600; }
+.guide-card-text { font-family: var(--sans); font-size: 14.5px; line-height: 1.6; color: var(--muted); flex: 1; }
+.guide-cta { font-family: var(--sans); font-size: 14px; color: var(--accent); margin-top: 6px; }
+.guide-page .job-search { margin: 8px 0 24px; }
+.guide-body { max-width: 46em; font-family: var(--sans); font-size: 16.5px; line-height: 1.8; }
+.guide-body h2 { font-size: 20px; margin: 40px 0 10px; }
+.guide-body ul, .guide-body ol { padding-left: 1.3em; }
+.guide-body li { margin: 6px 0; }
+.guide-body code { font-family: var(--mono); font-size: 0.86em; background: var(--paper-2); border: 1px solid var(--line); border-radius: 4px; padding: 1px 5px; }
+.guide-body table { width: 100%; border-collapse: collapse; font-size: 14px; line-height: 1.5; margin: 16px 0; display: block; overflow-x: auto; }
+.guide-body th, .guide-body td { text-align: left; vertical-align: top; padding: 8px 10px; border-bottom: 1px solid var(--line); }
+.guide-body th { color: var(--muted); font-weight: 500; }
+.contact-box { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 18px; margin: 8px 0 24px; padding: 18px 20px; border: 1px solid var(--line-2); border-radius: 12px; background: var(--paper-2); font-family: var(--sans); font-size: 14.5px; }
+.contact-box p { margin: 0; color: var(--muted); }
+.contact-btn { display: inline-flex; align-items: center; min-height: 44px; padding: 0 18px; border-radius: 999px; background: var(--accent); color: var(--on-accent); font-weight: 600; text-decoration: none; }
+.contact-btn:hover { filter: brightness(1.08); }
+@media (max-width: 600px) {
+  .guide-body table { display: block; overflow: visible; }
+  .guide-body thead { display: none; }
+  .guide-body tbody, .guide-body tr, .guide-body td { display: block; }
+  .guide-body tr { padding: 10px 0; border-bottom: 1px solid var(--line); }
+  .guide-body td { border: 0; padding: 2px 0; }
+  .guide-body td:first-child { font-weight: 600; }
+}

@@ -9,7 +9,7 @@ export interface Job {
   source: string | null; namePending: boolean; growsFrom: string[]
   i18n: Record<LocaleCode, { name: string; summary: string; day?: string; why?: string }>
 }
-export type PageName = 'home' | 'job' | 'future' | 'atlas' | 'occupation' | 'emerging' | 'report' | 'openings' | 'emergingJob' | 'tree'
+export type PageName = 'home' | 'job' | 'future' | 'atlas' | 'occupation' | 'emerging' | 'report' | 'openings' | 'emergingJob' | 'tree' | 'guide'
 export interface Route { path: string; locale: LocaleCode; page: PageName; slug?: string; alternates: Record<string, string> }
 export interface Evidence { title: string; url: string; year?: number; publisher?: string }
 export interface Occupation {
@@ -71,6 +71,11 @@ export const REPORT = (content as unknown as { report: Partial<Record<LocaleCode
 export const pick = (o: object, field: string, l: LocaleCode) => String((o as Record<string, unknown>)[`${field}_${l === 'en' ? 'en' : 'zh'}`] ?? '')
 export const occName = (o: Occupation, l: LocaleCode) => (l === 'en' ? o.en : o.zh)
 export const origin = (l: LocaleCode) => content.origin[l]
+export type GuideId = 'people' | 'companies' | 'agents'
+export const GUIDE_IDS: GuideId[] = ['people', 'companies', 'agents']
+export interface Guide { title: string; eyebrow: string; lede: string; card: string; cta: string; html: string }
+/** 說明書（content/for/<id>.<語言>.md） */
+export const guide = (id: string, l: LocaleCode) => (content as unknown as { guides: Record<string, Record<LocaleCode, Guide>> }).guides[id][l]
 export const ui = (l: LocaleCode): Ui => content.ui[l] as Ui
 export const locale = (l: LocaleCode) => LOCALES.find(x => x.code === l)!
 export const localePath = (l: LocaleCode, p: string) => `${locale(l).prefix}${p}`

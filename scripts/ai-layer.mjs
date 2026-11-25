@@ -43,6 +43,22 @@ for (const r of ROUTES) {
   pages.push({ url, lang: r.locale, page: r.page, title: d.title, markdown: SITE + mdFile(r.path), modified: LASTMOD[r.path] ?? null, sha256: crypto.createHash('sha256').update(text).digest('hex').slice(0, 16) })
 }
 
+// 給代理的資料檔（/for/agents/ 有說明）：只放已公開的欄位，附各自的出處與授權說明
+const { occupations: OCC, emerging: EM, openings: OP, jobs: JB } = CONTENT
+const pageUrl = (p, l) => `${SITE}${l === 'en' ? '/en' : ''}${p}`
+const data = {
+  'occupations.json': { about: 'A hundred common jobs. Exposure = generative-AI exposure level from the ILO 2025 index (Gmyrek et al., WP140, CC BY 4.0, adapted); it describes exposure, not replacement.', license: 'CC BY 4.0',
+    items: OCC.map(o => ({ id: o.id, isco08: o.isco08, group: o.group, en: o.en, zh: o.zh, exposure: o.exposure, employment: o.employment ?? null, changing_en: o.changing_en, changing_zh: o.changing_zh, staying_en: o.staying_en, staying_zh: o.staying_zh, emergingInto: o.emergingInto, growsInto: o.growsInto, sources: o.evidence, page: { en: pageUrl(`/atlas/${o.id}/`, 'en'), zh: pageUrl(`/atlas/${o.id}/`, 'zh') } })) },
+  'emerging.json': { about: 'Jobs people already do in the AI era, each with public sources.', license: 'CC BY 4.0',
+    items: EM.map(e => ({ ...e, page: { en: pageUrl(`/emerging/${e.id}/`, 'en'), zh: pageUrl(`/emerging/${e.id}/`, 'zh') } })) },
+  'openings.json': { about: 'Real job postings linked to the employers\' own pages. A script re-checks every link weekly; check lastChecked and apply on the employer\'s page. Logos are trademarks used only to identify the company.', license: 'CC BY 4.0 for our text (why_*); postings belong to the employers',
+    items: OP.map(o => ({ id: o.id, status: o.status, company: o.company, company_zh: o.company_zh, title: o.title, title_zh: o.title_zh, location: o.location, region: o.region ?? null, category: o.category, url: o.url, salary: o.salary ?? null, posted: o.posted ?? null, firstSeen: o.firstSeen, lastChecked: o.lastChecked, closedOn: o.closedOn ?? null, related_emerging: o.related_emerging ?? null, why_en: o.why_en, why_zh: o.why_zh })) },
+  'future-jobs.json': { about: 'Speculative future jobs. They do not exist yet. kind=conversation came from Che-Yu Wu and Jenny\'s conversation; kind=draft was drafted with AI help.', license: 'CC BY 4.0',
+    items: JB.map(j => ({ slug: j.slug, kind: j.kind, theme: j.theme ?? null, growsFrom: j.growsFrom, credit: j.credit ?? null, en: j.i18n.en, zh: j.i18n['zh-TW'], page: { en: pageUrl(`/jobs/${j.slug}/`, 'en'), zh: pageUrl(`/jobs/${j.slug}/`, 'zh') } })) },
+}
+fs.mkdirSync(path.join(DIST, 'ai', 'data'), { recursive: true })
+for (const [f, v] of Object.entries(data)) fs.writeFileSync(path.join(DIST, 'ai', 'data', f), JSON.stringify({ site: SITE, ...v, count: v.items.length }, null, 1) + '\n')
+
 const revision = crypto.createHash('sha256').update(pages.map(p => p.sha256).join('')).digest('hex').slice(0, 12)
 fs.mkdirSync(path.join(DIST, 'ai'), { recursive: true })
 fs.writeFileSync(path.join(DIST, 'ai', 'manifest.json'), JSON.stringify({
@@ -50,12 +66,13 @@ fs.writeFileSync(path.join(DIST, 'ai', 'manifest.json'), JSON.stringify({
   languages: CONTENT.locales.map(l => l.code), license: { text: 'CC BY 4.0', code: 'MIT', thirdParty: 'ILO WP140 data CC BY 4.0 (adapted), BLS public domain, company logos are trademarks' },
   scope: 'Only what is published on futurehuman.work. Future jobs are speculative and labelled as such; research entries link their sources.',
   llms: `${SITE}/llms.txt`, sitemap: `${SITE}/sitemap.xml`, fullText: `${SITE}/llms-full.txt`,
+  data: Object.keys(data).map(f => `${SITE}/ai/data/${f}`), agentGuide: `${SITE}/en/for/agents/`, contact: 'hello@futurehuman.work',
   pages,
 }, null, 1) + '\n')
 
 // llms.txt：主要頁面兩種語言，各一句說明（說明取該頁自己的 description，不另寫一份）
 const { jobs, occupations, emerging, findings, openings } = CONTENT
-const mainPages = ['home', 'tree', 'atlas', 'emerging', 'openings', 'future', 'report']
+const mainPages = ['home', 'guide', 'tree', 'atlas', 'emerging', 'openings', 'future', 'report']
 const listed = mainPages.flatMap(pg => ROUTES.filter(r => r.page === pg))
 const desc = r => { const m = fs.readFileSync(path.join(DIST, r.path.slice(1), 'index.html'), 'utf8').match(/<meta name="description" content="([^"]*)"/)?.[1] ?? ''; return m.replace(/&quot;/g, '"').replace(/&amp;/g, '&').replace(/&#39;/g, "'") }
 const line = r => `- [${og(r.path).title}](${SITE}${r.path}): ${desc(r)} Markdown: ${SITE}${mdFile(r.path)}`
@@ -72,11 +89,13 @@ ${listed.filter(r => r.locale === 'en').map(line).join('\n')}
 ${listed.filter(r => r.locale !== 'en').map(r => `- [${og(r.path).title}](${SITE}${r.path})`).join('\n')}
 
 ## Query
+- [Agent guide](${SITE}/en/for/agents/): how to read this site on behalf of a person, and how to cite it.
+- Data: ${Object.keys(data).map(f => `[${f}](${SITE}/ai/data/${f})`).join(', ')}.
 - [Manifest](${SITE}/ai/manifest.json): every page with language, Markdown URL and modified time (${pages.length} pages).
 - Detail pages follow the URL patterns /atlas/<id>/ (${occupations.length} past jobs, ISCO-08), /emerging/<id>/ (${emerging.length} emerging roles), /jobs/<slug>/ (${jobs.length} future jobs). Add /en in front for English.
 
 ## Scope
-Only what is published here. Future jobs are speculative (drafted with AI where marked) and say so on the page. Exposure levels come from the ILO's 2025 index (Gmyrek et al., WP140, CC BY 4.0, adapted) and describe exposure, not replacement. Openings link the employers' own postings (${openings.filter(o => o.status === 'open').length} open). ${findings.length} sourced findings back the report. Text and data CC BY 4.0, code MIT.
+Only what is published here. Future jobs are speculative (drafted with AI where marked) and say so on the page. Exposure levels come from the ILO's 2025 index (Gmyrek et al., WP140, CC BY 4.0, adapted) and describe exposure, not replacement. Openings link the employers' own postings (${openings.filter(o => o.status === 'open').length} open). ${findings.length} sourced findings back the report. Text and data CC BY 4.0, code MIT. Contact: hello@futurehuman.work.
 
 ## Optional
 - [Full text](${SITE}/llms-full.txt): all main text in English, one file.

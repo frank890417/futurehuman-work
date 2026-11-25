@@ -1,5 +1,5 @@
 import type { ReactNode } from 'react'
-import { BUILT, LOCALES, ROUTES, localePath, ui, type LocaleCode, type Route } from '../content'
+import { BUILT, GUIDE_IDS, LOCALES, ROUTES, guide, localePath, ui, type LocaleCode, type Route } from '../content'
 import { track } from '../analytics'
 import { FootnoteCard } from './FootnoteCard'
 import { Mark, Wordmark } from './Mark'
@@ -58,6 +58,11 @@ export function Layout({ l, route, children }: { l: LocaleCode; route: Route | n
             <p className="foot-h">{u.foot.pages}</p>
             {live.map(p => <a key={p} href={localePath(l, pagePath(p))}>{u.nav[p]}</a>)}
             <a href={otherHref} hrefLang={other.hreflang} lang={other.htmlLang}>{u.switchTo}</a>
+          </nav>
+          <nav aria-label={l === 'en' ? 'Guides' : '說明書'}>
+            <p className="foot-h">{l === 'en' ? 'Guides' : '說明書'}</p>
+            {GUIDE_IDS.map(id => <a key={id} href={localePath(l, `/for/${id}/`)}>{guide(id, l).title}</a>)}
+            <a href="mailto:hello@futurehuman.work">hello@futurehuman.work</a>
           </nav>
           <nav aria-label={u.foot.people}>
             <p className="foot-h">{u.foot.people}</p>
