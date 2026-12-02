@@ -17,7 +17,7 @@
   "domain": "anthropic.com",
   "status": "open",
   "firstSeen": "2026-11-23",
-  "lastChecked": "2026-11-26",
+  "lastChecked": "2026-12-03",
   "region": "asia",
   "logo": "/logos/anthropic.com.png",
   "checkFailures": 0
@@ -64,7 +64,7 @@
   "domain": "anthropic.com",
   "status": "open",
   "firstSeen": "2026-11-23",
-  "lastChecked": "2026-11-26",
+  "lastChecked": "2026-12-03",
   "region": "us",
   "logo": "/logos/anthropic.com.png",
   "checkFailures": 0
@@ -87,7 +87,7 @@
   "domain": "anthropic.com",
   "status": "open",
   "firstSeen": "2026-11-23",
-  "lastChecked": "2026-11-26",
+  "lastChecked": "2026-12-03",
   "region": "us",
   "logo": "/logos/anthropic.com.png",
   "checkFailures": 0
@@ -110,7 +110,7 @@
   "domain": "anthropic.com",
   "status": "open",
   "firstSeen": "2026-11-23",
-  "lastChecked": "2026-11-26",
+  "lastChecked": "2026-12-03",
   "region": "us",
   "logo": "/logos/anthropic.com.png",
   "checkFailures": 0
@@ -157,7 +157,7 @@
   "domain": "openai.com",
   "status": "open",
   "firstSeen": "2026-11-23",
-  "lastChecked": "2026-11-26",
+  "lastChecked": "2026-12-03",
   "region": "us",
   "logo": "/logos/openai.com.svg",
   "checkFailures": 0
@@ -180,7 +180,7 @@
   "domain": "openai.com",
   "status": "open",
   "firstSeen": "2026-11-23",
-  "lastChecked": "2026-11-26",
+  "lastChecked": "2026-12-03",
   "region": "us",
   "logo": "/logos/openai.com.svg",
   "checkFailures": 0
@@ -203,7 +203,7 @@
   "domain": "openai.com",
   "status": "open",
   "firstSeen": "2026-11-23",
-  "lastChecked": "2026-11-26",
+  "lastChecked": "2026-12-03",
   "region": "asia",
   "logo": "/logos/openai.com.svg",
   "checkFailures": 0
@@ -226,7 +226,7 @@
   "domain": "openai.com",
   "status": "open",
   "firstSeen": "2026-11-23",
-  "lastChecked": "2026-11-26",
+  "lastChecked": "2026-12-03",
   "region": "us",
   "logo": "/logos/openai.com.svg",
   "checkFailures": 0
@@ -249,7 +249,7 @@
   "domain": "cohere.com",
   "status": "open",
   "firstSeen": "2026-11-23",
-  "lastChecked": "2026-11-26",
+  "lastChecked": "2026-12-03",
   "region": "us",
   "logo": "/logos/cohere.com.png",
   "checkFailures": 0
@@ -272,7 +272,7 @@
   "domain": "cohere.com",
   "status": "open",
   "firstSeen": "2026-11-23",
-  "lastChecked": "2026-11-26",
+  "lastChecked": "2026-12-03",
   "region": "asia",
   "logo": "/logos/cohere.com.png",
   "checkFailures": 0
@@ -293,12 +293,14 @@
   "quote": "from pronunciation and natural phrasing to cultural nuance",
   "related_emerging": "data-annotator",
   "domain": "x.ai",
-  "status": "open",
+  "status": "closed",
   "firstSeen": "2026-11-23",
   "lastChecked": "2026-11-26",
   "region": "global",
   "logo": "/logos/x.ai.ico",
-  "checkFailures": 0
+  "checkFailures": 0,
+  "closedOn": "2026-12-03",
+  "closedReason": "HTTP 404"
  },
  {
   "id": "xai-ai-tutor-medicine",
@@ -316,12 +318,14 @@
   "quote": "identify errors in clinical reasoning, and capture how clinicians think",
   "related_emerging": "domain-expert-ai-trainer",
   "domain": "x.ai",
-  "status": "open",
+  "status": "closed",
   "firstSeen": "2026-11-23",
   "lastChecked": "2026-11-26",
   "region": "global",
   "logo": "/logos/x.ai.ico",
-  "checkFailures": 0
+  "checkFailures": 0,
+  "closedOn": "2026-12-03",
+  "closedReason": "HTTP 404"
  },
  {
   "id": "xai-data-center-operations-technician-memphis",
@@ -339,12 +343,14 @@
   "quote": "responsible for the health of our server and network infrastructure",
   "related_emerging": "data-center-technician",
   "domain": "x.ai",
-  "status": "open",
+  "status": "closed",
   "firstSeen": "2026-11-23",
   "lastChecked": "2026-11-26",
   "region": "us",
   "logo": "/logos/x.ai.ico",
-  "checkFailures": 0
+  "checkFailures": 0,
+  "closedOn": "2026-12-03",
+  "closedReason": "HTTP 404"
  },
  {
   "id": "scale-creative-advisor-human-frontier-collective",
@@ -364,7 +370,7 @@
   "domain": "scale.com",
   "status": "open",
   "firstSeen": "2026-11-23",
-  "lastChecked": "2026-11-26",
+  "lastChecked": "2026-12-03",
   "region": "us",
   "logo": "/logos/scale.com.svg",
   "checkFailures": 0
@@ -411,7 +417,7 @@
   "domain": "perplexity.ai",
   "status": "open",
   "firstSeen": "2026-11-23",
-  "lastChecked": "2026-11-26",
+  "lastChecked": "2026-12-03",
   "region": "us",
   "logo": "/logos/perplexity.ai.png",
   "checkFailures": 0
@@ -434,7 +440,7 @@
   "domain": "figure.ai",
   "status": "open",
   "firstSeen": "2026-11-23",
-  "lastChecked": "2026-11-26",
+  "lastChecked": "2026-12-03",
   "region": "us",
   "logo": "/logos/figure.ai.png",
   "checkFailures": 0
@@ -457,7 +463,7 @@
   "domain": "1x.tech",
   "status": "open",
   "firstSeen": "2026-11-23",
-  "lastChecked": "2026-11-26",
+  "lastChecked": "2026-12-03",
   "region": "us",
   "logo": null,
   "checkFailures": 0
@@ -480,7 +486,7 @@
   "domain": "physicalintelligence.company",
   "status": "open",
   "firstSeen": "2026-11-23",
-  "lastChecked": "2026-11-26",
+  "lastChecked": "2026-12-03",
   "region": "us",
   "logo": null,
   "checkFailures": 0
@@ -503,7 +509,7 @@
   "domain": "heygen.com",
   "status": "open",
   "firstSeen": "2026-11-23",
-  "lastChecked": "2026-11-26",
+  "lastChecked": "2026-12-03",
   "region": "us",
   "logo": "/logos/heygen.com.ico",
   "checkFailures": 0
@@ -526,7 +532,7 @@
   "domain": "udio.com",
   "status": "open",
   "firstSeen": "2026-11-23",
-  "lastChecked": "2026-11-26",
+  "lastChecked": "2026-12-03",
   "region": "us",
   "logo": null,
   "checkFailures": 0
@@ -549,7 +555,7 @@
   "domain": "suno.com",
   "status": "open",
   "firstSeen": "2026-11-23",
-  "lastChecked": "2026-11-26",
+  "lastChecked": "2026-12-03",
   "region": "us",
   "logo": "/logos/suno.com.png",
   "checkFailures": 0
@@ -572,7 +578,7 @@
   "domain": "elevenlabs.io",
   "status": "open",
   "firstSeen": "2026-11-23",
-  "lastChecked": "2026-11-26",
+  "lastChecked": "2026-12-03",
   "region": "uk",
   "logo": "/logos/elevenlabs.io.svg",
   "checkFailures": 0
@@ -595,7 +601,7 @@
   "domain": "cartesia.ai",
   "status": "open",
   "firstSeen": "2026-11-23",
-  "lastChecked": "2026-11-26",
+  "lastChecked": "2026-12-03",
   "region": "us",
   "logo": "/logos/cartesia.ai.svg",
   "checkFailures": 0
@@ -618,7 +624,7 @@
   "domain": "harvey.ai",
   "status": "open",
   "firstSeen": "2026-11-23",
-  "lastChecked": "2026-11-26",
+  "lastChecked": "2026-12-03",
   "region": "asia",
   "logo": "/logos/harvey.ai.png",
   "checkFailures": 0
@@ -641,7 +647,7 @@
   "domain": "aisi.gov.uk",
   "status": "open",
   "firstSeen": "2026-11-23",
-  "lastChecked": "2026-11-26",
+  "lastChecked": "2026-12-03",
   "region": "uk",
   "logo": "/logos/aisi.gov.uk.png",
   "checkFailures": 0
@@ -664,7 +670,7 @@
   "domain": "aisi.gov.uk",
   "status": "open",
   "firstSeen": "2026-11-23",
-  "lastChecked": "2026-11-26",
+  "lastChecked": "2026-12-03",
   "region": "uk",
   "logo": "/logos/aisi.gov.uk.png",
   "checkFailures": 0
@@ -685,12 +691,14 @@
   "quote": "What's needed is concrete technical guidance that developers agree is necessary.",
   "related_emerging": "ai-governance-specialist",
   "domain": "aisi.gov.uk",
-  "status": "open",
+  "status": "closed",
   "firstSeen": "2026-11-23",
   "lastChecked": "2026-11-26",
   "region": "uk",
   "logo": "/logos/aisi.gov.uk.png",
-  "checkFailures": 0
+  "checkFailures": 0,
+  "closedOn": "2026-12-03",
+  "closedReason": "轉到 error=true（Greenhouse 已關閉）"
  },
  {
   "id": "appier-senior-ai-security-engineer-taipei",
@@ -710,7 +718,7 @@
   "domain": "appier.com",
   "status": "open",
   "firstSeen": "2026-11-23",
-  "lastChecked": "2026-11-26",
+  "lastChecked": "2026-12-03",
   "region": "tw",
   "logo": "/logos/appier.com.ico",
   "checkFailures": 0
@@ -733,7 +741,7 @@
   "domain": "appier.com",
   "status": "open",
   "firstSeen": "2026-11-23",
-  "lastChecked": "2026-11-26",
+  "lastChecked": "2026-12-03",
   "region": "tw",
   "logo": "/logos/appier.com.ico",
   "checkFailures": 0
@@ -756,7 +764,7 @@
   "domain": "dcard.tw",
   "status": "open",
   "firstSeen": "2026-11-23",
-  "lastChecked": "2026-11-26",
+  "lastChecked": "2026-12-03",
   "region": "tw",
   "logo": "/logos/dcard.tw.ico",
   "checkFailures": 0
@@ -779,7 +787,7 @@
   "domain": "gogolook.com",
   "status": "open",
   "firstSeen": "2026-11-23",
-  "lastChecked": "2026-11-26",
+  "lastChecked": "2026-12-03",
   "region": "tw",
   "logo": "/logos/gogolook.com.png",
   "checkFailures": 0
@@ -802,7 +810,7 @@
   "domain": "kkcompany.com",
   "status": "open",
   "firstSeen": "2026-11-23",
-  "lastChecked": "2026-11-26",
+  "lastChecked": "2026-12-03",
   "region": "tw",
   "logo": "/logos/kkcompany.com.jpg",
   "checkFailures": 0
@@ -825,7 +833,7 @@
   "domain": "nvidia.com",
   "status": "open",
   "firstSeen": "2026-11-23",
-  "lastChecked": "2026-11-26",
+  "lastChecked": "2026-12-03",
   "region": "tw",
   "logo": "/logos/nvidia.com.ico",
   "checkFailures": 0
@@ -848,7 +856,7 @@
   "domain": "nvidia.com",
   "status": "open",
   "firstSeen": "2026-11-23",
-  "lastChecked": "2026-11-26",
+  "lastChecked": "2026-12-03",
   "region": "tw",
   "logo": "/logos/nvidia.com.ico",
   "checkFailures": 0
@@ -871,7 +879,7 @@
   "domain": "micron.com",
   "status": "open",
   "firstSeen": "2026-11-23",
-  "lastChecked": "2026-11-26",
+  "lastChecked": "2026-12-03",
   "region": "tw",
   "logo": "/logos/micron.com.png",
   "checkFailures": 0
@@ -894,7 +902,7 @@
   "domain": "krafton.com",
   "status": "open",
   "firstSeen": "2026-11-23",
-  "lastChecked": "2026-11-26",
+  "lastChecked": "2026-12-03",
   "region": "asia",
   "logo": null,
   "checkFailures": 0
@@ -917,7 +925,7 @@
   "domain": "nytimes.com",
   "status": "open",
   "firstSeen": "2026-11-23",
-  "lastChecked": "2026-11-26",
+  "lastChecked": "2026-12-03",
   "region": "us",
   "logo": "/logos/nytimes.com.ico",
   "checkFailures": 0
@@ -940,7 +948,7 @@
   "domain": "nytimes.com",
   "status": "open",
   "firstSeen": "2026-11-23",
-  "lastChecked": "2026-11-26",
+  "lastChecked": "2026-12-03",
   "region": "us",
   "logo": "/logos/nytimes.com.ico",
   "checkFailures": 0
@@ -963,7 +971,7 @@
   "domain": "axios.com",
   "status": "open",
   "firstSeen": "2026-11-23",
-  "lastChecked": "2026-11-26",
+  "lastChecked": "2026-12-03",
   "region": "us",
   "logo": "/logos/axios.com.png",
   "checkFailures": 0
@@ -986,7 +994,7 @@
   "domain": "nubank.com.br",
   "status": "open",
   "firstSeen": "2026-11-23",
-  "lastChecked": "2026-11-26",
+  "lastChecked": "2026-12-03",
   "region": "us",
   "logo": "/logos/nubank.com.br.jpg",
   "checkFailures": 0
@@ -1009,7 +1017,7 @@
   "domain": "ambiencehealthcare.com",
   "status": "open",
   "firstSeen": "2026-11-23",
-  "lastChecked": "2026-11-26",
+  "lastChecked": "2026-12-03",
   "region": "us",
   "logo": "/logos/ambiencehealthcare.com.png",
   "checkFailures": 0
@@ -1030,12 +1038,14 @@
   "quote": "integrate LLM-assisted labeling workflows to augment human vendors and multiply throughput",
   "related_emerging": null,
   "domain": "reddit.com",
-  "status": "open",
+  "status": "closed",
   "firstSeen": "2026-11-23",
   "lastChecked": "2026-11-26",
   "region": "us",
   "logo": "/logos/reddit.com.png",
-  "checkFailures": 0
+  "checkFailures": 0,
+  "closedOn": "2026-12-03",
+  "closedReason": "轉到 error=true（Greenhouse 已關閉）"
  },
  {
   "posted": null,
@@ -1044,7 +1054,7 @@
   "related_emerging": "robot-training-data-collector",
   "status": "open",
   "firstSeen": "2026-11-26",
-  "lastChecked": "2026-11-26",
+  "lastChecked": "2026-12-03",
   "id": "humanoid-ai-data-collector-london",
   "company": "Humanoid",
   "company_zh": "Humanoid",
@@ -1057,7 +1067,8 @@
   "why_en": "On site in London, teleoperates humanoid robots through set tasks, records video and motion trajectories, then labels each run so it can train AI models. Shift work, no technical background required, full training provided.",
   "domain": "thehumanoid.ai",
   "region": "uk",
-  "logo": "/logos/thehumanoid.ai.png"
+  "logo": "/logos/thehumanoid.ai.png",
+  "checkFailures": 0
  },
  {
   "posted": null,
@@ -1066,7 +1077,7 @@
   "related_emerging": null,
   "status": "open",
   "firstSeen": "2026-11-26",
-  "lastChecked": "2026-11-26",
+  "lastChecked": "2026-12-03",
   "id": "wayve-vehicle-safety-operator-tokyo",
   "company": "Wayve",
   "company_zh": "Wayve",
@@ -1079,7 +1090,8 @@
   "why_en": "Rides in autonomous test vehicles on public roads in Japan, watches how the AI drives, takes over when needed, and turns what happened on the road into structured feedback for engineers. Requires a Japanese licence held for at least five years.",
   "domain": "wayve.ai",
   "region": "asia",
-  "logo": "/logos/wayve.ai.png"
+  "logo": "/logos/wayve.ai.png",
+  "checkFailures": 0
  },
  {
   "posted": "2026-11-23",
@@ -1088,7 +1100,7 @@
   "related_emerging": null,
   "status": "open",
   "firstSeen": "2026-11-26",
-  "lastChecked": "2026-11-26",
+  "lastChecked": "2026-12-03",
   "id": "stability-creative-technologist-audio",
   "company": "Stability AI",
   "company_zh": "Stability AI",
@@ -1101,7 +1113,8 @@
   "why_en": "Wants a musician who builds: hears each new Stable Audio model before anyone else, pushes it past its documented limits, and turns briefs from film studios, game teams and music platforms into prototypes they can hear.",
   "domain": "stability.ai",
   "region": "us",
-  "logo": "/logos/stability.ai.webp"
+  "logo": "/logos/stability.ai.webp",
+  "checkFailures": 0
  },
  {
   "posted": "2026-06-30",
@@ -1110,7 +1123,7 @@
   "related_emerging": null,
   "status": "open",
   "firstSeen": "2026-11-26",
-  "lastChecked": "2026-11-26",
+  "lastChecked": "2026-12-03",
   "id": "apptronik-senior-pm-human-robot-interaction",
   "company": "Apptronik",
   "company_zh": "Apptronik",
@@ -1123,7 +1136,8 @@
   "why_en": "Plans how the humanoid robot Apollo communicates with the people around it: on-robot displays, conversation, safety cues, and motion, gaze and signals that let people read what it is about to do.",
   "domain": "apptronik.com",
   "region": "us",
-  "logo": "/logos/apptronik.com.png"
+  "logo": "/logos/apptronik.com.png",
+  "checkFailures": 0
  },
  {
   "posted": "2026-11-23",
@@ -1132,7 +1146,7 @@
   "related_emerging": "ai-governance-specialist",
   "status": "open",
   "firstSeen": "2026-11-26",
-  "lastChecked": "2026-11-26",
+  "lastChecked": "2026-12-03",
   "id": "decagon-senior-counsel-ai-governance",
   "company": "Decagon",
   "company_zh": "Decagon",
@@ -1145,6 +1159,95 @@
   "why_en": "A company building customer-service AI agents wants a lawyer who sets, from the design stage, how its products are built, deployed and governed, so enterprise customers and regulators can trust them.",
   "domain": "decagon.ai",
   "region": "us",
-  "logo": "/logos/decagon.ai.png"
+  "logo": "/logos/decagon.ai.png",
+  "checkFailures": 0
+ },
+ {
+  "id": "aift-vulcan-ai-security-analyst",
+  "company": "AIFT",
+  "company_zh": "AIFT",
+  "title": "(Junior / Mid) AI Security Analyst, Vulcan",
+  "title_zh": "AI 資安分析師（Vulcan，初階到中階）",
+  "location": "Taipei / Singapore / Malaysia / UAE",
+  "category": "governance",
+  "url": "https://job-boards.greenhouse.io/aift/jobs/6241818004",
+  "posted": "2026-11-03",
+  "salary": null,
+  "why_zh": "台北的 AI 資安團隊找入門分析師，替企業已經在用的生成式 AI 與代理做紅隊測試和安全評估，再把發現寫成主管看得懂、能照著修的報告。0 到 2 年經驗就能應徵。",
+  "why_en": "A Taipei AI security team hiring entry-level analysts to red-team the generative AI and agents that enterprises already run, then turn findings into reports executives can act on. Zero to two years of experience is enough.",
+  "quote": "Break AI before attackers do",
+  "related_emerging": "ai-red-teamer",
+  "domain": "aift.io",
+  "status": "open",
+  "firstSeen": "2026-12-03",
+  "lastChecked": "2026-12-03",
+  "region": "tw",
+  "logo": "/logos/aift.io.png"
+ },
+ {
+  "id": "surge-human-data-architect",
+  "company": "Surge AI",
+  "company_zh": "Surge AI",
+  "title": "Human Data Architect",
+  "title_zh": "人類資料架構師",
+  "location": "United States - Remote",
+  "category": "data",
+  "url": "https://jobs.ashbyhq.com/surge-ai/9c80ec29-43fd-4b11-9755-54ce037a0ed8",
+  "posted": "2026-07-13",
+  "salary": null,
+  "why_zh": "設計人類資料怎麼被收集、整理，再交給前沿模型訓練。要知道一筆好的示範資料長什麼樣，也要看得出上游的任務設計會怎麼改變模型的行為。",
+  "why_en": "Designs how human data is collected, structured and delivered to train frontier models. It asks for knowing what a good training example looks like and how task design upstream shapes model behavior downstream.",
+  "quote": "design the systems that govern how human data is collected, structured, and delivered",
+  "related_emerging": "data-annotator",
+  "domain": "surgehq.ai",
+  "status": "open",
+  "firstSeen": "2026-12-03",
+  "lastChecked": "2026-12-03",
+  "region": "us",
+  "logo": "/logos/surgehq.ai.png"
+ },
+ {
+  "id": "bfl-creative-technologist",
+  "company": "Black Forest Labs",
+  "company_zh": "Black Forest Labs",
+  "title": "Creative Technologist",
+  "title_zh": "創意技術專家",
+  "location": "Freiburg (Germany)",
+  "category": "creative",
+  "url": "https://jobs.ashbyhq.com/black-forest-labs/7f3983ee-a0a5-4729-a392-e8def4e64cb7",
+  "posted": "2026-11-26",
+  "salary": null,
+  "why_zh": "創辦團隊做出 Stable Diffusion 的實驗室，要一位每天用生成式影像做東西的人，搶先試還在開發的圖像與影片模型，做成作品和示範，讓客戶看到模型能做到哪裡。要有作品集，以及品牌、廣告或影視的實戰經驗。",
+  "why_en": "The lab whose founders pioneered Stable Diffusion wants someone who makes things with generative imagery every day to try image and video models still in development and turn them into original work and demos. A portfolio and brand, agency or film experience are required.",
+  "quote": "Our models need someone who knows them inside out",
+  "related_emerging": "ai-image-creator",
+  "domain": "bfl.ai",
+  "status": "open",
+  "firstSeen": "2026-12-03",
+  "lastChecked": "2026-12-03",
+  "region": "eu",
+  "logo": "/logos/bfl.ai.svg"
+ },
+ {
+  "id": "handshake-ai-red-teamer-cbrne",
+  "company": "Handshake",
+  "company_zh": "Handshake",
+  "title": "AI Red Teamer, CBRNE (Remote)",
+  "title_zh": "AI 紅隊測試員（化學、生物、放射、核與爆裂物）",
+  "location": "Remote (USA)",
+  "category": "human-loop",
+  "url": "https://jobs.ashbyhq.com/handshake/87c44874-6f3d-4814-8721-f214ea5eceed",
+  "posted": "2026-09-05",
+  "salary": "$65 – $158 per hour",
+  "why_zh": "原本做求職平台的公司轉做 AI 訓練資料，找化學、生物、放射、核或爆裂物其中一個領域的專家，設計逼真的情境，測模型會不會在危險問題上鬆口，讓實驗室在出事前修好。時薪制、遠端。",
+  "why_en": "A career platform turned AI data company hires experts in chemical, biological, radiological, nuclear or explosive threats to craft realistic scenarios that test whether models give way on dangerous questions, so labs can fix them first. Hourly and remote.",
+  "quote": "The goal is not to generate harmful content, but to find and document the places where models fail",
+  "related_emerging": "ai-red-teamer",
+  "domain": "joinhandshake.com",
+  "status": "open",
+  "firstSeen": "2026-12-03",
+  "lastChecked": "2026-12-03",
+  "region": "us",
+  "logo": "/logos/joinhandshake.com.svg"
  }
 ]
