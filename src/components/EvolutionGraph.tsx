@@ -2,7 +2,8 @@ import { useCallback, useEffect, useRef, useState } from 'react'
 import { EMERGING, JOBS, OCCUPATIONS, localePath, occName, type LocaleCode } from '../content'
 
 // 演化圖譜：每個舊職業頁與未來職業頁都有一張。欄位由左到右是時間方向，線是「可能長成」。
-// 虛線＝間接關係（同大類的親戚、同主題的未來職業），頁面上會寫明，不暗示沒有資料支持的直接連結。
+// 虛線＝間接關係（同主題的未來職業、同源的其他新職業），頁面上會寫明，不暗示沒有資料支持的直接連結。
+// 舊職業沒有收錄去向時只畫它自己，寫「還沒有資料」，不借同大類親戚的未來（藥師不會接到 AI 工程師）。
 // 曲線要量 DOM 位置，只在瀏覽器畫；預渲染的 HTML 先有完整的欄位與連結，內容一樣讀得到。
 export type GNode = { id: string; label: string; href?: string; kind: 'focus' | 'old' | 'emerging' | 'future' | 'kin' }
 export type GCol = { title: string; nodes: GNode[] }
@@ -64,10 +65,11 @@ const T = (l: LocaleCode) => ({
   from: l === 'en' ? 'Grows out of' : '從這些職業長出來',
   emerging: l === 'en' ? 'Already emerging' : '竄起職業',
   future: l === 'en' ? 'Might grow into' : '可能長成',
-  kin: l === 'en' ? 'Relatives in the same group' : '同大類的親戚',
   siblings: l === 'en' ? 'Siblings from the same roots' : '同源的其他未來職業',
   themeSiblings: l === 'en' ? 'Same theme' : '同主題的未來職業',
-  kinNote: l === 'en' ? 'No direct path has been recorded for this job yet. Dashed lines show relatives from the same occupational group and where they might go.' : '這份工作還沒有收錄直接的去向。虛線連到同一大類的職業，看它們可能走向哪裡。',
+  noData: l === 'en' ? 'No data yet' : '還沒有資料',
+  noDataNote: l === 'en' ? 'No path has been recorded for this job yet. If you know a new kind of work it is turning into, with a public source, ' : '這份工作還沒有收錄去向。如果你知道它正在變成什麼新工作，而且有公開的出處，',
+  noDataLink: l === 'en' ? 'tell us how to add it' : '看怎麼一起寫',
   themeNote: l === 'en' ? 'No source occupations recorded. Dashed lines show other future jobs on the same theme.' : '這個職業還沒有標記來源職業，虛線連到同主題的其他未來職業。',
 })
 
@@ -75,30 +77,21 @@ const T = (l: LocaleCode) => ({
 export function OccupationEvolution({ l, id }: { l: LocaleCode; id: string }) {
   const t = T(l)
   const o = OCCUPATIONS.find(x => x.id === id)!
-  const direct = o.growsInto.length + o.emergingInto.length > 0
-  const kin = direct ? [] : OCCUPATIONS.filter(x => x.group === o.group && x.id !== o.id && x.growsInto.length + x.emergingInto.length > 0).slice(0, 3)
-  const sources = [o, ...kin]
-  const emIds = [...new Set(sources.flatMap(s => s.emergingInto))].slice(0, 6)
-  const jobIds = [...new Set(sources.flatMap(s => s.growsInto))].slice(0, 8)
-  const em = emIds.map(eid => EMERGING.find(e => e.id === eid)!).filter(Boolean)
-  const fut = jobIds.map(s => JOBS.find(j => j.slug === s)!).filter(Boolean)
-  const cols: GCol[] = [
-    { title: kin.length ? `${t.today}・${t.kin}` : t.today, nodes: [{ id: `o:${o.id}`, label: occName(o, l), kind: 'focus' }, ...kin.map(k => ({ id: `o:${k.id}`, label: occName(k, l), href: localePath(l, `/atlas/${k.id}/`), kind: 'kin' as const }))] },
-  ]
+  const em = o.emergingInto.slice(0, 6).map(eid => EMERGING.find(e => e.id === eid)!).filter(Boolean)
+  const fut = o.growsInto.slice(0, 8).map(s => JOBS.find(j => j.slug === s)!).filter(Boolean)
+  const cols: GCol[] = [{ title: t.today, nodes: [{ id: `o:${o.id}`, label: occName(o, l), kind: 'focus' }] }]
   if (em.length) cols.push({ title: t.emerging, nodes: em.map(e => ({ id: `e:${e.id}`, label: l === 'en' ? e.en : e.zh, href: localePath(l, `/emerging/${e.id}/`), kind: 'emerging' })) })
   if (fut.length) cols.push({ title: t.future, nodes: fut.map(j => ({ id: `j:${j.slug}`, label: j.i18n[l].name, href: localePath(l, `/jobs/${j.slug}/`), kind: 'future' })) })
-  const edges: GEdge[] = []
-  for (const k of kin) edges.push({ from: `o:${o.id}`, to: `o:${k.id}`, dashed: true })
-  for (const s of sources) {
-    for (const e of s.emergingInto) if (emIds.includes(e)) edges.push({ from: `o:${s.id}`, to: `e:${e}`, dashed: s.id !== o.id })
-    for (const j of s.growsInto) if (jobIds.includes(j)) edges.push({ from: `o:${s.id}`, to: `j:${j}`, dashed: s.id !== o.id })
-  }
-  // 同一欄的親戚不畫左右連線，改用上下排列表示；圖只連到右邊各欄
-  const fwd = edges.filter(e => !(e.from.startsWith('o:') && e.to.startsWith('o:')))
+  const edges: GEdge[] = [...em.map(e => ({ from: `o:${o.id}`, to: `e:${e.id}` })), ...fut.map(j => ({ from: `o:${o.id}`, to: `j:${j.slug}` }))]
   return (
     <section className="evo-wrap" aria-label={t.title}>
       <h2 className="h-small">{t.title}</h2>
-      {cols.length > 1 ? <Graph cols={cols} edges={fwd} note={kin.length ? t.kinNote : undefined} /> : <p className="evo-note">{t.kinNote}</p>}
+      {cols.length > 1
+        ? <Graph cols={cols} edges={edges} />
+        : <>
+            <Graph cols={[...cols, { title: t.future, nodes: [{ id: 'none', label: t.noData, kind: 'kin' }] }]} edges={[{ from: `o:${o.id}`, to: 'none', dashed: true }]} />
+            <p className="evo-note">{t.noDataNote}<a href={localePath(l, '/for/people/')}>{t.noDataLink}</a>{l === 'en' ? '.' : '。'}</p>
+          </>}
     </section>
   )
 }
