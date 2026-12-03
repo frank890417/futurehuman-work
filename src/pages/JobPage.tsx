@@ -11,7 +11,7 @@ export function JobPage({ l, slug }: { l: LocaleCode; slug: string }) {
   return (
     <main className="job-page">
       <p className="crumbs"><a href={localePath(l, '/')}>{u.backHome}</a>　/　<a href={localePath(l, '/future/')}>{u.nav.future}</a></p>
-      <JobIllustration job={job} l={l} className="il-page" eager />
+      <JobIllustration job={job} l={l} className="il-page" />
       <h1>{t.name}{job.namePending && <span className="tbd">{u.namePending}</span>}</h1>
       <p className="job-summary">{t.summary}</p>
       {t.day && <><h2 className="h-small">{p.day}</h2><p>{t.day}</p></>}

@@ -45,7 +45,7 @@ futurehuman.work 是吳哲宇與 Jenny 的藝術嘗試，記錄 AI 時代人類�
     summary: 一兩句：它在做什麼。
     day: 這個人一天在做什麼。
     why: 為什麼這件事還需要人。
-  illustration: 插圖畫的是什麼，一句話。
+    illustration: 插圖畫的是什麼，一句話。
   en:
     name: Job title
     summary: ...

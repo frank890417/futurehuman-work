@@ -55,9 +55,9 @@
 
 ## 深淺模式與網站上的用法
 
-- `src/components/Illustration.tsx` 放兩張 `<img>`（淺、深），CSS 依 `data-theme` 隱藏另一張；被隱藏的那張是 `loading="lazy"`，瀏覽器不會下載。
+- `src/components/Illustration.tsx` 放兩張 `<img>`（淺、深），CSS 依 `data-theme` 隱藏另一張。兩張一律 `loading="lazy"`：被 `display:none` 藏起來的那張瀏覽器不會下載（設成 eager 兩張都會下載）。
 - `srcset` 給 400w 與 800w，卡片顯示約 200px、職業頁約 340px。
-- 用到的地方：職業卡（首頁、`/future/`）、職業頁、分享圖（`scripts/og-images.mjs`）、職業頁的結構化資料（`src/seo.ts` 的 `image`）、`/future-jobs.json`（`scripts/ai-layer.mjs`）。
+- 用到的地方：職業卡（首頁、`/future/`）、職業頁、分享圖（`scripts/og-images.mjs`）、職業頁的結構化資料（`src/seo.ts` 的 `image`）、`/ai/data/future-jobs.json`（`scripts/ai-layer.mjs`）。
 
 ## 驗收
 
@@ -90,7 +90,7 @@
 
 ## 揭露與授權
 
-- 插圖由 Google Gemini 生成，構想、prompt、挑選與後製是我們做的；網站的 `/future-jobs.json` 與這份規範都寫明。
+- 插圖由 Google Gemini 生成，構想、prompt、挑選與後製是我們做的；網站的 `/ai/data/future-jobs.json` 與這份規範都寫明。
 - 插圖**不在** `LICENSE-CONTENT.md`（CC BY 4.0）或 `LICENSE`（MIT）的涵蓋範圍內，等哲宇與 Jenny 決定。
 
 ## 演進

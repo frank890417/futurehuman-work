@@ -1,5 +1,6 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
-import { MAP, localePath, ui, type LocaleCode } from '../content'
+import { JOBS, MAP, localePath, ui, type LocaleCode } from '../content'
+import { JobIllustration } from './Illustration'
 import { track } from '../analytics'
 
 type Sel = { side: 'today' | 'future'; id: string } | null
@@ -123,6 +124,7 @@ export function EngineerMap({ l }: { l: LocaleCode }) {
         )}
         {selFuture && (
           <>
+            {(() => { const job = selFuture.jobSlug ? JOBS.find(j => j.slug === selFuture.jobSlug) : undefined; return job ? <JobIllustration job={job} l={l} className="il-detail" /> : null })()}
             <h3>{selFuture.jobSlug ? <a href={localePath(l, `/jobs/${selFuture.jobSlug}/`)}>{selFuture[l].name}</a> : selFuture[l].name}</h3>
             <p>{selFuture[l].note}</p>
             <p className="practice">{u.practice}：{selFuture[l].practice}</p>
