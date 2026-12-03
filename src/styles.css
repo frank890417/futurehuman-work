@@ -36,6 +36,8 @@
   --lv-medium: #8ea6d2; --lv-medium-text: #0e1312;
   --lv-high: #bccdf2; --lv-high-text: #0e1312;
   --lv-none: #2a3330;
+  /* 職業插圖（visual/illustration/tokens.json）：蠟筆四色＋墨色塊 */
+  --il-red: #ff6f52; --il-blue: #7f9bff; --il-yellow: #ffcd45; --il-green: #5cc8a6; --il-solid: #34403c;
 }
 
 [data-theme="light"] {
@@ -64,6 +66,7 @@
   --lv-medium: #50689c; --lv-medium-text: #ffffff;
   --lv-high: #2c416f; --lv-high-text: #ffffff;
   --lv-none: #dde3e0;
+  --il-red: #e2452c; --il-blue: #2d4fd0; --il-yellow: #f2b41c; --il-green: #1f9a72; --il-solid: #1d1b18;
 }
 
 * { box-sizing: border-box; }
@@ -287,6 +290,16 @@ a { color: inherit; text-decoration-color: var(--accent); text-underline-offset:
 .map-detail ul { list-style: none; margin: 8px 0 0; padding: 0; display: grid; gap: 14px; }
 .map-detail li { display: grid; gap: 2px; font-size: 16px; line-height: 1.7; }
 .map-detail .practice { font-family: var(--sans); font-size: 14px; color: var(--muted); }
+
+/* 職業插圖：一個人＋他的東西（visual/illustration/SPEC.md）。紙色＝所在底色，用來遮住後面的線 */
+.il { display: block; color: var(--ink); --il-paper: var(--paper); }
+.job.has-il { display: flex; flex-direction: column; }
+.job.has-il > * { align-self: stretch; }
+.il-card { order: -1; width: 100%; height: 200px; margin: -8px 0 8px; }
+.il-page { float: right; width: clamp(220px, 30vw, 340px); height: auto; aspect-ratio: 1; margin: -16px 0 16px 32px; }
+@media (max-width: 700px) {
+  .il-page { float: none; width: 240px; margin: 0 auto 8px; }
+}
 
 /* 職業單頁 */
 .job-page { max-width: 64em; margin: 0 auto; padding: 72px clamp(24px, 5vw, 64px) 40px; min-height: 60vh; }

@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<title>職業插圖預覽</title>
+<!-- 用法：在 repo 根目錄起一個靜態伺服器，開 /visual/illustration/preview.html?jobs=a,b,c
+     沒給 jobs 就讀 /visual/illustration/index.json（build.mjs 會寫）。深淺兩個模式、大小兩種尺寸並排。 -->
+<style>
+  :root { font-family: "PingFang TC", system-ui, sans-serif; }
+  body { margin: 0; }
+  .mode { padding: 28px 32px 36px; }
+  .mode h2 { font-size: 14px; letter-spacing: .12em; margin: 0 0 18px; font-weight: 500; opacity: .7; }
+  .row { display: flex; flex-wrap: wrap; gap: 28px 36px; align-items: flex-end; }
+  figure { margin: 0; text-align: center; }
+  figcaption { font-size: 13px; margin-top: 6px; opacity: .75; }
+  svg.il { display: block; }
+  .big svg.il { width: 300px; height: 300px; }
+  .small svg.il { width: 150px; height: 150px; }
+  .light { --paper: #eff3f1; --ink: #13201d; background: var(--paper); color: var(--ink);
+    --il-red: #e2452c; --il-blue: #2d4fd0; --il-yellow: #f2b41c; --il-green: #1f9a72; }
+  .dark { --paper: #0e1312; --ink: #e3ebe7; background: var(--paper); color: var(--ink);
+    --il-red: #ff6f52; --il-blue: #7f9bff; --il-yellow: #ffcd45; --il-green: #5cc8a6; --il-solid: #34403c; }
+  .il { --il-paper: var(--paper); }
+</style>
+</head>
+<body>
+<script type="module">
+  const q = new URLSearchParams(location.search)
+  const jobs = q.get('jobs') ? q.get('jobs').split(',') : await (await fetch('index.json')).json()
+  const v = q.get('v') || Date.now()
+  const fig = (slug, size) => `<figure class="${size}"><svg class="il" viewBox="0 0 400 400" role="img" aria-label="${slug}"><use href="/public/illustrations/jobs/${slug}.svg?v=${v}#art"/></svg><figcaption>${slug}</figcaption></figure>`
+  for (const mode of (q.get('modes') || 'light,dark').split(',')) {
+    const sec = document.createElement('section')
+    sec.className = `mode ${mode}`
+    sec.innerHTML = `<h2>${mode === 'light' ? '淺色模式' : '深色模式（網站預設）'}</h2>`
+      + `<div class="row">${jobs.map(s => fig(s, 'big')).join('')}</div>`
+      + (q.has('small') ? `<div class="row" style="margin-top:24px">${jobs.map(s => fig(s, 'small')).join('')}</div>` : '')
+    document.body.append(sec)
+  }
+</script>
+</body>
+</html>

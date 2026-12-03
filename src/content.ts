@@ -7,7 +7,9 @@ export interface Locale { code: LocaleCode; htmlLang: string; hreflang: string; 
 export interface Job {
   slug: string; order: number; kind: 'conversation' | 'draft'; theme: string | null; proposer: string | null; credit: string | null; added: string
   source: string | null; namePending: boolean; growsFrom: string[]
-  i18n: Record<LocaleCode, { name: string; summary: string; day?: string; why?: string }>
+  /** 插圖網址（帶內容雜湊），還沒有插圖就是 null */
+  illustration: string | null
+  i18n: Record<LocaleCode, { name: string; summary: string; day?: string; why?: string; illustration?: string }>
 }
 export type PageName = 'home' | 'job' | 'future' | 'atlas' | 'occupation' | 'emerging' | 'report' | 'openings' | 'emergingJob' | 'tree' | 'guide'
 export interface Route { path: string; locale: LocaleCode; page: PageName; slug?: string; alternates: Record<string, string> }

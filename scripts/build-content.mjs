@@ -3,6 +3,7 @@
 // 也被 vite.config.ts 的外掛呼叫：開發中改 content/ 存檔就會自動重建。
 import fs from 'node:fs'
 import path from 'node:path'
+import { createHash } from 'node:crypto'
 import matter from 'gray-matter'
 import { marked } from 'marked'
 
@@ -51,7 +52,14 @@ export function buildContent() {
     if (data.proposer && !ui.people[data.proposer]) fail(`${f} 的 proposer「${data.proposer}」不在 ui.json 的 people`)
     if (!ui[LOCALES[0].code].futureThemes[data.theme]) fail(`${f} 的 theme「${data.theme}」不在 ui.json 的 futureThemes，未來職業頁靠它分類`)
     const added = data.added instanceof Date ? data.added.toISOString().slice(0, 10) : String(data.added || '')
-    return { slug, order: data.order ?? 999, kind: data.kind || 'conversation', theme: data.theme || null, proposer: data.proposer || null, credit: data.credit || null, added, source: data.source || null, namePending: !!data.namePending, growsFrom: data.growsFrom || [], i18n: Object.fromEntries(LOCALES.map(l => [l.code, data[l.code]])) }
+    // 職業插圖：public/illustrations/jobs/<代號>.svg（規範 visual/illustration/SPEC.md）。網址帶內容雜湊，改圖就換網址
+    const svg = path.join(ROOT, 'public', 'illustrations', 'jobs', `${slug}.svg`)
+    let illustration = null
+    if (fs.existsSync(svg)) {
+      for (const l of LOCALES) if (!data[l.code]?.illustration) fail(`${f} 有插圖，但 ${l.code} 缺 illustration（插圖畫的是什麼，一句話，給讀螢幕的人）`)
+      illustration = `/illustrations/jobs/${slug}.svg?v=${createHash('sha1').update(fs.readFileSync(svg)).digest('hex').slice(0, 8)}`
+    }
+    return { slug, order: data.order ?? 999, kind: data.kind || 'conversation', theme: data.theme || null, proposer: data.proposer || null, credit: data.credit || null, added, source: data.source || null, namePending: !!data.namePending, illustration, growsFrom: data.growsFrom || [], i18n: Object.fromEntries(LOCALES.map(l => [l.code, data[l.code]])) }
   }).sort((a, b) => a.order - b.order || a.slug.localeCompare(b.slug))
 
   // 百種職業、正在出現的職業、報告（檔案還沒有就是空的，網站照樣建得起來）
