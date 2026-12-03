@@ -53,8 +53,9 @@ const data = {
     items: EM.map(e => ({ ...e, page: { en: pageUrl(`/emerging/${e.id}/`, 'en'), zh: pageUrl(`/emerging/${e.id}/`, 'zh') } })) },
   'openings.json': { about: 'Real job postings linked to the employers\' own pages. A script re-checks every link weekly; check lastChecked and apply on the employer\'s page. Logos are trademarks used only to identify the company.', license: 'CC BY 4.0 for our text (why_*); postings belong to the employers',
     items: OP.map(o => ({ id: o.id, status: o.status, company: o.company, company_zh: o.company_zh, title: o.title, title_zh: o.title_zh, location: o.location, region: o.region ?? null, category: o.category, url: o.url, salary: o.salary ?? null, posted: o.posted ?? null, firstSeen: o.firstSeen, lastChecked: o.lastChecked, closedOn: o.closedOn ?? null, related_emerging: o.related_emerging ?? null, why_en: o.why_en, why_zh: o.why_zh })) },
-  'future-jobs.json': { about: 'Speculative future jobs. They do not exist yet. kind=conversation came from Che-Yu Wu and Jenny\'s conversation; kind=draft was drafted with AI help.', license: 'CC BY 4.0',
-    items: JB.map(j => ({ slug: j.slug, kind: j.kind, theme: j.theme ?? null, growsFrom: j.growsFrom, credit: j.credit ?? null, en: j.i18n.en, zh: j.i18n['zh-TW'], page: { en: pageUrl(`/jobs/${j.slug}/`, 'en'), zh: pageUrl(`/jobs/${j.slug}/`, 'zh') } })) },
+  'future-jobs.json': { about: 'Speculative future jobs. They do not exist yet. kind=conversation came from Che-Yu Wu and Jenny\'s conversation; kind=draft was drafted with AI help. Each job has an illustration (transparent WebP, light and dark versions) generated with Google Gemini from a written prompt; the illustrations are not covered by the CC BY 4.0 licence.', license: 'CC BY 4.0',
+    items: JB.map(j => ({ slug: j.slug, kind: j.kind, theme: j.theme ?? null, growsFrom: j.growsFrom, credit: j.credit ?? null, en: j.i18n.en, zh: j.i18n['zh-TW'], page: { en: pageUrl(`/jobs/${j.slug}/`, 'en'), zh: pageUrl(`/jobs/${j.slug}/`, 'zh') },
+      illustration: j.illustration ? { light: SITE + j.illustration.light, dark: SITE + j.illustration.dark } : null })) },
 }
 fs.mkdirSync(path.join(DIST, 'ai', 'data'), { recursive: true })
 for (const [f, v] of Object.entries(data)) fs.writeFileSync(path.join(DIST, 'ai', 'data', f), JSON.stringify({ site: SITE, ...v, count: v.items.length }, null, 1) + '\n')

@@ -94,6 +94,7 @@ function jsonLd(route: Route, l: LocaleCode, title: string, description: string)
     page['@type'] = ['WebPage', 'CreativeWork']
     page.author = job.kind === 'conversation' ? [CHEYU, JENNY] : undefined
     page.genre = l === 'en' ? 'Speculative future job' : '推想的未來職業'
+    if (job.illustration) page.image = { '@type': 'ImageObject', url: SITE_URL + job.illustration.light, width: 800, height: 800, caption: job.i18n[l].illustration }
     page.breadcrumb = { '@id': `${url}#breadcrumb` }
     graph.push(crumbs([home, list('future', '/future/'), { name, path: route.path }]))
   } else if (route.page === 'occupation') {

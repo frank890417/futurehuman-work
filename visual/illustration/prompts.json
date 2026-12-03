@@ -1,0 +1,249 @@
+{
+  "version": 1,
+  "model": "Gemini 網頁版（gemini.google.com）的生圖，2048×2048 JPEG",
+  "how": "同一個對話接續生成：先送 first，之後每個職業送 next（填入 person／action／colors），讓整個系列沿用同一套筆刷、蠟筆、配色與留白。",
+  "first": "Generate an image, square 1:1: a bold, expressive editorial illustration. One adult walking in side view, hugging a big hen in both arms. The person is drawn with a few thick, fast, confident black ink brush strokes, almost one continuous gesture line, with energy and rhythm; no facial features. The hen is one huge loose warm-yellow crayon shape that overflows the brush lines, with a small vermilion comb; one cobalt blue crayon block for the coat. Only black, cobalt blue, warm yellow and vermilion. Pure white background, lots of white space, no text, no ground, no shadow, no gradients. Artistic and confident, not cute, not childish.",
+  "next": "One more NEW image in exactly the same series style as the previous ones (same thick black ink brush strokes, same loose crayon color blocks that overflow the lines, same palette, pure white background, generous white margin on all sides, same scale). Square 1:1, nothing touches the edges. New subject: {person}, {action}. No facial features. {colors} Only black, cobalt blue, warm yellow, vermilion and deep green. No text, no letters, no numbers, no logos, no ground, no shadow, no gradients.",
+  "jobs": {
+    "animal-seat-delegate": {
+      "done": "2026-12-03",
+      "prompt": "first"
+    },
+    "machine-apology-officer": {
+      "done": "2026-12-03",
+      "prompt": "Great. Now generate a NEW image in exactly the same style, palette, brush and crayon technique, white background and scale as the previous one, so the two look like one series. Square 1:1, generous white margin on all sides, nothing touches the edges. New subject: one adult bowing deeply from the waist in side view, holding out a big gift box with both hands. The person in thick black ink brush strokes, no facial features, coat as one cobalt blue crayon block. The gift box is big (as big as the upper body), a vermilion crayon block, tied with a warm yellow crayon ribbon and bow. Only black, cobalt blue, warm yellow and vermilion. No text, no ground, no shadow, no gradients."
+    },
+    "idea-miner": {
+      "done": "2026-12-03",
+      "prompt": "Lovely. One more NEW image in exactly the same series style (same brush, crayon, palette, white background, margins and scale). New subject: one adult walking in side view with a big pickaxe resting on one shoulder and carrying a pail full of glowing stones in the other hand. The person in thick black ink brush strokes, no facial features, a short work jacket as one vermilion crayon block, wide cobalt blue crayon trousers. The pickaxe head is a bold black brush shape. The pail is big, and the stones inside glow in warm yellow crayon with a few short yellow rays. Only black, cobalt blue, warm yellow and vermilion. No text, no ground, no shadow, no gradients."
+    },
+    "algorithm-ombudsperson": {
+      "person": "a woman with her hair in a low bun, walking in side view",
+      "action": "carrying under one arm a big box with one huge round pause button on top (the button shows two vertical bars as simple shapes)",
+      "colors": "Her coat is one deep green crayon block. The box is warm yellow crayon, the round button is vermilion.",
+      "done": "2026-12-03"
+    },
+    "decision-interpreter": {
+      "person": "a man with short curly hair, standing in side view",
+      "action": "holding up with both hands a very long paper printout that unrolls all the way down and curls on itself; the printout has rows of grey scribble lines (not letters) and one row is circled in vermilion crayon",
+      "colors": "His coat is one cobalt blue crayon block. The circled row is highlighted in warm yellow crayon.",
+      "done": "2026-12-03"
+    },
+    "field-ai-auditor": {
+      "person": "a young woman with a ponytail, walking in side view",
+      "action": "carrying a tall tripod over one shoulder, with a small sensor box with one round lens mounted on top of it",
+      "colors": "Her jacket is one warm yellow crayon block. The sensor box is deep green crayon, the tripod legs are black brush lines.",
+      "done": "2026-12-03"
+    },
+    "in-person-witness": {
+      "person": "an older woman with a short grey bob, standing in side view",
+      "action": "holding a big traditional seal stamp in both hands, its face wet with vermilion ink, with one square vermilion seal mark floating beside it (no characters inside the mark)",
+      "colors": "Her coat is one cobalt blue crayon block. The stamp handle is warm yellow crayon.",
+      "done": "2026-12-03"
+    },
+    "likeness-licensing-agent": {
+      "person": "a man with slicked-back hair, walking in side view",
+      "action": "holding up on a stick, in front of his chest, a large blank face mask that has only two eye holes",
+      "colors": "His coat is one vermilion crayon block. The mask is cobalt blue crayon.",
+      "done": "2026-12-03"
+    },
+    "provenance-examiner": {
+      "person": "a woman with long straight hair, standing in side view",
+      "action": "holding a giant magnifying glass up to a big photograph she holds in her other hand; the photograph shows only simple mountain and sun shapes",
+      "colors": "Her coat is one deep green crayon block. The photograph is cobalt blue and warm yellow crayon, the magnifying glass handle is black.",
+      "done": "2026-12-03"
+    },
+    "attention-coach": {
+      "person": "a young man in a cap, walking in side view",
+      "action": "hugging a big hourglass in both arms, its sand flowing",
+      "colors": "His coat is one cobalt blue crayon block. The sand is warm yellow crayon, the hourglass frame is black brush lines.",
+      "done": "2026-12-03"
+    },
+    "care-robot-coordinator": {
+      "person": "an older bald man, walking slowly in side view",
+      "action": "walking beside a small round robot on wheels, one hand resting gently on the robot's head; the robot carries a pill organizer box on its back",
+      "colors": "His coat is one vermilion crayon block. The robot is deep green crayon, the pill box is warm yellow crayon.",
+      "done": "2026-12-03"
+    },
+    "career-transition-navigator": {
+      "person": "a woman with short hair, walking in side view",
+      "action": "carrying over one shoulder a tall signpost with two arrow-shaped signs pointing in different directions (the signs are blank)",
+      "colors": "Her coat is one warm yellow crayon block. One sign is cobalt blue crayon and the other is vermilion crayon.",
+      "done": "2026-12-03"
+    },
+    "digital-legacy-steward": {
+      "person": "an older man with grey hair, standing in side view",
+      "action": "holding up a huge iron ring with many big old keys hanging from it",
+      "colors": "His coat is one deep green crayon block. The keys are warm yellow crayon.",
+      "done": "2026-12-03"
+    },
+    "loneliness-prescriber": {
+      "person": "a woman with her hair in a bun, standing in side view",
+      "action": "holding a tin-can telephone to her ear, its string running out of the picture",
+      "colors": "Her coat is one cobalt blue crayon block. The tin can is vermilion crayon.",
+      "done": "2026-12-03"
+    },
+    "room-tuner": {
+      "person": "a man with longer hair tied back, standing in side view",
+      "action": "holding a giant tuning fork as tall as himself, with a few short sound-wave strokes around its tines",
+      "colors": "His coat is one warm yellow crayon block. The tuning fork is cobalt blue crayon.",
+      "done": "2026-12-03"
+    },
+    "adaptive-soundscape-composer": {
+      "person": "a woman with headphones around her neck, walking in side view",
+      "action": "holding a long boom pole above her head with a big fluffy microphone windscreen at its end",
+      "colors": "Her coat is one vermilion crayon block. The fluffy windscreen is deep green crayon.",
+      "done": "2026-12-03"
+    },
+    "certified-handmade-maker": {
+      "person": "a man with short hair, walking in side view",
+      "action": "carrying a handmade wooden chair upside down on top of his head, both hands holding its legs",
+      "colors": "His coat is one cobalt blue crayon block. The chair is warm yellow crayon.",
+      "done": "2026-12-03"
+    },
+    "cross-field-connector": {
+      "person": "a woman with a bob haircut, standing in side view",
+      "action": "holding two giant jigsaw puzzle pieces, one in each hand, about to fit them together",
+      "colors": "Her clothes are left uncolored (just black brush lines). One puzzle piece is cobalt blue crayon and the other is vermilion crayon.",
+      "done": "2026-12-03"
+    },
+    "flaw-keeper": {
+      "person": "a young man with messy hair, walking in side view",
+      "action": "hugging a big vinyl record that has a small piece chipped off its edge",
+      "colors": "His coat is one warm yellow crayon block. The record is black brush with a vermilion crayon center label.",
+      "done": "2026-12-03"
+    },
+    "generative-world-director": {
+      "person": "a woman with long hair, walking carefully in side view",
+      "action": "carrying in both hands a big glass dome with a tiny world inside it: a small hill, one tree and a tiny house",
+      "colors": "Her coat is one vermilion crayon block. The tiny world is deep green and warm yellow crayon, the glass dome is a thin black outline.",
+      "done": "2026-12-03"
+    },
+    "human-touch-editor": {
+      "person": "an older woman with her hair in a bun, walking in side view",
+      "action": "carrying on one shoulder a giant pencil as long as her arm",
+      "colors": "Her coat is one cobalt blue crayon block. The pencil is vermilion crayon with a black tip.",
+      "done": "2026-12-03"
+    },
+    "live-presence-designer": {
+      "person": "a man with short hair, walking in side view",
+      "action": "carrying a big stage spotlight on one shoulder, its beam falling in a wide cone to the floor in front of him",
+      "colors": "His coat is one deep green crayon block. The spotlight is black brush, the beam of light is warm yellow crayon.",
+      "done": "2026-12-03"
+    },
+    "ai-hardware-implanter": {
+      "person": "a young woman with a ponytail, standing in side view",
+      "action": "with a big coil of electric cable over one shoulder, one end of the cable connected to a small motor she holds up in her hand",
+      "colors": "Her jacket is one warm yellow crayon block. The cable is vermilion crayon, the motor is black.",
+      "done": "2026-12-03"
+    },
+    "circular-materials-detective": {
+      "person": "a man in a cap, walking in side view",
+      "action": "carrying in both arms a big open crate full of old circuit boards and batteries",
+      "colors": "His coat is one vermilion crayon block. The circuit boards are deep green crayon, the batteries warm yellow crayon.",
+      "done": "2026-12-03"
+    },
+    "community-energy-steward": {
+      "person": "a woman with short hair, walking in side view",
+      "action": "carrying a large solar panel strapped on her back like a backpack",
+      "colors": "Her coat is one warm yellow crayon block. The solar panel is a cobalt blue crayon grid.",
+      "done": "2026-12-03"
+    },
+    "remote-skills-proxy": {
+      "person": "a man, standing in side view",
+      "action": "wearing a VR headset, holding a remote controller with a tall antenna in both hands",
+      "colors": "His coat is one deep green crayon block. The remote controller is vermilion crayon, the headset is black.",
+      "done": "2026-12-03"
+    },
+    "robot-fleet-mechanic": {
+      "person": "a woman with a ponytail in work overalls, walking in side view",
+      "action": "carrying a big robot wheel on one shoulder, with a wrench sticking out of her back pocket",
+      "colors": "Her overalls are one warm yellow crayon block. The wheel is black with a cobalt blue crayon hub.",
+      "done": "2026-12-03"
+    },
+    "urban-sensor-gardener": {
+      "person": "an older man in a sun hat, walking in side view",
+      "action": "carrying long-handled pruning shears on one shoulder, with a cut branch of leaves hanging from them",
+      "colors": "His coat is one cobalt blue crayon block. The leaves are deep green crayon.",
+      "done": "2026-12-03"
+    },
+    "curiosity-coach": {
+      "person": "a woman with curly hair, standing in side view",
+      "action": "shining a flashlight into a glass of water held in her other hand; the water glows",
+      "colors": "Her coat is one vermilion crayon block. The water glows cobalt blue crayon, the flashlight beam is warm yellow crayon.",
+      "done": "2026-12-03"
+    },
+    "growth-blueprint-teacher": {
+      "person": "a man, walking in side view",
+      "action": "carrying under one arm a big rolled-up blueprint, one corner unrolled to show white grid lines",
+      "colors": "His coat is one warm yellow crayon block. The blueprint is cobalt blue crayon.",
+      "done": "2026-12-03"
+    },
+    "hands-on-lab-host": {
+      "person": "a woman with her hair in a bun, walking in side view",
+      "action": "carrying a big toolbox by its handle",
+      "colors": "Her coat is one deep green crayon block. The toolbox is vermilion crayon.",
+      "done": "2026-12-03"
+    },
+    "language-steward": {
+      "person": "an older woman with grey hair, standing in side view",
+      "action": "holding up a small handheld chalkboard with a few loose white chalk strokes on it that are not letters",
+      "colors": "Her coat is one warm yellow crayon block. The chalkboard is deep green crayon.",
+      "done": "2026-12-03"
+    },
+    "robot-class-leader": {
+      "person": "a young man, walking in side view",
+      "action": "walking in front, followed by three small robots in a row",
+      "colors": "His coat is one cobalt blue crayon block. The three robots are warm yellow crayon.",
+      "done": "2026-12-03"
+    },
+    "tacit-knowledge-recorder": {
+      "person": "a woman with long hair, standing in side view",
+      "action": "hugging a large jointed wooden hand model, like an artist's drawing mannequin hand",
+      "colors": "Her coat is one vermilion crayon block. The wooden hand is warm yellow crayon.",
+      "done": "2026-12-03"
+    },
+    "tech-bd": {
+      "person": "a man in a suit jacket, walking briskly in side view",
+      "action": "carrying a briefcase with a plug and cable trailing out of it",
+      "colors": "His clothes are left uncolored (just black brush lines). The briefcase is cobalt blue crayon, the plug is vermilion crayon.",
+      "done": "2026-12-03"
+    },
+    "work-redesigner": {
+      "person": "a woman with a bob haircut, walking in side view",
+      "action": "hugging a tall stack of building blocks re-stacked in a new pattern",
+      "colors": "Her coat is one cobalt blue crayon block. The blocks are vermilion and warm yellow crayon.",
+      "done": "2026-12-03"
+    },
+    "civic-jury-member": {
+      "person": "an older man, standing in side view",
+      "action": "dropping a ballot paper into the slot of a ballot box he holds at his chest",
+      "colors": "His coat is one deep green crayon block. The ballot box is cobalt blue crayon, the ballot paper is white.",
+      "done": "2026-12-03"
+    },
+    "future-jobs-scout": {
+      "person": "a young woman with short hair, standing in side view",
+      "action": "looking far into the distance through a long telescope held to one eye",
+      "colors": "Her coat is one vermilion crayon block. The telescope is deep green crayon.",
+      "done": "2026-12-03"
+    },
+    "meaningful-work-designer": {
+      "person": "a man, walking in side view",
+      "action": "holding the string of a kite flying high above him",
+      "colors": "His coat is one warm yellow crayon block. The kite is vermilion crayon.",
+      "done": "2026-12-03"
+    },
+    "neighbourhood-weaver": {
+      "person": "an older woman, walking in side view",
+      "action": "carrying a huge ball of yarn, the yarn trailing behind her across the picture",
+      "colors": "Her coat is one cobalt blue crayon block. The yarn is vermilion crayon.",
+      "done": "2026-12-03"
+    },
+    "ritual-designer": {
+      "person": "a young man with his hair tied up, walking in side view",
+      "action": "hugging a big roll of posters, a few loose sheets slipping out",
+      "colors": "His coat is one vermilion crayon block. The posters are warm yellow crayon.",
+      "done": "2026-12-03"
+    }
+  }
+}

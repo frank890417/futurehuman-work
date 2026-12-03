@@ -45,18 +45,23 @@ futurehuman.work 是吳哲宇與 Jenny 的藝術嘗試，記錄 AI 時代人類�
     summary: 一兩句：它在做什麼。
     day: 這個人一天在做什麼。
     why: 為什麼這件事還需要人。
+  illustration: 插圖畫的是什麼，一句話。
   en:
     name: Job title
     summary: ...
     day: ...
     why: ...
+    illustration: What the illustration shows, in one sentence.
+  illustrationPending: true      # 還沒有插圖時加這行；維護者補上插圖後拿掉
   ---
   ```
+
+- **每個未來職業都要有一張插圖**：一個人帶著一件說出這份工作的東西。規範與做法在 `visual/illustration/SPEC.md`。投稿時不用自己畫：先標 `illustrationPending: true`、`illustration` 兩行可以先不寫，維護者會補上插圖與替代文字。沒有插圖又沒標 `illustrationPending` 的職業，`npm run build` 會失敗。
 
 - **正在出現的職業**：在 `content/emerging.json` 加一筆，`evidence` 至少一個出處。
 - **更正**：直接改對應的檔案，在 Pull Request 說明裡附上依據。
 
-送出前在本機跑一次 `npm run build`。它會檢查兩種語言都有、連結的職業 id 存在、每一頁的格式都對。綠了再送。Pull Request 會自動跑同樣的檢查，合併到 `main` 之後兩分鐘內上線。
+送出前在本機跑一次 `npm run build`。它會檢查兩種語言都有、連結的職業 id 存在、每個職業有插圖（或標了 `illustrationPending`）、每一頁的格式都對。綠了再送。Pull Request 會自動跑同樣的檢查，合併到 `main` 之後兩分鐘內上線。
 
 ## 授權
 
@@ -90,7 +95,9 @@ If you cannot open an issue (the repository is private for now) or would rather 
 
 Che-Yu or Jenny will review, may edit, and will credit you on the job's page (a nickname or no name is fine).
 
-Run `npm run build` before sending a pull request. It checks both languages, linked ids and every page's markup, and the same checks run automatically on your PR. Merged changes go live within two minutes.
+Every future job gets an illustration: one person carrying one thing that says what the job is (spec: `visual/illustration/SPEC.md`). You don't need to draw it. Add `illustrationPending: true` to your file and the maintainers will add the illustration and its alt text; a job with neither fails the build.
+
+Run `npm run build` before sending a pull request. It checks both languages, linked ids, that every job has an illustration (or is marked pending) and every page's markup, and the same checks run automatically on your PR. Merged changes go live within two minutes.
 
 ### License
 

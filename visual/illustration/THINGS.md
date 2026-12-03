@@ -2,7 +2,8 @@
 
 > 每個職業一個人、一件東西。東西從那個職業自己的內容挑（優先 `day`，其次 `summary`，最後才是職稱的字面），縮圖時要彼此分得出來。
 > 「依據」欄寫出處；只有職稱或沒有 `day` 的，標「職稱」或「隱喻」，代表是我們的解讀，不是內容裡寫的。
-> 顏色是預設，量產時可以為了整頁的平衡互換。✅＝樣張 r1 已畫。
+> 「顏色」欄是規劃時的預設；實際每一張的外套與東西用什麼色，以 [`prompts.json`](prompts.json) 的 `colors` 為準（量產時為了整頁的平衡重新分配過）。
+> 2026-12-03：41 張全部完成（v1 筆刷手勢，Gemini 生圖）。
 
 盤點（2026-12-03，`origin/main` 9da55aa）：未來職業 `content/jobs/` **41**（網站 `/future/` 列出的就是這 41 個，本次範圍）；正在出現的職業 `content/emerging.json` 37（`/emerging/`，本次不做）；百種職業 `content/atlas/occupations.json` 100（`/atlas/`，本次不做）。
 
@@ -13,9 +14,9 @@
 | 3 | field-ai-auditor | AI 現場稽核員 | trust | 肩上扛著三腳架，架頂是一個測試用的感測盒 | day：在長照中心觀察跌倒偵測系統一整天 | 綠 |
 | 4 | in-person-witness | 在場證人 | trust | 一顆大印章，印面沾著印泥 | day：晚上在見證紀錄上簽名（台灣的見證用印） | 紅 |
 | 5 | likeness-licensing-agent | 聲音與肖像授權經紀人 | trust | 手上舉著一張臉的面具 | summary：管理聲音、臉和風格被 AI 使用的授權 | 藍 |
-| 6 | machine-apology-officer ✅ | 機器道歉員 | trust | 鞠躬，捧著一盒禮盒 | day：到阿嬤家客廳聽她講兩個小時 | 紅＋黃 |
+| 6 | machine-apology-officer | 機器道歉員 | trust | 鞠躬，捧著一盒禮盒 | day：到阿嬤家客廳聽她講兩個小時 | 紅＋黃 |
 | 7 | provenance-examiner | 真實性鑑定師 | trust | 一支大放大鏡，對著一張照片 | day：確認一段災區影片的拍攝地點與時間 | 藍 |
-| 8 | animal-seat-delegate ✅ | 動物席代表 | care | 抱著一隻母雞 | day：在自動化蛋雞場住滿一週 | 黃＋紅 |
+| 8 | animal-seat-delegate | 動物席代表 | care | 抱著一隻母雞 | day：在自動化蛋雞場住滿一週 | 黃＋紅 |
 | 9 | attention-coach | 注意力教練 | care | 一個大沙漏 | day：放學後一小時不碰手機的練習 | 黃 |
 | 10 | care-robot-coordinator | 照護機器人協調員 | care | 身邊跟著一台載著藥盒的圓形小機器人，人的手空著往前扶 | summary：讓照護者把時間留給說話、觸摸和陪伴 | 綠 |
 | 11 | career-transition-navigator | 轉職領航員 | care | 扛著一支路標，兩塊箭頭指向不同方向 | summary：找到下一條路 | 藍 |
@@ -28,7 +29,7 @@
 | 18 | flaw-keeper | 瑕疵保留師 | culture | 抱著一張缺了一角的黑膠唱片 | day：留下第三首副歌破掉的高音 | 紅 |
 | 19 | generative-world-director | 生成世界導演 | culture | 捧著一個玻璃罩，裡面有一座小小的世界 | summary：為會自己長大的 AI 世界定下規則 | 綠 |
 | 20 | human-touch-editor | 人味編輯 | culture | 肩上扛著一支跟手臂一樣長的紅鉛筆 | day：把 AI 寫的品牌故事退回三次、用老闆的原話重寫 | 紅 |
-| 21 | idea-miner ✅ | 點子挖礦師 | culture | 肩扛十字鎬，手提一桶發亮的石頭 | 職稱（沒有 day） | 黃＋藍 |
+| 21 | idea-miner | 點子挖礦師 | culture | 肩扛十字鎬，手提一桶發亮的石頭 | 職稱（沒有 day） | 黃＋藍 |
 | 22 | live-presence-designer | 在場體驗設計師 | culture | 扛著一盞舞台聚光燈，光落在地上 | day：決定燈要在哪一刻全暗 | 黃 |
 | 23 | ai-hardware-implanter | AI 硬體植入師 | physical | 肩上一捲電線，一頭接著一顆小馬達 | summary＋圖譜：電子、感測器與馬達，接上程式（沒有 day） | 紅 |
 | 24 | circular-materials-detective | 循環材料偵探 | physical | 搬一箱拆下來的電路板與電池 | day：清點一批要汰換的 GPU | 綠 |

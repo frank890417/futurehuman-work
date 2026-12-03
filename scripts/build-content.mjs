@@ -52,12 +52,21 @@ export function buildContent() {
     if (data.proposer && !ui.people[data.proposer]) fail(`${f} 的 proposer「${data.proposer}」不在 ui.json 的 people`)
     if (!ui[LOCALES[0].code].futureThemes[data.theme]) fail(`${f} 的 theme「${data.theme}」不在 ui.json 的 futureThemes，未來職業頁靠它分類`)
     const added = data.added instanceof Date ? data.added.toISOString().slice(0, 10) : String(data.added || '')
-    // 職業插圖：public/illustrations/jobs/<代號>.svg（規範 visual/illustration/SPEC.md）。網址帶內容雜湊，改圖就換網址
-    const svg = path.join(ROOT, 'public', 'illustrations', 'jobs', `${slug}.svg`)
+    // 職業插圖：每個未來職業都要有（規範 visual/illustration/SPEC.md）。
+    // public/illustrations/jobs/<代號>.{light,dark}.webp（800 寬）與 .{light,dark}.400.webp；網址帶內容雜湊，改圖就換網址。
+    // 還沒畫好的新職業標 illustrationPending: true 才放行（外部投稿常見，收錄後由我們補圖）。
+    const IL = path.join(ROOT, 'public', 'illustrations', 'jobs')
+    const files = ['light', 'dark', 'light.400', 'dark.400'].map(v => [v, path.join(IL, `${slug}.${v}.webp`)])
+    const have = files.filter(([, p]) => fs.existsSync(p))
     let illustration = null
-    if (fs.existsSync(svg)) {
+    if (have.length && have.length < files.length) fail(`${f} 的插圖缺檔：${files.filter(([, p]) => !fs.existsSync(p)).map(([, p]) => path.basename(p)).join('、')}（跑 python3 visual/illustration/process.py）`)
+    if (have.length) {
+      if (data.illustrationPending) fail(`${f} 已經有插圖了，拿掉 illustrationPending`)
       for (const l of LOCALES) if (!data[l.code]?.illustration) fail(`${f} 有插圖，但 ${l.code} 缺 illustration（插圖畫的是什麼，一句話，給讀螢幕的人）`)
-      illustration = `/illustrations/jobs/${slug}.svg?v=${createHash('sha1').update(fs.readFileSync(svg)).digest('hex').slice(0, 8)}`
+      const v = Object.fromEntries(files.map(([k, p]) => [k, `/illustrations/jobs/${slug}.${k}.webp?v=${createHash('sha1').update(fs.readFileSync(p)).digest('hex').slice(0, 8)}`]))
+      illustration = { light: v.light, dark: v.dark, lightSm: v['light.400'], darkSm: v['dark.400'] }
+    } else if (!data.illustrationPending) {
+      fail(`${f} 沒有插圖。每個未來職業都要有一張（做法 visual/illustration/SPEC.md）；還沒畫好就先標 illustrationPending: true`)
     }
     return { slug, order: data.order ?? 999, kind: data.kind || 'conversation', theme: data.theme || null, proposer: data.proposer || null, credit: data.credit || null, added, source: data.source || null, namePending: !!data.namePending, illustration, growsFrom: data.growsFrom || [], i18n: Object.fromEntries(LOCALES.map(l => [l.code, data[l.code]])) }
   }).sort((a, b) => a.order - b.order || a.slug.localeCompare(b.slug))

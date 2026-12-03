@@ -68,10 +68,19 @@ function tree(seed) {
 
 const mark = (x, y, s) => `<g transform="translate(${x},${y}) scale(${s / 64})"><circle cx="32" cy="32" r="24" fill="none" stroke="${C.ink2}" stroke-width="4"/><path d="M8,32 C27.2,32 36.16,29.6 52.8,20" fill="none" stroke="${C.brand}" stroke-width="5" stroke-linecap="round"/><path d="M8,32 C27.2,32 36.16,34.4 52.8,44" fill="none" stroke="${C.brand}" stroke-width="5" stroke-linecap="round"/><circle cx="8" cy="32" r="5.5" fill="${C.ink}"/><circle cx="52.8" cy="20" r="5.5" fill="${C.brand}"/><circle cx="52.8" cy="44" r="5.5" fill="${C.brand}"/></g>`
 
+// 職業頁的分享圖放那個職業的插圖（深色版 PNG，由 visual/illustration/process.py 產生；resvg 讀不了 WebP）
+const IL_OG = path.resolve('visual/illustration/og')
+function illustrationFor(routePath) {
+  const m = routePath.match(/\/jobs\/([a-z0-9-]+)\/$/)
+  if (!m) return null
+  const f = path.join(IL_OG, `${m[1]}.png`)
+  return fs.existsSync(f) ? fs.readFileSync(f).toString('base64') : null
+}
+
 function svg(d) {
   // 中文頁讓思源黑體先上（resvg 的字型後備不看粗細，中文標題會掉成細體），英文頁讓 Instrument Sans 先上
   const FAM = d.lang === 'en' ? 'Instrument Sans, Noto Sans TC' : 'Noto Sans TC, Instrument Sans'
-  const maxW = 640
+  const maxW = d.illustration ? 600 : 640
   let size = 72, lines = wrap(d.title, size, maxW, 2)
   if (lines.length > 1 || [...d.title].reduce((a, c) => a + cw(c), 0) * size > maxW) { size = 58; lines = wrap(d.title, size, maxW, 2) }
   const titleY = 268
@@ -81,8 +90,9 @@ function svg(d) {
   const descSvg = desc.map((ln, i) => `<text x="80" y="${descTop + i * 40}" font-family="${FAM}" font-size="26" fill="${C.ink2}">${esc(ln)}</text>`).join('')
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}">
 <rect width="${W}" height="${H}" fill="${C.bg}"/>
-${tree(d.path)}
-<rect x="0" y="0" width="760" height="${H}" fill="${C.bg}" opacity="0.55"/>
+${d.illustration
+    ? `<image href="data:image/png;base64,${d.illustration}" x="700" y="75" width="480" height="480"/>`
+    : `${tree(d.path)}\n<rect x="0" y="0" width="760" height="${H}" fill="${C.bg}" opacity="0.55"/>`}
 ${mark(76, 64, 46)}
 <text x="134" y="96" font-family="Instrument Sans" font-weight="600" font-size="30" fill="${C.ink}">futurehuman<tspan fill="${C.brand}">.</tspan>work</text>
 <text x="80" y="180" font-family="${FAM}" font-size="24" letter-spacing="3" fill="${C.brand}">${esc(d.eyebrow)}</text>
@@ -95,7 +105,7 @@ ${descSvg}
 const t0 = Date.now()
 let n = 0
 for (const r of ROUTES) {
-  const d = og(r.path)
+  const d = { ...og(r.path), illustration: illustrationFor(r.path) }
   const png = new Resvg(svg(d), { font: { fontFiles, loadSystemFonts: false, defaultFontFamily: 'Noto Sans TC' }, fitTo: { mode: 'width', value: W } }).render().asPng()
   const file = path.join(DIST, d.file)
   fs.mkdirSync(path.dirname(file), { recursive: true })
