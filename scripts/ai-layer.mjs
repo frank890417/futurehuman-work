@@ -91,6 +91,7 @@ ${listed.filter(r => r.locale !== 'en').map(r => `- [${og(r.path).title}](${SITE
 
 ## Query
 - [Agent guide](${SITE}/en/for/agents/): how to read this site on behalf of a person, and how to cite it.
+- [Site search](${SITE}/en/search/) / [搜尋](${SITE}/search/): add ?q=<words>. It runs in the browser for people; agents should read the data below.
 - Data: ${Object.keys(data).map(f => `[${f}](${SITE}/ai/data/${f})`).join(', ')}.
 - [Manifest](${SITE}/ai/manifest.json): every page with language, Markdown URL and modified time (${pages.length} pages).
 - Detail pages follow the URL patterns /atlas/<id>/ (${occupations.length} past jobs, ISCO-08), /emerging/<id>/ (${emerging.length} emerging roles), /jobs/<slug>/ (${jobs.length} future jobs). Add /en in front for English.
@@ -103,7 +104,7 @@ Only what is published here. Future jobs are speculative (drafted with AI where 
 - [Sitemap](${SITE}/sitemap.xml)
 `
 if (llms.length > 5000) throw new Error(`llms.txt ${llms.length} 字元，超過 5,000 上限`)
-const missing = ROUTES.filter(r => mainPages.includes(r.page) && !llms.includes(`${SITE}${r.path})`))
+const missing = ROUTES.filter(r => [...mainPages, 'search'].includes(r.page) && !llms.includes(`${SITE}${r.path})`))
 if (missing.length) throw new Error(`llms.txt 漏了主要頁面：${missing.map(r => r.path).join(' ')}`)
 fs.writeFileSync(path.join(DIST, 'llms.txt'), llms)
 console.log(`✅ AI 資料層：${pages.length} 頁 Markdown、manifest（revision ${revision}）、llms.txt ${llms.length} 字元`)

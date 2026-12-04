@@ -6,6 +6,7 @@ import path from 'node:path'
 import { createHash } from 'node:crypto'
 import matter from 'gray-matter'
 import { marked } from 'marked'
+import { searchDocs, expectedCounts, KINDS } from './search-index.mjs'
 
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..')
 const C = p => path.join(ROOT, 'content', p)
@@ -245,6 +246,7 @@ export function buildContent() {
     if (openings.length) routes.push({ path: `${l.prefix}/openings/`, locale: l.code, page: 'openings', alternates: alt('/openings/') })
     if (hasReport) routes.push({ path: `${l.prefix}/report/`, locale: l.code, page: 'report', alternates: alt('/report/') })
     for (const id of GUIDES) routes.push({ path: `${l.prefix}/for/${id}/`, locale: l.code, page: 'guide', slug: id, alternates: alt(`/for/${id}/`) })
+    routes.push({ path: `${l.prefix}/search/`, locale: l.code, page: 'search', alternates: alt('/search/') })
   }
 
   fs.mkdirSync(OUT, { recursive: true })
@@ -252,8 +254,15 @@ export function buildContent() {
     const file = path.join(OUT, name), next = JSON.stringify(obj, null, 2) + '\n'
     if (!fs.existsSync(file) || fs.readFileSync(file, 'utf8') !== next) fs.writeFileSync(file, next)
   }
-  write('content.json', { locales: LOCALES, ui, origin, guides, jobs, map, occupations, emerging, openings, findings, charts, report, built: new Date().toLocaleDateString('sv-SE') })
+  const all = { locales: LOCALES, ui, origin, guides, jobs, map, occupations, emerging, openings, findings, charts, report, built: new Date().toLocaleDateString('sv-SE') }
+  write('content.json', all)
   write('routes.json', routes)
+  // 全站搜尋索引（scripts/search-index.mjs）：每個語系一份，每一類的筆數要等於內容的筆數
+  for (const l of LOCALES) {
+    const docs = searchDocs(all, l.code, routes), want = expectedCounts(all, l.code, routes)
+    for (const k of KINDS) { const n = docs.filter(d => d.k === k).length; if (n !== want[k]) fail(`搜尋索引 ${l.code} 的 ${k} 有 ${n} 筆，內容有 ${want[k]} 筆`) }
+    write(`search.${l.code}.json`, docs)
+  }
   return { jobs: jobs.length, occupations: occupations.length, emerging: emerging.length, findings: findings.length, routes: routes.length }
 }
 

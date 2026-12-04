@@ -11,6 +11,7 @@ import { OpeningsPage } from './pages/OpeningsPage'
 import { EmergingJobPage } from './pages/EmergingJobPage'
 import { TreePage } from './pages/TreePage'
 import { GuidePage } from './pages/GuidePage'
+import { SearchPage } from './pages/SearchPage'
 import { localeFromPath, resolveRoute, type LocaleCode, type Route } from './content'
 
 function Page({ route, l }: { route: Route | null; l: LocaleCode }) {
@@ -26,6 +27,7 @@ function Page({ route, l }: { route: Route | null; l: LocaleCode }) {
     case 'emergingJob': return <EmergingJobPage l={l} id={route.slug!} />
     case 'tree': return <TreePage l={l} />
     case 'guide': return <GuidePage l={l} id={route.slug!} />
+    case 'search': return <SearchPage l={l} />
     default: return <Home l={l} />
   }
 }

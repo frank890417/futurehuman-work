@@ -1,3 +1,4 @@
+import { useEffect } from 'react'
 import { FINDINGS, REPORT, pick, ui, type LocaleCode } from '../content'
 import { ExposureByGroup, PageHead } from '../components/Bits'
 import { ChartById } from '../components/Charts'
@@ -27,6 +28,17 @@ function Findings({ l, topic }: { l: LocaleCode; topic?: string }) {
 
 export function ReportPage({ l }: { l: LocaleCode }) {
   const u = ui(l), p = u.pages.report, r = REPORT[l]!
+  // 從搜尋或別的頁連到某一筆研究摘錄（#f-<id>）：它收在可展開的區塊裡，先打開再捲過去
+  useEffect(() => {
+    const reveal = () => {
+      const el = window.location.hash.length > 1 ? document.getElementById(decodeURIComponent(window.location.hash.slice(1))) : null
+      const box = el?.closest('details')
+      if (el && box && !box.open) { box.open = true; el.scrollIntoView() }
+    }
+    reveal()
+    window.addEventListener('hashchange', reveal)
+    return () => window.removeEventListener('hashchange', reveal)
+  }, [])
   return (
     <main className="essay report">
       <PageHead eyebrow={p.title} title={r.title} lede={r.subtitle || p.lede}><p className="byline">{p.byline}</p></PageHead>

@@ -68,5 +68,16 @@ const walk = d => { for (const e of fs.readdirSync(d, { withFileTypes: true })) 
 } }
 walk(DIST)
 
+// 全站搜尋（2026-12-04）：每一頁的頁首都有連到同語系 /search/ 的入口；中英索引是獨立的檔，任何一頁都不在首屏預載索引或引擎
+const assets = fs.readdirSync(path.join(DIST, 'assets'))
+for (const l of locales) if (!assets.some(f => f.startsWith(`search.${l.code}-`) && f.endsWith('.js'))) fail(`缺 ${l.code} 的搜尋索引檔（assets/search.${l.code}-*.js）`)
+for (const r of routes) {
+  const file = path.join(DIST, r.path.slice(1), 'index.html')
+  if (!fs.existsSync(file)) continue
+  const html = fs.readFileSync(file, 'utf8'), prefix = locales.find(l => l.code === r.locale).prefix
+  if (!html.includes(`class="search-open" href="${prefix}/search/"`)) fail(`${r.path}: 頁首沒有連到 ${prefix}/search/ 的搜尋入口`)
+  if (/<link[^>]+rel="modulepreload"[^>]+(search\.|engine-|SearchOverlay)/.test(html)) fail(`${r.path}: 首屏預載了搜尋索引或引擎`)
+}
+
 if (failed) process.exit(1)
 console.log(`✅ dist 驗收通過：${routes.length} 條路由逐頁檢查、sitemap 守恆、${locales.length} 份 404 皆 noindex、${count} 檔、${(bytes / 1024).toFixed(0)} KB`)
