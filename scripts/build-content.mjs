@@ -111,10 +111,25 @@ export function buildContent() {
     } else if (!data.illustrationPending) {
       fail(`${f} 沒有插圖。每個未來職業都要有一張（做法 visual/illustration/SPEC.md）；還沒畫好就先標 illustrationPending: true`)
     }
+    // 繪本版面的圖（樣張，2026-12-04）：public/illustrations/scenes/<代號>.{light,dark}[.600].webp 是場景圖，
+    // <代號>.day<n>.{light,dark}[.300].webp 是「一天」的小插圖。做法 process.py --scene；有圖就要有兩種語言的替代文字。
+    const SC = path.join(ROOT, 'public', 'illustrations', 'scenes')
+    const ilSet = (name, small) => {
+      const ps = ['light', 'dark', `light.${small}`, `dark.${small}`].map(k => [k, path.join(SC, `${name}.${k}.webp`)])
+      const have = ps.filter(([, p]) => fs.existsSync(p))
+      if (!have.length) return null
+      if (have.length < ps.length) fail(`${f} 的繪本圖 ${name} 缺檔：${ps.filter(([, p]) => !fs.existsSync(p)).map(([, p]) => path.basename(p)).join('、')}`)
+      const v = Object.fromEntries(ps.map(([k, p]) => [k, `/illustrations/scenes/${name}.${k}.webp?v=${createHash('sha1').update(fs.readFileSync(p)).digest('hex').slice(0, 8)}`]))
+      return { light: v.light, dark: v.dark, lightSm: v[`light.${small}`], darkSm: v[`dark.${small}`] }
+    }
+    const sceneIl = ilSet(slug, 600)
+    if (sceneIl) for (const l of LOCALES) if (!data[l.code]?.sceneIllustration) fail(`${f} 有場景圖，但 ${l.code} 缺 sceneIllustration（畫面上看得到什麼，一句話）`)
+    const dayIls = [1, 2, 3, 4].map(i => ilSet(`${slug}.day${i}`, 300)).filter(Boolean)
+    for (const l of LOCALES) if ((data[l.code]?.dayIllustrations || []).length !== dayIls.length) fail(`${f} 有 ${dayIls.length} 張「一天」小插圖，${l.code} 的 dayIllustrations 要有同樣多句替代文字`)
     const kind = data.kind || 'conversation'
     checkSections(f, data, kind, ui)
     const quote = data.quote ? { ...data.quote, date: data.quote.date instanceof Date ? data.quote.date.toISOString().slice(0, 10) : String(data.quote.date) } : null
-    return { slug, order: data.order ?? 999, kind, theme: data.theme || null, proposer: data.proposer || null, credit: data.credit || null, added, source: data.source || null, namePending: !!data.namePending, illustration, growsFrom: data.growsFrom || [], quote, signals: data.signals || [], sectionsPending: !!data.sectionsPending, i18n: Object.fromEntries(LOCALES.map(l => [l.code, data[l.code]])) }
+    return { slug, order: data.order ?? 999, kind, theme: data.theme || null, proposer: data.proposer || null, credit: data.credit || null, added, source: data.source || null, namePending: !!data.namePending, illustration, sceneIl, dayIls, growsFrom: data.growsFrom || [], quote, signals: data.signals || [], sectionsPending: !!data.sectionsPending, i18n: Object.fromEntries(LOCALES.map(l => [l.code, data[l.code]])) }
   }).sort((a, b) => a.order - b.order || a.slug.localeCompare(b.slug))
 
   // 百種職業、正在出現的職業、報告（檔案還沒有就是空的，網站照樣建得起來）

@@ -11,6 +11,11 @@ zh-TW:
   day: "在一間長照中心的走廊坐到半夜，發現呼叫鈴和電視廣告的音高撞在一起，把呼叫鈴調低一個全音，再換掉推車會響的輪子。"
   why: "一個房間讓人安心還是煩躁，要有身體待在裡面才知道。"
   illustration: "扶著一支跟人一樣高的音叉的人"
+  sceneIllustration: "夜裡長照中心的走廊，綁馬尾的調音師坐在折疊椅上，膝上放記錄板，把一邊耳機遞給推著推車的照服員"
+  dayIllustrations:
+    - "拿著錄音機對著牆上呼叫鈴的人"
+    - "用螺絲起子調整呼叫鈴的人"
+    - "跪在翻倒的推車旁換輪子的人"
   situations:
     - "家裡的長輩住進長照中心以後，晚上一直說睡不著，護理站查不出原因。"
     - "學校新蓋的教室，老師每天上課都要用麥克風，下課後喉嚨還是痛。"
@@ -47,6 +52,11 @@ en:
   day: "Sits in a care home corridor until midnight, notices the call bell clashes with the pitch of the TV ads, lowers the bell by a whole tone and replaces the squeaky cart wheels."
   why: "Whether a room calms you or sets you on edge is something only a body in that room can tell."
   illustration: "A person holding a tuning fork as tall as they are"
+  sceneIllustration: "A care home corridor at night: the tuner, hair in a ponytail, sits on a folding chair with a clipboard and holds out an earphone to an aide behind a cart"
+  dayIllustrations:
+    - "A person holding a recorder up to a call bell on the wall"
+    - "A person adjusting a call bell with a screwdriver"
+    - "A person kneeling by a tipped-over cart, fitting a new wheel"
   situations:
     - "Your grandmother moved into a care home and keeps saying she can't sleep at night, and the nurses can't find out why."
     - "Teachers in a brand new school building need a microphone for every lesson and still go home with sore throats."

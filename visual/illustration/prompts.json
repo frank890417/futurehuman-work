@@ -245,5 +245,49 @@
       "colors": "His coat is one vermilion crayon block. The posters are warm yellow crayon.",
       "done": "2026-12-03"
     }
+  },
+  "picturebook": {
+    "status": "樣張 2026-12-04，等哲宇點頭才量產（SPEC.md「繪本版面的圖（草案）」）",
+    "how": "接在同一個系列對話裡送（Gemini 網頁版選 Landscape 3:2 會出 1264×848）。場景圖＝scene_head＋Setting＋scene_tail；一天的小插圖用 spot（方圖）。人物的髮型、衣服顏色要照他自己的封面插圖寫清楚，不然會換顏色。處理：process.py --scene <原圖> <名字>；零件：process.py --ui <零件圖>。",
+    "scene_head": "One more NEW wide SCENE in exactly the same series style as the previous scene (same bold thick black ink brush strokes, same loose crayon color blocks that overflow the lines, same palette, pure white background). Landscape 3:2, for a picture book spread. The scene floats on white like a vignette with a generous white margin on all sides; nothing touches the edges. ",
+    "scene_tail": " No facial features. Only black, cobalt blue, warm yellow, vermilion and deep green. No text, no letters, no numbers, no signs, no labels, no logos, no shadow, no gradients.",
+    "spot": "One more NEW image in exactly the same series style as the single-figure images (same thick black ink brush strokes, same loose crayon color blocks that overflow the lines, same palette, pure white background, generous white margin on all sides). Square 1:1, nothing touches the edges. A small spot illustration for a picture book. Subject: the same {person} as in the {scene} scene, {look}, in side view, {action}. No facial features. Only black, cobalt blue, warm yellow, vermilion and deep green. No text, no letters, no numbers, no signs, no logos, no ground, no shadow, no gradients.",
+    "ornaments": "One more NEW image in the same series style (same thick black ink brush strokes, same loose crayon texture), but this time ONLY black on a pure white background. It is a picture book ornament sheet. Square 1:1, divided into four well separated quarters with lots of white space between them; each quarter holds exactly one element; nothing touches the edges and nothing overlaps. Top-left quarter: one loose crayon block shaped like a rough rounded rectangle, filled with dense diagonal black crayon strokes, the strokes overflowing its outline a little. Top-right quarter: one empty rounded rectangle frame drawn with a single thick black ink brush line, like a picture book caption box, empty inside, no tail. Bottom-left quarter: one long gently wavy horizontal thick black brush line, from the left side of the quarter to the right side. Bottom-right quarter: one hand-drawn circle in a thick black brush line, slightly open where the stroke starts and ends. No text, no letters, no numbers, no shadow, no gradients, no color.",
+    "scenes": {
+      "room-tuner": {
+        "done": "2026-12-04",
+        "note": "第一版褲子畫成藍色（封面是深綠），補寫髮型與衣服顏色後重生",
+        "setting": "Setting: a care home corridor late at night, suggested with only a few things: a folding chair, one hanging ceiling lamp, one closed door with a plain round window, a small cabinet. On the left, a man with light grey hair tied back in a low ponytail, wearing a warm yellow coat and deep green trousers, sits on the folding chair with a clipboard on his knee, one earphone in his ear, holding the other earphone out toward the right. On the right, a night care aide in a vermilion top and black trousers stands behind a small cobalt blue cart and leans in to listen. A few short cobalt blue sound-wave strokes float between them. The lamp glow is a small warm yellow crayon block."
+      },
+      "robot-class-leader": {
+        "done": "2026-12-04",
+        "setting": "Setting: a small restaurant after closing time, suggested with only a few things: one small square table, two chairs, one hanging lamp, and along the back wall on the right a row of four small round warm yellow robots with a little antenna and wheels, plugged in and resting. On the left, a young man with short tousled hair, wearing a cobalt blue high-collar coat and deep green trousers, sits at the table and with one finger nudges a glass of water toward the table edge. On the table there is an empty white plate and a clipboard. On the right side of the table, one small round warm yellow robot with a little antenna, wheels and a small gripper arm stands and looks at the glass, its gripper raised halfway. The lamp glow is a small vermilion crayon block."
+      },
+      "tech-bd": {
+        "done": "2026-12-04",
+        "setting": "Setting: a small old hardware shop, suggested with only a few things: a rolling metal shutter pulled halfway down across the top of the scene, a tall cabinet of many small drawers with warm yellow drawer fronts, a short counter with a thick old ledger book. On the right, an older shop owner in a deep green apron crouches low and pulls open one of the bottom drawers. On the left, a man in a suit jacket (his clothes left uncolored, just black brush lines) stands and sketches in a small notebook, watching the owner. At his feet stands a cobalt blue briefcase with a plug and cable trailing out of it, the plug in vermilion."
+      },
+      "room-tuner.day1": {
+        "done": "2026-12-04",
+        "person": "man",
+        "scene": "care home",
+        "look": "with light grey hair tied back in a low ponytail, wearing a warm yellow coat and deep green trousers",
+        "action": "standing and holding a small cobalt blue handheld recorder up toward a plain wall-mounted call bell box with one round vermilion button, head tilted, listening"
+      },
+      "room-tuner.day2": {
+        "done": "2026-12-04",
+        "person": "man",
+        "scene": "care home",
+        "look": "with light grey hair tied back in a low ponytail, wearing a warm yellow coat and deep green trousers",
+        "action": "on tiptoe, turning a small screwdriver inside the open back of the same plain wall-mounted call bell box with one round vermilion button, a few short cobalt blue sound-wave strokes getting smaller"
+      },
+      "room-tuner.day3": {
+        "done": "2026-12-04",
+        "person": "man",
+        "scene": "care home",
+        "look": "with light grey hair tied back in a low ponytail, wearing a warm yellow coat and deep green trousers",
+        "action": "kneeling beside a small cobalt blue cart tipped on its side, fitting a new wheel onto it, an old wheel lying next to him"
+      }
+    }
   }
 }

@@ -16,13 +16,14 @@ zh-TW:
   name: 機器人班長
   summary: 在一群機器人裡當小老師，教它們人類比較細節、機器很難一下子學會的情感技能。
   illustration: "走在前面、後面跟著三台小機器人的人"
+  sceneIllustration: "打烊後的餐廳，穿藍外套的班長坐在桌邊，用手指把水杯推向桌緣，一台小機器人站在桌子另一邊看著，牆邊還有幾台在充電"
   day: "開店前先看昨晚的紀錄：哪一台在客人吵架時還在推薦甜點，哪一台把熱湯放在小孩搆得到的桌邊。上午在空的外場示範怎麼等客人把話說完再開口，下午把示範拆成一個一個小動作，讓整班機器人一起練。打烊後挑出學得最慢的那一台，一對一再教一次。"
   why: "細節要有人先做給它看。什麼時候該安靜、什麼時候該靠近，機器很難從資料裡一次學會，要有人在現場一次一次示範和糾正。"
   situations:
     - "餐廳的服務機器人送餐很準，客人卻說被它們趕著吃飯。"
     - "一批新的機器人要上工，店長想知道哪幾台可以先放到客人面前。"
     - "客人在桌邊哭，機器人照常過來問餐點還滿意嗎。"
-  scene: "晚上十點，餐廳打烊，十二台服務機器人排在外場的牆邊充電。班長拉一張椅子坐在七號前面，桌上放一個空盤和一杯水。她把杯子往桌邊推了兩公分，看七號會不會先把杯子移回來，再放下盤子。七號直接放下盤子。她把影片倒回去，指著杯子，再做一次。第三次，七號停了半秒，伸出夾子把杯子往內推。她在記錄板上打一個勾，旁邊寫：今天學會先看再放。"
+  scene: "晚上十點，餐廳打烊，十二台服務機器人排在外場的牆邊充電。班長拉一張椅子坐在七號前面，桌上放一個空盤和一杯水。他把杯子往桌邊推了兩公分，看七號會不會先把杯子移回來，再放下盤子。七號直接放下盤子。他把影片倒回去，指著杯子，再做一次。第三次，七號停了半秒，伸出夾子把杯子往內推。他在記錄板上打一個勾，旁邊寫：今天學會先看再放。"
   dialogue:
     - { who: "七號服務機器人", line: "十四桌點餐完成，預計等待十二分鐘。" }
     - { who: "機器人班長", line: "你剛剛在他講電話的時候，問他要不要加點。" }
@@ -51,13 +52,14 @@ en:
   name: Robot class leader
   summary: A small teacher among a group of robots, teaching them the finer emotional skills of being human that machines struggle to pick up quickly.
   illustration: "A person walking ahead of three small robots in a row"
+  sceneIllustration: "A restaurant after closing: the class leader in a blue coat sits at a table nudging a glass toward the edge while a small robot watches from the other side and others charge along the wall"
   day: "Before opening, reads last night's logs: which robot kept offering dessert while a couple argued, which one set hot soup where a child could reach it. In the morning, demonstrates in the empty dining room how to wait until a guest has finished speaking. In the afternoon, breaks the demonstration into small moves for the whole class to practise. After closing, picks the slowest learner and teaches it again one to one."
   why: "Someone has to show the details first. When to stay quiet and when to come closer is hard for a machine to learn from data in one go. It takes a person on the floor, demonstrating and correcting again and again."
   situations:
     - "A restaurant's service robots deliver every order correctly, yet guests say they feel hurried out."
     - "A new batch of robots is about to start work, and the manager wants to know which ones are ready to face guests."
     - "A guest is crying at the table and a robot rolls up to ask if everything is to their liking."
-  scene: "Ten at night. The restaurant has closed and twelve service robots are lined up against the wall, charging. The class leader pulls up a chair in front of Number Seven. On the table, an empty plate and a glass of water. She nudges the glass two centimetres toward the edge to see whether Seven will move it back before setting down the plate. Seven puts the plate straight down. She rewinds the video, points at the glass and runs it again. On the third try, Seven pauses for half a second and pushes the glass inward with its gripper. She ticks the clipboard and writes beside it: learned to look before placing."
+  scene: "Ten at night. The restaurant has closed and twelve service robots are lined up against the wall, charging. The class leader pulls up a chair in front of Number Seven. On the table, an empty plate and a glass of water. He nudges the glass two centimetres toward the edge to see whether Seven will move it back before setting down the plate. Seven puts the plate straight down. He rewinds the video, points at the glass and runs it again. On the third try, Seven pauses for half a second and pushes the glass inward with its gripper. He ticks the clipboard and writes beside it: learned to look before placing."
   dialogue:
     - { who: "Service robot No. 7", line: "Table 14 has ordered. Estimated wait, twelve minutes." }
     - { who: "Robot class leader", line: "You asked him about extra dishes while he was on the phone." }
@@ -67,9 +69,9 @@ en:
     - { who: "Robot class leader", line: "Watch his hands. Hand on his forehead, phone pressed close, you step back. We'll practise it ten times tomorrow." }
     - { who: "Service robot No. 7", line: "Noted. Practice ten times tomorrow." }
   worries:
-    - "Whatever she teaches gets copied to robots in many other restaurants, but she is still paid for leading one class."
+    - "Whatever he teaches gets copied to robots in many other restaurants, but he is still paid for leading one class."
     - "Robots that learn to wait make guests linger. The owner has to choose between table turnover and how guests feel."
-    - "After a day of talking to robots, she catches herself giving orders to her own family."
+    - "After a day of talking to robots, he catches himself giving orders to his own family."
   timeline:
     now: "Today people already wear headsets to operate robots remotely, repeating moves like folding clothes, carrying boxes and wiping tables so the robots have training data. What they teach is mostly what hands do."
     emerging: "As restaurants and hotels take on more robots, guests stop complaining about wrong orders and start complaining about rudeness. Some places ask their most experienced floor staff to spend an hour a day reviewing robot logs and coaching them."

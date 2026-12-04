@@ -16,6 +16,7 @@ zh-TW:
   name: 科技 BD
   summary: 幫人用科技升級生活與工作。
   illustration: "提著一個拖出插頭線的公事包快步走的人"
+  sceneIllustration: "鐵捲門拉到一半的五金行，穿西裝的科技 BD 站著在筆記本上畫，老闆蹲在抽屜櫃前拉開最下面的抽屜，地上是拖著插頭線的藍色公事包"
   day: "上午到一間開了三十年的五金行，看老闆怎麼用紙本記庫存。下午把他每天重複的三件事列出來，挑一件先換成手機上的流程。傍晚回到辦公室，把今天聽到的問題整理給工程師，問哪一件下週就能做好。"
   why: "科技要進到一個人的生活，要先有人蹲下來看他平常怎麼做事。工具可以自己更新，願不願意改變，要有人陪著談。"
   situations:
@@ -50,6 +51,7 @@ en:
   name: Tech BD
   summary: Helps people upgrade their life and work with technology.
   illustration: "A person striding with a briefcase trailing a plug and cable"
+  sceneIllustration: "A hardware shop with its shutter half down: the tech BD in a suit sketches in a notebook while the owner crouches to open a bottom drawer, a blue briefcase with a trailing plug on the floor"
   day: "In the morning, visits a hardware shop that has been open for thirty years and watches how the owner tracks stock on paper. In the afternoon, lists the three things he repeats every day and picks one to move onto his phone first. Back at the office in the evening, writes up the day's problems for the engineers and asks which one could be ready by next week."
   why: "Before technology can enter someone's life, someone has to crouch down and watch how they actually work. Tools update themselves. Whether a person is ready to change takes someone sitting with them and talking it through."
   situations:

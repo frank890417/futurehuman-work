@@ -84,14 +84,34 @@
 | `visual/illustration/process.py` | 原圖 → 透明淺深兩版 WebP＋分享圖 PNG |
 | `visual/illustration/source/` | 原圖（1024，JPEG），重做用 |
 | `visual/illustration/og/` | 分享圖用的深色 PNG（不上網站） |
-| `visual/illustration/shoot.mjs` | 截圖工具（1440／390、深淺模式） |
+| `visual/illustration/shoot.mjs` | 截圖工具（1440／390、深淺模式；截之前等所有圖解碼完） |
 | `public/illustrations/jobs/` | 網站用的 WebP（產物，不要手改） |
+| `public/illustrations/scenes/`、`ui/` | 繪本版面的場景圖、小插圖與手繪零件（草案，見上） |
+| `visual/illustration/source/scenes/` | 場景圖與小插圖的原圖 |
 | `scripts/check-illustrations.mjs` | 驗收；測試在 `check-illustrations.test.mjs` |
 
 ## 揭露與授權
 
 - 插圖由 Google Gemini 生成，構想、prompt、挑選與後製是我們做的；網站的 `/ai/data/future-jobs.json` 與這份規範都寫明。
 - 插圖**不在** `LICENSE-CONTENT.md`（CC BY 4.0）或 `LICENSE`（MIT）的涵蓋範圍內，等哲宇與 Jenny 決定。
+
+## 繪本版面的圖（草案，2026-12-04 樣張，等哲宇點頭）
+
+由來：哲宇 2026-12-04「視覺化的東西太少了，我想要 ui ux 版面都像是繪本的感覺，要很好融入情境」。職業頁寫完必備區塊（`content/JOB-SECTIONS.md`）以後改用繪本版面（`src/components/JobBook.tsx`），多三種圖。目前只有三個樣張職業有，其他職業等點頭再量產。
+
+| 種類 | 畫什麼 | 尺寸 | 檔名 | 欄位（替代文字） |
+|---|---|---|---|---|
+| 場景圖 | 「一個場景」那一刻：做這份工作的人在左、對方在右，場所只用三到五樣東西暗示 | 3:2，1200 與 600 寬 | `scenes/<代號>.{light,dark}[.600].webp` | `sceneIllustration` |
+| 一天的小插圖 | 「一天在做什麼」的幾個段落，一張一個動作，最多四張 | 方圖，600 與 300 寬 | `scenes/<代號>.day<n>.{light,dark}[.300].webp` | `dayIllustrations`（張數要等於圖數） |
+| 手繪零件 | 蠟筆色塊、外框、波浪線、圓圈，全站共用一套 | 原尺寸 | `ui/{crayon,wave,circle}.webp`、`ui/frame.{light,dark}.webp` | 裝飾，不需要 |
+
+- **人物要跟封面同一個人**：prompt 寫清楚髮型、衣服每一塊的顏色（照 `THINGS.md` 與封面原圖）。沒寫就會換顏色（空間調音師第一版褲子畫成藍色，封面是深綠）。對話與場景文字的「他／她」也要跟封面一致。
+- **兩個人以上可以**（封面的「只有一個人」只管封面）。第二個人的衣服用封面沒用到的顏色，分得開。
+- **沒有五官、沒有字**照舊。門牌、招牌、螢幕、紙上都只畫看不出是什麼字的筆畫。
+- **prompt**：`prompts.json` 的 `picturebook`（`scene_head`＋場景＋`scene_tail`；小插圖 `spot`；零件 `ornaments`）。Gemini 網頁版選 Landscape 3:2 會出 1264×848。接在同一個系列對話裡送，筆刷才一致。
+- **處理**：`process.py --scene <原圖> <名字>`（寬圖留白 6%，方圖照職業插圖的 86%），`process.py --ui <零件圖>`（四格切開，色塊、線、圈存成黑色遮罩，CSS 用 `mask-image` 上蠟筆四色 `--cr-*`；外框給 `border-image` 用，出深淺兩張）。原圖留在 `source/scenes/`，`--scene-all` 全部重做。
+- **建置**：`scripts/build-content.mjs` 讀 `public/illustrations/scenes/`：四張不齊、有圖沒寫替代文字、小插圖張數跟 `dayIllustrations` 對不上，都會擋。
+- **人眼**：場景圖跟封面並排看是不是同一個人；放進整頁（1440 與 390、深淺兩種）看跨頁的圖與文字平衡。
 
 ## 演進
 
