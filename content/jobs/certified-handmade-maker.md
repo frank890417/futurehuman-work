@@ -11,6 +11,11 @@ zh-TW:
   day: "早上，他做完一張椅子，把它翻正放在地上。下午，他拿著相機，替它拍下從選木到上油的十二個步驟。晚上，他用鉛筆寫一張卡片給訂購的人，說明椅背為什麼多削了兩公釐。"
   why: "量產的、AI 生成的東西越完美，有人花時間親手做的東西就越稀有。這份稀有，只有人給得出來。"
   illustration: "把一張木椅倒過來頂在頭上走路的人"
+  sceneIllustration: "巷子底的鐵皮工作室，國小老師坐在木椅上；匠人跪在椅背後面，用鉋刀順著椅背推一下，一捲鉋花往下掉，電風扇在一旁吹"
+  dayIllustrations:
+    - "把做好的木椅放到地上的人"
+    - "舉起相機替木椅拍照的人"
+    - "坐在工作台邊、在小卡片上寫字的人，旁邊放著一張木椅"
   situations:
     - "網路上的木椅照片每一張都很漂亮，你分不出哪一張真的有人做過。"
     - "孩子上小學了，你想給他一張書桌，等他長大還知道是誰做的。"
@@ -47,6 +52,11 @@ en:
   day: "In the morning, he finishes a chair and turns it the right way up on the floor. In the afternoon, camera in hand, he photographs the twelve steps from choosing the wood to oiling it. In the evening, he writes the buyer a card in pencil, explaining why the backrest was shaved two millimetres more."
   why: "The more perfect mass-produced and AI-generated things become, the rarer something made slowly by hand is. Only a person can supply that rarity."
   illustration: "A person walking with a wooden chair upside down on their head"
+  sceneIllustration: "A tin-walled workshop at the end of a lane: the primary school teacher sits in the wooden chair while the maker kneels behind it and pushes a hand plane along the top of the backrest, a curl of wood falling away; a fan blows from one side"
+  dayIllustrations:
+    - "A person setting a finished wooden chair down on the floor"
+    - "A person raising a camera to photograph a wooden chair"
+    - "A person at a workbench writing on a small card, a wooden chair beside them"
   situations:
     - "Every wooden chair online looks beautiful, and you can't tell which ones anybody actually made."
     - "Your child is starting primary school, and you want to give them a desk they will still know the maker of when they grow up."

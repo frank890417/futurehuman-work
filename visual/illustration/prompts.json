@@ -320,31 +320,82 @@
         "action": "walking slowly through an open doorway, one hand raised a little, head tilted as if listening, a small notebook held in her other hand"
       },
       "loneliness-prescriber": {
-        "todo": true,
-        "storyboard": "星期三上午九點半，里民活動中心的木工坊門口。東西：拉起一半的鐵捲門、兩張圓板凳、放著鉋刀和刨花的工作台、架上的小收音機、男人手裡的一張單子。她（包頭、鈷藍外套，照封面）把一張圓板凳放到最靠近門的地方；右邊是退休的公車司機站在門口捏著單子，穿深綠外套。",
-        "day": [
-          "陪一位男人並肩走進木工坊的門",
-          "翻開記事本",
-          "低頭、兩手拿著手機打字"
-        ]
+        "done": "2026-12-04",
+        "note": "分鏡：星期三上午九點半，里民活動中心的木工坊門口。東西：拉起一半的鐵捲門、兩張圓板凳、放著鉋刀和刨花的工作台、架上的小收音機、男人手裡的一張單子。她（包頭、鈷藍外套，照封面）把一張圓板凳放到最靠近門的地方；右邊是退休的公車司機站在門口捏著單子，穿深綠外套。",
+        "setting": "Setting: the doorway of a small community woodshop on a weekday morning, suggested with only a few things: a rolling metal shutter pulled halfway up across the top of the scene, a workbench with a hand plane and a few curls of wood shavings, a small radio on a shelf, two round wooden stools. On the left, a woman with light hair tied in a bun (hair left uncolored, just black brush lines), wearing a cobalt blue coat and black trousers, sets one round stool down on the floor right beside the doorway, the other stool already standing behind her. On the right, a recently retired older man in a deep green jacket and black trousers stands in the doorway holding a small slip of paper in one hand. The stools and the workbench are warm yellow crayon. A few short vermilion sound strokes come from the radio."
+      },
+      "loneliness-prescriber.day1": {
+        "done": "2026-12-04",
+        "person": "woman",
+        "scene": "community woodshop",
+        "look": "with light hair tied in a bun (hair left uncolored, just black brush lines), wearing a cobalt blue coat and black trousers",
+        "action": "walking side by side with an older man in a deep green jacket through the half-open doorway of a small woodshop, one hand lightly guiding him in"
+      },
+      "loneliness-prescriber.day2": {
+        "done": "2026-12-04",
+        "person": "woman",
+        "scene": "community woodshop",
+        "look": "with light hair tied in a bun (hair left uncolored, just black brush lines), wearing a cobalt blue coat and black trousers",
+        "action": "sitting at a small table and writing in an open notebook with a pen, three small empty rice bowls lined up on the table beside the notebook"
+      },
+      "loneliness-prescriber.day3": {
+        "done": "2026-12-04",
+        "person": "woman",
+        "scene": "community woodshop",
+        "look": "with light hair tied in a bun (hair left uncolored, just black brush lines), wearing a cobalt blue coat and black trousers",
+        "action": "sitting on a chair at night beside a small lamp with a warm yellow glow, head bent over a phone held in both hands, typing a reply"
       },
       "certified-handmade-maker": {
-        "todo": true,
-        "storyboard": "下午三點，巷子底的鐵皮工作室。東西：左右擺頭的電風扇、還沒上油的木椅、游標卡尺、鉋刀、地上一捲一捲的鉋花。他（短髮、鈷藍外套，照封面）蹲在椅背後面用鉋刀順著木紋推一下；右邊是國小老師坐在椅子上往後靠，穿朱紅上衣。",
-        "day": [
-          "把做好的木椅翻正放在地上",
-          "舉著相機對著椅子",
-          "拿鉛筆寫一張小卡片"
-        ]
+        "done": "2026-12-04",
+        "note": "分鏡：下午三點，巷子底的鐵皮工作室。東西：左右擺頭的電風扇、還沒上油的木椅、游標卡尺、鉋刀、地上一捲一捲的鉋花。他（短髮、鈷藍外套，照封面）蹲在椅背後面用鉋刀順著木紋推一下；右邊是國小老師坐在椅子上往後靠，穿朱紅上衣。 2026-12-04 第一次照原分鏡送：他蹲在電風扇旁、刨刀推在半空的木片上，離椅子很遠；說「clearer composition」重送，Gemini 沿用上一張左半、多畫一張空椅子讓他刨。第三次明寫「整張只有一張椅子、老師坐在他正在刨的那張」「start a completely new composition from scratch」才對。上面的 setting 是第三次的寫法。",
+        "setting": "Setting: a small corrugated-iron workshop at the end of an alley in the afternoon. There must be only ONE chair in the whole picture, and the teacher is sitting in that same chair while he works on it. A single warm yellow wooden chair stands in the middle, seen from the side, its backrest on the left. A primary school teacher in a vermilion top and black trousers sits in it facing right, her back resting against the backrest. Directly behind her, on the left, the man with short dark hair, cobalt blue coat and deep green trousers kneels on one knee so his hands are at the height of the top of the backrest; both his hands hold a small hand plane pressed on the top rail of that same backrest, just behind her shoulders, and a thin curl of wood shaving falls from it onto his shoe. A wavy corrugated wall behind them, a standing electric fan far to the right, a few wood shavings, a caliper and a pencil on the floor."
+      },
+      "certified-handmade-maker.day1": {
+        "done": "2026-12-04",
+        "person": "man",
+        "scene": "corrugated-iron workshop",
+        "look": "with short dark hair, wearing a cobalt blue coat and deep green trousers",
+        "action": "turning a finished warm yellow wooden chair the right way up and setting it down on the floor, both hands on its backrest"
+      },
+      "certified-handmade-maker.day2": {
+        "done": "2026-12-04",
+        "person": "man",
+        "scene": "corrugated-iron workshop",
+        "look": "with short dark hair, wearing a cobalt blue coat and deep green trousers",
+        "action": "holding a small camera up to his eye, photographing a warm yellow wooden chair standing on the floor in front of him"
+      },
+      "certified-handmade-maker.day3": {
+        "done": "2026-12-04",
+        "person": "man",
+        "scene": "corrugated-iron workshop",
+        "look": "with short dark hair, wearing a cobalt blue coat and deep green trousers",
+        "action": "sitting at a workbench and writing on a small blank card with a pencil, a small warm yellow wooden chair standing beside the bench"
       },
       "circular-materials-detective": {
-        "todo": true,
-        "storyboard": "下午四點，雷陣雨裡的回收場鐵皮棚。東西：有雨絲的鐵皮屋頂、一堆舊電扇和電鍋、翻過來拆掉底板的掃地機器人、一桶乾沙、十字螺絲起子。他（戴帽、朱紅外套，照封面）戴著手套兩手把鼓起來的電池放進沙桶；右邊是回收場老闆娘站在舊家電堆旁，穿鈷藍。",
-        "day": [
-          "蹲在機櫃前清點",
-          "兩手各拿一張卡，分到左右兩堆",
-          "手機貼耳講電話"
-        ]
+        "done": "2026-12-04",
+        "note": "分鏡：下午四點，雷陣雨裡的回收場鐵皮棚。東西：有雨絲的鐵皮屋頂、一堆舊電扇和電鍋、翻過來拆掉底板的掃地機器人、一桶乾沙、十字螺絲起子。他（戴帽、朱紅外套，照封面）戴著手套兩手把鼓起來的電池放進沙桶；右邊是回收場老闆娘站在舊家電堆旁，穿鈷藍。（老闆娘改深綠圍裙，避開他的鈷藍褲與雨絲）",
+        "setting": "Setting: a recycling yard under a corrugated metal roof during a heavy afternoon rainstorm, suggested with only a few things: the edge of the metal roof with long cobalt blue rain streaks falling past it, a heap of old electric fans and rice cookers, a round robot vacuum turned upside down with its bottom plate off, a bucket of dry sand. On the left, a man wearing a white cap (left uncolored, just black brush lines), a vermilion jacket and cobalt blue trousers and work gloves bends and lowers a swollen warm yellow battery pack with both hands into the bucket of sand; a cross-head screwdriver lies on the ground beside the robot vacuum. On the right, the yard owner, a middle-aged woman with short hair in a deep green apron over a black top, stands beside the heap of old appliances and watches."
+      },
+      "circular-materials-detective.day1": {
+        "done": "2026-12-04",
+        "person": "man",
+        "scene": "recycling yard",
+        "look": "wearing a white cap (left uncolored, just black brush lines), a vermilion jacket and cobalt blue trousers",
+        "action": "crouching in front of a tall black server rack, a few deep green circuit boards pulled half out of its slots, counting them with a clipboard in one hand"
+      },
+      "circular-materials-detective.day2": {
+        "done": "2026-12-04",
+        "person": "man",
+        "scene": "recycling yard",
+        "look": "wearing a white cap (left uncolored, just black brush lines), a vermilion jacket and cobalt blue trousers",
+        "action": "standing at a table, holding one deep green circuit board in each hand and placing them onto two separate piles, one on the left and one on the right"
+      },
+      "circular-materials-detective.day3": {
+        "done": "2026-12-04",
+        "person": "man",
+        "scene": "recycling yard",
+        "look": "wearing a white cap (left uncolored, just black brush lines), a vermilion jacket and cobalt blue trousers",
+        "action": "standing with a phone held to his ear, talking, his other hand resting on a crate of deep green circuit boards"
       }
     }
   }

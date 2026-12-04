@@ -11,6 +11,11 @@ zh-TW:
   day: "上午，她陪一位剛退休的先生走進社區木工坊。下午，她翻開記事本，替三位獨居長輩排好共餐。晚上，她低頭看著手機，回覆一位年輕人傳來的訊息：下週還可以再去嗎？"
   why: "AI 陪伴可以回你的話，卻沒辦法出現在你家門口。把一個人接回人群裡，需要另一個真的人。"
   illustration: "對著傳聲筒說話、線拉向遠方的人"
+  sceneIllustration: "社區木工坊的鐵捲門拉起一半，挽著髮髻的處方師把一張圓凳放到門邊；剛退休的先生站在門口，手裡拿著一張小紙條，架上的收音機開著"
+  dayIllustrations:
+    - "手輕輕扶著一位先生的背，陪他走進門的人"
+    - "坐在桌邊寫記事本的人，旁邊排著三個空碗"
+    - "夜裡坐在檯燈旁，低頭回訊息的人"
   situations:
     - "爸爸退休半年，每天坐在客廳開著電視，一整天說不到十句話。"
     - "巷口診所的醫師發現，有位阿伯每個禮拜都來量血壓，其實是想找人講話。"
@@ -49,6 +54,11 @@ en:
   day: "In the morning, she walks a newly retired man into the community woodshop. In the afternoon, she opens her notebook and sorts out shared lunches for three elders who live alone. At night, she bends over her phone to answer a young person asking whether they can go again next week."
   why: "An AI companion can talk back, but it cannot turn up at your door. Bringing a person back among people takes another person."
   illustration: "A person speaking into a tin-can telephone, its string stretching away"
+  sceneIllustration: "A community woodshop with its rolling shutter pulled halfway up: the prescriber, hair in a bun, sets a round stool down by the door; a newly retired man stands in the doorway holding a slip of paper, and a radio is on up on the shelf"
+  dayIllustrations:
+    - "A person with a hand on an older man's back, walking him in through a door"
+    - "A person writing in a notebook at a table, three empty bowls lined up beside it"
+    - "A person sitting by a lamp at night, bent over a phone, typing a reply"
   situations:
     - "Six months into retirement, your father sits in front of the TV all day and says fewer than ten words."
     - "A doctor at the clinic down the lane notices that one old man comes in every week for a blood pressure check, mostly to have someone to talk to."
