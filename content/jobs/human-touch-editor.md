@@ -4,6 +4,7 @@ kind: draft
 theme: culture
 proposer: draft
 added: 2026-11-23
+sectionsPending: true
 growsFrom: ["writer", "journalist", "marketing-specialist"]
 zh-TW:
   name: "人味編輯"

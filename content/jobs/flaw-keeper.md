@@ -4,6 +4,7 @@ kind: draft
 theme: culture
 proposer: jenny-claude
 added: 2026-11-23
+sectionsPending: true
 growsFrom: ["musician", "photographer", "graphic-designer"]
 zh-TW:
   name: "瑕疵保留師"

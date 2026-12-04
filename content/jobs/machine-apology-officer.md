@@ -4,6 +4,7 @@ kind: draft
 theme: trust
 proposer: jenny-claude
 added: 2026-11-23
+sectionsPending: true
 growsFrom: ["customer-service-rep", "social-worker", "insurance-agent"]
 zh-TW:
   name: "機器道歉員"

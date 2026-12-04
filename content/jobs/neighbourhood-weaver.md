@@ -4,6 +4,7 @@ kind: draft
 theme: community
 proposer: draft
 added: 2026-11-23
+sectionsPending: true
 growsFrom: ["social-worker", "store-manager", "market-vendor"]
 zh-TW:
   name: "鄰里織網人"

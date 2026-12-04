@@ -4,6 +4,7 @@ kind: draft
 theme: care
 proposer: jenny-claude
 added: 2026-11-23
+sectionsPending: true
 growsFrom: ["livestock-farmer", "farm-labourer", "pet-groomer"]
 zh-TW:
   name: "動物席代表"

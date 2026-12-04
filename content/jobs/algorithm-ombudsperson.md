@@ -4,6 +4,7 @@ kind: draft
 theme: trust
 proposer: draft
 added: 2026-11-23
+sectionsPending: true
 growsFrom: ["lawyer", "office-clerk", "accountant"]
 zh-TW:
   name: "演算法申訴官"

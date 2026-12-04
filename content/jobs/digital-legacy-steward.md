@@ -4,6 +4,7 @@ kind: draft
 theme: care
 proposer: draft
 added: 2026-11-23
+sectionsPending: true
 growsFrom: ["lawyer", "paralegal", "writer"]
 zh-TW:
   name: "數位遺產管家"

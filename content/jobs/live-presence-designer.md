@@ -4,6 +4,7 @@ kind: draft
 theme: culture
 proposer: draft
 added: 2026-11-23
+sectionsPending: true
 growsFrom: ["musician", "restaurant-manager", "photographer"]
 zh-TW:
   name: "在場體驗設計師"

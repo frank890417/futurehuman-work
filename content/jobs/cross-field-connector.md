@@ -3,6 +3,7 @@ order: 6
 theme: culture
 proposer: cheyu
 added: 2026-11-23
+sectionsPending: true
 growsFrom: ["management-consultant", "software-developer"]
 source: conversation-2026-11-23
 zh-TW:

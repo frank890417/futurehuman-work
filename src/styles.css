@@ -36,7 +36,8 @@
   --lv-medium: #8ea6d2; --lv-medium-text: #0e1312;
   --lv-high: #bccdf2; --lv-high-text: #0e1312;
   --lv-none: #2a3330;
-  /* 職業插圖（visual/illustration/tokens.json）：蠟筆四色＋墨色塊 */
+  /* 職業插圖的蠟筆四色（繪本版面的便條、圓圈、底線用；跟插圖處理後的顏色對齊） */
+  --cr-yellow: #ebb54e; --cr-red: #ec6c45; --cr-blue: #6a8fe6; --cr-green: #55a571;
 }
 
 [data-theme="light"] {
@@ -65,6 +66,7 @@
   --lv-medium: #50689c; --lv-medium-text: #ffffff;
   --lv-high: #2c416f; --lv-high-text: #ffffff;
   --lv-none: #dde3e0;
+  --cr-yellow: #e3a83b; --cr-red: #dc5a33; --cr-blue: #2f57b8; --cr-green: #2f7349;
 }
 
 * { box-sizing: border-box; }
@@ -403,6 +405,133 @@ a { color: inherit; text-decoration-color: var(--accent); text-underline-offset:
 .job-meta dt { color: var(--muted); }
 .job-meta dd { margin: 0; }
 .job-practice { font-size: 16px; border-left: 2px solid var(--accent); padding-left: 16px; }
+/* 職業單頁的必備區塊（content/JOB-SECTIONS.md） */
+.job-imagined { font-family: var(--sans); font-size: 13px; color: var(--muted); margin: 28px 0 0; padding-top: 14px; border-top: 1px solid var(--line); }
+.job-quote { max-width: 46em; margin: 0; padding: 4px 0 4px 18px; border-left: 2px solid var(--signal); }
+.job-quote blockquote { margin: 0; font-size: 18px; line-height: 1.85; }
+.job-quote blockquote p { margin: 0; }
+.job-quote figcaption { margin-top: 8px; font-family: var(--sans); font-size: 13px; color: var(--muted); }
+.jt-signals { margin-top: 6px !important; font-family: var(--sans); font-size: 14px; color: var(--muted); }
+
+/* 職業頁的繪本版面（樣張 2026-12-04，src/components/JobBook.tsx；只給寫完必備區塊的職業）。
+   手繪零件在 public/illustrations/ui/（process.py --ui）：circle、crayon、wave 是黑色遮罩，用 mask 上 --c 或蠟筆色，深淺模式共用一張；
+   frame 給 border-image（Firefox 不支援 mask-border），深淺各一張。 */
+.job-page.is-book { max-width: 74em; }
+.book section { margin: 80px 0 0; }
+.book .bk-label { font-family: var(--sans); font-size: 13px; font-weight: 500; letter-spacing: 0.14em; color: var(--accent); margin: 0 0 18px; }
+.bk-mask, .bk-num::before, .bk-stop::before, .bk-stop::after, .bk-worries li::before, .bk-tag::before, .bk-why p::after, .bk-path ol::before, .bk-check {
+  -webkit-mask-repeat: no-repeat; mask-repeat: no-repeat; -webkit-mask-position: center; mask-position: center; }
+
+/* 封面：書名在左、封面插圖在右 */
+.bk-cover { display: grid; grid-template-columns: minmax(0, 1fr) clamp(240px, 32vw, 420px); gap: 16px 56px; align-items: center; margin-top: 12px; }
+.bk-cover .il-page { float: none; width: 100%; margin: 0; }
+.bk-cover h1 { font-size: clamp(40px, 6.4vw, 76px); line-height: 1.08; margin: 0 0 20px; }
+.bk-cover .job-summary { font-size: 21px; line-height: 1.85; max-width: 24em; margin: 0; }
+
+/* 題詞：對談職業的原句 */
+.bk-epigraph { max-width: 36em; margin: 72px auto 0; text-align: center; }
+.bk-epigraph blockquote { margin: 0; font-size: clamp(19px, 2vw, 23px); line-height: 1.95; }
+.bk-epigraph blockquote p { margin: 0; }
+.bk-epigraph-who { font-family: var(--sans); font-size: 13px; color: var(--muted); margin: 16px 0 0; }
+.book .job-imagined { max-width: 40em; margin: 56px auto 0; padding: 0; border: 0; text-align: center; }
+
+/* 什麼時候會需要這份工作：手繪圈裡的編號 */
+.bk-when ol { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(16em, 1fr)); gap: 28px 44px; }
+.bk-when li { display: grid; grid-template-columns: 58px 1fr; gap: 16px; align-items: start; }
+.bk-when li p { margin: 8px 0 0; font-size: 17px; line-height: 1.85; }
+.bk-num { position: relative; display: grid; place-items: center; width: 58px; height: 58px; font-family: var(--mono); font-size: 22px; }
+.bk-num::before { content: ''; position: absolute; inset: 0; background: var(--c); -webkit-mask-image: url(/illustrations/ui/circle.webp); mask-image: url(/illustrations/ui/circle.webp); -webkit-mask-size: contain; mask-size: contain; }
+
+/* 一個場景：左頁圖、右頁字的跨頁 */
+.bk-spread { display: grid; gap: 28px 56px; }
+.bk-spread.has-pic { grid-template-columns: minmax(0, 1.85fr) minmax(15em, 1fr); align-items: center; }
+.bk-scene-pic { width: 100%; aspect-ratio: 3 / 2; }
+.bk-scene-text { font-size: 19px; line-height: 2.05; margin: 0; }
+[lang="en"] .bk-scene-text { font-size: 18px; line-height: 1.8; }
+
+/* 一段想像的對話：泡泡。做這份工作的人在左（跟場景圖一樣），對方在右 */
+.bk-talk { max-width: 56em; }
+.bk-talk ol { list-style: none; margin: 0; padding: 0; display: grid; gap: 30px; }
+.bk-talk li { display: flex; flex-direction: column; align-items: flex-start; max-width: min(34em, 78%); }
+.bk-talk li.them { margin-left: auto; align-items: flex-end; }
+.bk-who { font-family: var(--sans); font-size: 12.5px; color: var(--muted); margin: 0 22px 2px; }
+.bk-talk li.me .bk-who { color: var(--accent); }
+.bk-bubble { position: relative; margin: 0; padding: 2px 8px 4px; border: 22px solid transparent; border-image: url(/illustrations/ui/frame.dark.webp) 66 / 22px / 0 stretch; font-size: 17px; line-height: 1.75; }
+[data-theme="light"] .bk-bubble { border-image-source: url(/illustrations/ui/frame.light.webp); }
+.bk-tail { position: absolute; left: 10px; bottom: -40px; width: 26px; height: 22px; overflow: visible; fill: var(--paper); stroke: var(--ink); stroke-width: 2.8; stroke-linecap: round; stroke-linejoin: round; }
+.them .bk-tail { left: auto; right: 10px; transform: scaleX(-1); }
+
+/* 一天在做什麼：有小插圖就排成一排 */
+.bk-day > p { max-width: 46em; font-size: 18px; line-height: 1.95; margin: 0; }
+.bk-strip { display: grid; grid-template-columns: repeat(3, minmax(0, 210px)); gap: 8px 36px; margin: 0 0 18px; }
+.bk-spot { aspect-ratio: 1; }
+.bk-strip.bk-steps { list-style: none; padding: 0; grid-template-columns: repeat(3, minmax(0, 1fr)); max-width: 60em; gap: 8px 40px; margin: 0; }
+.bk-steps li { margin: 0; }
+.bk-steps .bk-spot { display: block; max-width: 210px; }
+.bk-steps p { font-size: 17px; line-height: 1.85; margin: 12px 0 0; }
+
+/* 這份工作的煩惱：淡色便條，上面貼一條蠟筆膠帶 */
+.bk-worries ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(15em, 1fr)); gap: 44px 44px; }
+.bk-worries li { position: relative; padding: 34px 28px 30px; transform: rotate(var(--r)); font-size: 16.5px; line-height: 1.85; background: color-mix(in srgb, var(--c) 13%, var(--paper-2)); border-radius: 2px; }
+[data-theme="light"] .bk-worries li { background: color-mix(in srgb, var(--c) 17%, var(--paper-2)); box-shadow: 0 1px 2px rgba(19, 32, 29, 0.08); }
+.bk-worries li::before { content: ''; position: absolute; top: -13px; left: 50%; width: 96px; height: 28px; transform: translateX(-50%) rotate(-4deg); background: var(--c); opacity: 0.9; -webkit-mask-image: url(/illustrations/ui/crayon.webp); mask-image: url(/illustrations/ui/crayon.webp); -webkit-mask-size: 100% 100%; mask-size: 100% 100%; }
+
+/* 為什麼還需要人：大字，底下一筆波浪 */
+.bk-why { max-width: 34em; margin-inline: auto !important; text-align: center; }
+.bk-why p { position: relative; margin: 0; padding-bottom: 34px; font-size: clamp(21px, 2.5vw, 27px); line-height: 1.8; }
+.bk-why p::after { content: ''; position: absolute; left: 34%; right: 34%; bottom: 0; height: 20px; background: var(--cr-yellow); -webkit-mask-image: url(/illustrations/ui/wave.webp); mask-image: url(/illustrations/ui/wave.webp); -webkit-mask-size: 100% 100%; mask-size: 100% 100%; }
+
+/* 這份工作怎麼長出來：一條手繪小路上的四站 */
+.bk-path ol { position: relative; list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 32px; }
+.bk-path ol::before { content: ''; position: absolute; left: 2%; right: 6%; top: 8px; height: 34px; background: var(--line-2); -webkit-mask-image: url(/illustrations/ui/wave.webp); mask-image: url(/illustrations/ui/wave.webp); -webkit-mask-size: 100% 100%; mask-size: 100% 100%; }
+.bk-path li { position: relative; }
+.bk-path li p { margin: 0 0 6px; font-size: 15.5px; line-height: 1.85; }
+.bk-stop { position: relative; display: block; width: 50px; height: 50px; margin: 0 0 14px; border-radius: 50%; background: var(--paper); }
+.bk-stop::before { content: ''; position: absolute; inset: 0; background: var(--c); -webkit-mask-image: url(/illustrations/ui/circle.webp); mask-image: url(/illustrations/ui/circle.webp); -webkit-mask-size: contain; mask-size: contain; }
+.st-now .bk-stop::after { content: ''; position: absolute; inset: 13px; background: var(--c); -webkit-mask-image: url(/illustrations/ui/crayon.webp); mask-image: url(/illustrations/ui/crayon.webp); -webkit-mask-size: 100% 100%; mask-size: 100% 100%; }
+.bk-path .bk-stage { font-family: var(--sans); font-size: 14px; font-weight: 600; letter-spacing: 0.06em; margin-bottom: 8px; }
+.bk-path .jt-signals { margin-top: 10px !important; }
+
+/* 從舊職業帶走什麼：蠟筆行李牌 */
+/* 整個清單共用一組欄（subgrid），標籤長短不一時右邊的說明仍然對齊 */
+.bk-roots ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: minmax(9em, max-content) 1fr; gap: 20px 22px; max-width: 50em; }
+.bk-roots li { display: grid; grid-column: 1 / -1; grid-template-columns: subgrid; align-items: center; }
+.bk-roots li > span { font-size: 16.5px; line-height: 1.8; }
+.bk-tag { position: relative; isolation: isolate; display: inline-block; justify-self: start; padding: 12px 22px; font-family: var(--sans); font-size: 15px; color: var(--ink); text-decoration: none; }
+.bk-tag::before { content: ''; position: absolute; inset: 0; z-index: -1; background: var(--c); opacity: 0.42; -webkit-mask-image: url(/illustrations/ui/crayon.webp); mask-image: url(/illustrations/ui/crayon.webp); -webkit-mask-size: 100% 100%; mask-size: 100% 100%; transition: opacity 0.15s; }
+.bk-tag:hover::before, .bk-tag:focus-visible::before { opacity: 0.6; }
+
+
+/* 想往這裡走，現在可以先練的：橫線筆記本 */
+.bk-notebook { --lh: 2.15em; position: relative; list-style: none; max-width: 46em; margin: 0; padding: 20px 28px 20px 70px; line-height: var(--lh); font-size: 16.5px; background-color: var(--paper-2); background-image: repeating-linear-gradient(to bottom, transparent 0 calc(var(--lh) - 1px), var(--line) calc(var(--lh) - 1px) var(--lh)); background-position: 0 20px; border-radius: 3px; }
+.bk-notebook::before { content: ''; position: absolute; top: 0; bottom: 0; left: 50px; width: 1.5px; background: var(--cr-red); opacity: 0.55; }
+.bk-notebook li { position: relative; }
+.bk-check { position: absolute; left: -36px; top: calc((var(--lh) - 22px) / 2); width: 22px; height: 22px; background: var(--muted); -webkit-mask-image: url(/illustrations/ui/circle.webp); mask-image: url(/illustrations/ui/circle.webp); -webkit-mask-size: contain; mask-size: contain; }
+
+@media (max-width: 900px) {
+  .bk-spread.has-pic { grid-template-columns: 1fr; }
+  .bk-path ol { grid-template-columns: 1fr; gap: 26px; }
+  .bk-path ol::before { left: 24px; right: auto; top: 10px; bottom: 10px; width: 1.5px; height: auto; background: var(--line-2); -webkit-mask-image: none; mask-image: none; }
+  .bk-path li { padding-left: 72px; }
+  .bk-stop { position: absolute; left: 0; top: -4px; }
+}
+@media (max-width: 700px) {
+  .book section { margin-top: 60px; }
+  .bk-cover { grid-template-columns: 1fr; }
+  .bk-cover .il-page { order: -1; width: 240px; margin: 0 auto; }
+  .bk-cover h1 { font-size: 40px; }
+  .bk-cover .job-summary { font-size: 19px; }
+  .bk-talk li { max-width: 92%; }
+  .bk-strip { grid-template-columns: repeat(3, 1fr); gap: 8px 12px; }
+  .bk-strip.bk-steps { grid-template-columns: 1fr; gap: 20px; }
+  .bk-steps li { display: grid; grid-template-columns: 104px 1fr; gap: 16px; align-items: center; }
+  .bk-steps p { margin: 0; font-size: 16px; }
+  .bk-roots ul { grid-template-columns: 1fr; }
+  .bk-roots li { grid-template-columns: 1fr; gap: 6px; }
+  .bk-notebook { padding: 16px 18px 16px 56px; }
+  .bk-notebook::before { left: 40px; }
+  .bk-check { left: -32px; }
+}
 
 @media (max-width: 600px) {
   .map-board { column-gap: 36px; }

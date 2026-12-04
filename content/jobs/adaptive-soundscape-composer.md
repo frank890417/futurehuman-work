@@ -4,6 +4,7 @@ kind: draft
 theme: culture
 proposer: draft
 added: 2026-11-23
+sectionsPending: true
 growsFrom: ["musician"]
 zh-TW:
   name: "聲景作曲家"

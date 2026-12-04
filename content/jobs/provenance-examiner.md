@@ -4,6 +4,7 @@ kind: draft
 theme: trust
 proposer: draft
 added: 2026-11-23
+sectionsPending: true
 growsFrom: ["journalist", "police-officer", "paralegal"]
 zh-TW:
   name: "真實性鑑定師"

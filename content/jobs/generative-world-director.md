@@ -4,6 +4,7 @@ kind: draft
 theme: culture
 proposer: draft
 added: 2026-11-23
+sectionsPending: true
 growsFrom: ["software-developer", "graphic-designer", "writer", "illustrator"]
 zh-TW:
   name: "生成世界導演"

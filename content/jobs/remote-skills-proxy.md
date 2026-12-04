@@ -4,6 +4,7 @@ kind: draft
 theme: physical
 proposer: draft
 added: 2026-11-23
+sectionsPending: true
 growsFrom: ["plumber", "electrician", "welder", "forklift-operator"]
 zh-TW:
   name: "遠端技藝師"

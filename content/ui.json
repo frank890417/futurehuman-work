@@ -120,7 +120,19 @@
         "note": "這是對未來工作的推想，部分內容由 AI 協助起草，持續校訂中。",
         "day": "一天在做什麼",
         "why": "為什麼還需要人",
-        "growsFrom": "可能從這些職業長出來"
+        "growsFrom": "可能從這些職業長出來",
+        "quote": "這個職業是怎麼想到的",
+        "imagined": "以下的情境、場景、對話與時間軸都是想像，由 AI 協助起草，持續校訂中。",
+        "imaginedConversation": "名字和第一句話來自吳哲宇與 Jenny 的對談。以下的段落由 AI 協助起草，持續校訂中。",
+        "situations": "什麼時候會需要這份工作",
+        "scene": "一個場景",
+        "dialogue": "一段想像的對話",
+        "worries": "這份工作的煩惱",
+        "timeline": "這份工作怎麼長出來",
+        "stages": { "now": "今天", "emerging": "開始有人做", "established": "變成一份工作", "after": "再往後" },
+        "signals": "今天已經在出現的相關職業",
+        "roots": "從舊職業帶走什麼",
+        "start": "想往這裡走，現在可以先練的"
       },
       "report": {
         "title": "分析報告",
@@ -294,7 +306,19 @@
         "note": "This is an imagined future job. Parts were drafted with AI, and it is still being revised.",
         "day": "A day in the job",
         "why": "Why people are still needed",
-        "growsFrom": "Might grow out of"
+        "growsFrom": "Might grow out of",
+        "quote": "Where the idea came from",
+        "imagined": "The situations, scene, conversation and timeline below are imagined. They were drafted with AI and are still being revised.",
+        "imaginedConversation": "The name and first line come from a conversation between Che-Yu Wu and Jenny. The sections below were drafted with AI and are still being revised.",
+        "situations": "When you might need one",
+        "scene": "A scene",
+        "dialogue": "An imagined conversation",
+        "worries": "What people in this job worry about",
+        "timeline": "How this job could take shape",
+        "stages": { "now": "Today", "emerging": "First people doing it", "established": "A job of its own", "after": "Later on" },
+        "signals": "Related roles already emerging",
+        "roots": "What it takes from older jobs",
+        "start": "Where to start if you want this path"
       },
       "report": {
         "title": "Report",

@@ -4,6 +4,7 @@ kind: draft
 theme: trust
 proposer: jenny-claude
 added: 2026-11-23
+sectionsPending: true
 growsFrom: ["paralegal", "journalist", "photographer"]
 zh-TW:
   name: "在場證人"

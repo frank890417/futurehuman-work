@@ -4,6 +4,7 @@ kind: draft
 theme: care
 proposer: draft
 added: 2026-11-23
+sectionsPending: true
 growsFrom: ["social-worker", "fitness-instructor", "secondary-school-teacher"]
 zh-TW:
   name: "注意力教練"
