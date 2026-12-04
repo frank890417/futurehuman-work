@@ -15,7 +15,7 @@ zh-TW:
   dayIllustrations:
     - "蹲在柱子旁、把錄音機伸向走過的人群的人"
     - "坐在長椅上、在筆記本畫一條起伏的線的人"
-    - "站在月台邊、一手按著耳機，看列車的燈照過來的人"
+    - "站在月台邊、脖子掛著耳機、一手貼在耳邊，看列車的燈照過來的人"
   situations:
     - "車站的廣播和背景音樂混在一起，旅客常常聽漏月台變更。"
     - "社區公園想在晚上放一點聲音，讓散步的人安心，又不吵到旁邊的住戶。"
@@ -54,7 +54,7 @@ en:
   dayIllustrations:
     - "A person crouching by a pillar, holding a recorder out towards a passing crowd"
     - "A person on a bench drawing a wavy line in a notebook"
-    - "A person at the edge of a platform, one hand on their headphones, as a train's headlight comes towards them"
+    - "A person at the edge of a platform, headphones round their neck and one hand at their ear, as a train's headlight comes towards them"
   situations:
     - "The station announcements and the background music blur together, and passengers keep missing platform changes."
     - "A neighbourhood park wants a little sound at night so walkers feel safe, without disturbing the people living next to it."

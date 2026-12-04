@@ -421,7 +421,8 @@
         "person": "woman",
         "scene": "small-town railway station",
         "look": "with her hair in a short ponytail and black headphones around her neck, wearing a vermilion coat and cobalt blue trousers",
-        "action": "standing well back from the platform edge with one headphone cup pressed to her ear, eyes half closed, as a train's warm yellow headlight comes in from the side"
+        "action": "standing well back from the platform edge with one headphone cup pressed to her ear, as the warm yellow headlight beam of a small train reaches towards her, the whole small train drawn fully inside the picture",
+        "note": "第一次（12/04 16:5x）火車從右邊進來被畫面切掉：火車整台畫在框內；拿掉 eyes half closed（會引出五官）"
       },
       "flaw-keeper": {
         "done": "2026-12-04",
@@ -447,13 +448,13 @@
         "person": "man",
         "scene": "basement recording studio",
         "look": "with messy hair, wearing a warm yellow coat and cobalt blue trousers",
-        "action": "standing beside the monitor on its tall stand, reaching up to press one small blank sticky note onto the edge of the screen next to one vermilion dot, the note marked only with a loose wavy line",
-        "note": "第一次（12/04 16:2x）構圖照抄 day2（坐在桌前指螢幕）還畫了笑：改成站著、從零構圖，拿掉 smiling（lessons ㉛）"
+        "action": "standing beside the monitor on its tall stand, reaching up to press one small blank sticky note onto the edge of the screen next to one vermilion dot, the note left completely blank",
+        "note": "第一次（12/04 16:2x）構圖照抄 day2（坐在桌前指螢幕）還畫了笑：改成站著、從零構圖，拿掉 smiling（lessons ㉛）；第二次（12/04 16:5x）還是畫了笑，便條上的波浪線像手寫字：便條留白，加「臉完全空白」硬限制"
       },
       "generative-world-director": {
         "done": "2026-12-04",
-        "note": "分鏡：（見 storyboards）",
-        "setting": "Setting: a small rooftop studio on top of an apartment building in the morning, suggested with only a few things: a corrugated tin roof with a few warm yellow sunlight strokes on it, a desk with a computer screen, a bowl of rice porridge with a spoon, and a big hand-drawn town map pinned to the wall showing a seaside town as simple houses, a curving road and deep green sea waves. On the left, a woman with long hair, wearing a vermilion coat and cobalt blue trousers stands by the wall and clips one printed page beside the map with a paper clip, her bowl of porridge set down on the desk. On the right, at a second small desk, a young engineer with a short ponytail, wearing a deep green hoodie, sits yawning with one hand over his mouth, the other hand still on his keyboard. The computer screen shows only a tiny drawing of a small shop with its door shut. No letters or numbers anywhere."
+        "note": "分鏡：（見 storyboards）；第一次（12/04 16:5x）工程師畫了眼睛與張開的嘴，螢幕上的小店招牌寫出「SHOP」：改成手遮哈欠、臉留白，螢幕只放色塊（原尺寸裁切才看出來，lessons ⑫）",
+        "setting": "Setting: a small rooftop studio on top of an apartment building in the morning, suggested with only a few things: a corrugated tin roof with a few warm yellow sunlight strokes on it, a desk with a computer screen, a bowl of rice porridge with a spoon, and a big hand-drawn town map pinned to the wall showing a seaside town as simple houses, a curving road and deep green sea waves. On the left, a woman with long hair, wearing a vermilion coat and cobalt blue trousers stands by the wall and clips one printed page beside the map with a paper clip, her bowl of porridge set down on the desk. On the right, at a second small desk, a young engineer with a short ponytail, wearing a deep green hoodie, sits with one hand raised to cover a yawn, his face left completely blank, the other hand still on his keyboard. The computer screen shows only a few loose crayon blocks, with no words, signs or pictures of shops. No letters or numbers anywhere."
       },
       "generative-world-director.day1": {
         "done": "2026-12-04",
@@ -547,7 +548,8 @@
         "person": "man",
         "scene": "old clinic upstairs room",
         "look": "with short hair, wearing a deep green coat and cobalt blue trousers",
-        "action": "carrying a folding wooden chair and setting it down into a ring of chairs, head tilted as if listening"
+        "action": "carrying a folding wooden chair towards a small ring of four chairs, every chair drawn fully inside the picture, head tilted as if listening",
+        "note": "第一次（12/04 16:5x）右邊那圈椅子被畫面切掉：只畫四張、全部在框內"
       },
       "live-presence-designer.day3": {
         "done": "2026-12-04",
@@ -625,7 +627,8 @@
         "person": "woman",
         "scene": "tin-roofed workshop",
         "look": "with long hair, wearing a vermilion coat and cobalt blue trousers",
-        "action": "crouching beside a workbench with the camera raised, turning her head to ask something, her free hand open in a small questioning gesture"
+        "action": "crouching beside a small workbench drawn fully inside the picture, with the camera raised, turning her head to ask something, her free hand open in a small questioning gesture",
+        "note": "第一次（12/04 16:5x）工作台碰到右邊：改成小工作台、整張在框內"
       },
       "tacit-knowledge-recorder.day3": {
         "done": "2026-12-04",

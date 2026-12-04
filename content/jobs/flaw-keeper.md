@@ -15,7 +15,7 @@ zh-TW:
   dayIllustrations:
     - "戴著耳機、坐在桌前按著控制台的人"
     - "坐在螢幕前、拿筆指著一條帶紅點的聲波的人"
-    - "站在螢幕旁、把一張畫了波浪線的小便條貼上去的人"
+    - "站在螢幕旁、把一張空白小便條貼上去的人"
   situations:
     - "樂團錄了一場現場演出，混音師把每個音都修準了，聽起來卻不像那天晚上。"
     - "婚禮照片交件了，修圖系統把爸爸臉上的眼淚，當成反光擦掉。"
@@ -57,7 +57,7 @@ en:
   dayIllustrations:
     - "A person in headphones at a desk, hands on a control surface"
     - "A person at a screen, pointing a pen at a sound wave with red dots"
-    - "A person standing at a screen, pressing a small note with a wavy line onto it"
+    - "A person standing at a screen, pressing a small blank note onto it"
   situations:
     - "A band recorded a live show, and the mixer tuned every note. Now it doesn't sound like that night."
     - "The wedding photos arrive, and the retouching software has wiped the tears off your father's face as if they were glare."
