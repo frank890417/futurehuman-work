@@ -58,7 +58,7 @@ export function contentLastmod(routes) {
   for (const r of routes) {
     const lang = r.locale === 'en' ? 'en' : 'zh-TW'
     const d =
-      r.page === 'home' ? max(fileDate(`content/origin.${lang}.md`), f.map)
+      r.page === 'home' ? max(fileDate(`content/origin.${lang}.md`), f.map, f.jobs)
       : r.page === 'job' ? fileDate(`content/jobs/${r.slug}.md`)
       : r.page === 'future' ? f.jobs
       : r.page === 'atlas' ? f.occ
