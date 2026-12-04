@@ -4,8 +4,11 @@
 //      hreflang 只指向存在的路由且清單裡的對應都在、有 JSON-LD 且 url 對得上、沒有 noindex、有 GA4、主內容不是空的
 //   ③ sitemap ＝ 路由清單（守恆）④ 每份 404 都 noindex ⑤ 範本佔位都換掉了 ⑥ 單檔 ≤ 25 MiB
 //   ⑦ 職業頁的相關職業 3–4 張、不推自己、中英一致
+//   ⑧ 搜尋與分享（2026-12-04）：title 太長只准拿掉中間的站名、og:image 帶內容雜湊且對得上、JSON-LD 主圖檔案在、
+//      職業頁在 sitemap 有圖片且檔案在。檢查本身在 head-checks.mjs，反例在 head-checks.test.mjs
 import fs from 'node:fs'
 import path from 'node:path'
+import { checkLocalImage, checkOgImage, checkTitle } from './head-checks.mjs'
 
 const DIST = path.resolve('dist'), SITE = 'https://futurehuman.work'
 const routes = JSON.parse(fs.readFileSync('src/generated/routes.json', 'utf8'))
@@ -45,8 +48,14 @@ for (const r of routes) {
   const mdAlt = links.filter(a => a.rel === 'alternate' && a.type === 'text/markdown')
   if (mdAlt.length !== 1 || !fs.existsSync(path.join(DIST, mdAlt[0].href))) fail(`${r.path}: Markdown 版連結 ${JSON.stringify(mdAlt.map(a => a.href))} 不對或檔案不在`)
   if (links.filter(a => a.rel === 'describedby').length !== 1) fail(`${r.path}: describedby 要恰好一個`)
-  const ogImg = html.match(/<meta property="og:image" content="([^"]+)"/)?.[1]
-  if (!ogImg || !fs.existsSync(path.join(DIST, ogImg.replace(SITE, '')))) fail(`${r.path}: og:image 檔案不在（${ogImg}）`)
+  const ogErr = checkOgImage(html.match(/<meta property="og:image" content="([^"]+)"/)?.[1], DIST, SITE)
+  if (ogErr) fail(`${r.path}: ${ogErr}`)
+  const title = html.match(/<title>([^<]*)<\/title>/)?.[1]?.replace(/&amp;/g, '&') ?? ''
+  const titleErr = checkTitle(title)
+  if (titleErr) fail(`${r.path}: ${titleErr}`)
+  const mainImg = nodes.find(s => s['@id'] === `${SITE}${r.path}#webpage`)?.primaryImageOfPage?.url
+  const mainErr = checkLocalImage(mainImg, DIST, SITE)
+  if (mainErr) fail(`${r.path}: JSON-LD 主圖 ${mainErr}`)
   if (!html.includes(GA)) fail(`${r.path}: 沒有 GA4（${GA}）`)
   const text = (html.match(/<main[\s\S]*?<\/main>/)?.[0] || '').replace(/<[^>]+>/g, '').trim()
   if (text.length < 30) fail(`${r.path}: 主內容太少（${text.length} 字）`)
@@ -64,6 +73,16 @@ for (const [slug, v] of Object.entries(relatedSeen)) if (v.length !== locales.le
 const sm = fs.readFileSync(path.join(DIST, 'sitemap.xml'), 'utf8')
 const locs = [...sm.matchAll(/<loc>([^<]+)<\/loc>/g)].map(m => m[1].replace(SITE, ''))
 if (locs.length !== routes.length || locs.some(l => !all.has(l))) fail(`sitemap 守恆失敗：${locs.length} vs ${routes.length}`)
+// 圖片 sitemap：每個有插圖的職業頁恰好一張，檔案在
+const smImgs = [...sm.matchAll(/<url>\s*<loc>([^<]+)<\/loc>[\s\S]*?<\/url>/g)].map(m => [m[1].replace(SITE, ''), [...m[0].matchAll(/<image:loc>([^<]+)<\/image:loc>/g)].map(x => x[1].replace(/&amp;/g, '&'))])
+const { jobs } = JSON.parse(fs.readFileSync('src/generated/content.json', 'utf8'))
+const withIl = new Set(jobs.filter(j => j.illustration).map(j => j.slug))
+for (const [p, imgs] of smImgs) {
+  const r = routes.find(x => x.path === p)
+  const want = r?.page === 'job' && withIl.has(r.slug) ? 1 : 0
+  if (imgs.length !== want) fail(`sitemap ${p}: 圖片 ${imgs.length} 張，應為 ${want}`)
+  for (const u of imgs) { const e = checkLocalImage(u, DIST, SITE); if (e) fail(`sitemap ${p}: ${e}`) }
+}
 for (const l of locales) {
   const f = path.join(DIST, l.prefix.slice(1), '404.html')
   if (fs.existsSync(f) && !/<meta name="robots" content="[^"]*noindex/.test(fs.readFileSync(f, 'utf8'))) fail(`${l.code} 的 404 沒有 noindex`)
