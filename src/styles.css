@@ -685,14 +685,6 @@ main.wide { max-width: 1400px; margin: 0 auto; padding: 72px clamp(24px, 5vw, 64
   .bar-label { text-align: left; }
 }
 .jobs .theme-h { font-family: var(--sans); font-size: 14px; font-weight: 500; letter-spacing: 0.14em; color: var(--accent); margin: 0 0 16px; }
-.explore { max-width: 1320px; margin: 0 auto 40px; padding-top: 72px; border-top: 1px solid var(--line); }
-.explore ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 16px; }
-.explore a { display: grid; gap: 8px; height: 100%; padding: 24px; border: 1px solid var(--line); text-decoration: none; color: inherit; background: var(--paper-2); }
-.explore a:hover { border-color: var(--accent); }
-.ex-n { font: 600 44px/1 var(--sans); color: var(--accent); letter-spacing: -0.02em; }
-.ex-n small { font-size: 13px; font-weight: 400; color: var(--muted); margin-left: 6px; letter-spacing: 0; }
-.explore strong { font-size: 20px; }
-.explore span:last-child { font-size: 15px; color: var(--muted); line-height: 1.7; }
 
 /* ── 報告圖表 ─────────────────────────────── */
 .viz { margin: 36px 0 40px; padding: 24px 24px 18px; border: 1px solid var(--line); background: var(--paper-2); font-family: var(--sans); }
@@ -953,3 +945,71 @@ a.evo-node:hover { border-color: var(--accent); color: var(--accent); }
 .card:hover .card-link { color: var(--accent); }
 .card-link:focus-visible { outline: none; }
 .card-link:focus-visible::after { outline: 2px solid var(--accent); outline-offset: -2px; }
+
+/* ── 首頁的繪本版面（src/pages/Home.tsx）──────────────
+   照職業頁的繪本標準（JobBook）：段落之間是手繪波浪，標題底下一筆蠟筆，說明書是手繪圈裡的編號，
+   「一個場景」是跨頁（場景圖＋場景文字），「繼續往下看」是蠟筆行李牌。只在 main.home-book 底下生效：
+   說明書卡（GuideCards）、職業卡（JobCard）、工程師圖譜都是別頁也在用的元件，元件本身不改，這裡只換首頁上的排法。
+   蠟筆色依序 黃、紅、藍、綠，跟職業頁的編號同一個順序。 */
+.home-book h2 { position: relative; width: fit-content; padding-bottom: 12px; }
+.home-book h2::after { content: ''; position: absolute; left: -6px; right: -6px; bottom: 0; height: 10px; background: var(--cr-yellow); opacity: 0.7;
+  -webkit-mask: url(/illustrations/ui/crayon.webp) center / 100% 100% no-repeat; mask: url(/illustrations/ui/crayon.webp) center / 100% 100% no-repeat; }
+.home-book :is(.map, .jobs, .hb-scenes, .hb-explore) { position: relative; border-top: 0; }
+.home-book :is(.map, .jobs, .hb-scenes, .hb-explore)::before { content: ''; position: absolute; top: 0; left: 6%; right: 6%; height: 30px; background: var(--line-2);
+  -webkit-mask: url(/illustrations/ui/wave.webp) center / 100% 100% no-repeat; mask: url(/illustrations/ui/wave.webp) center / 100% 100% no-repeat; }
+.home-book :is(.guide-card, .hb-door):nth-child(4n+1) { --c: var(--cr-yellow); }
+.home-book :is(.guide-card, .hb-door):nth-child(4n+2) { --c: var(--cr-red); }
+.home-book :is(.guide-card, .hb-door):nth-child(4n+3) { --c: var(--cr-blue); }
+.home-book :is(.guide-card, .hb-door):nth-child(4n+4) { --c: var(--cr-green); }
+
+/* 這裡是給誰的：手繪圈裡的編號（職業頁「什麼時候會需要」的形狀），整塊仍是一個連結 */
+.home-book .guides { counter-reset: guide; }
+.home-book .guides .section-lede { margin: 14px 0 0; }
+.home-book .guides ul { grid-template-columns: repeat(auto-fit, minmax(16em, 1fr)); gap: 28px 44px; margin-top: 28px; }
+.home-book .guide-card { counter-increment: guide; }
+.home-book .guide-card a { position: relative; min-height: 58px; padding: 4px 0 0 74px; border: 0; border-radius: 0; background: none; }
+.home-book .guide-card a::before { content: ''; position: absolute; left: 0; top: 0; width: 58px; height: 58px; background: var(--c);
+  -webkit-mask: url(/illustrations/ui/circle.webp) center / contain no-repeat; mask: url(/illustrations/ui/circle.webp) center / contain no-repeat; }
+.home-book .guide-card a::after { content: counter(guide); position: absolute; left: 0; top: 0; width: 58px; height: 58px; display: grid; place-items: center; font-family: var(--mono); font-size: 22px; color: var(--ink); }
+.home-book .guide-card a:hover strong { color: var(--accent); }
+.home-book .guide-card a:focus-visible { outline: 2px solid var(--accent); outline-offset: 8px; }
+
+/* 第一批職業：卡片不變，拿掉格線，像繪本裡排在紙上的小圖 */
+.home-book .job-list { background: none; border: 0; gap: 52px 44px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 250px), 1fr)); }
+.home-book .job { background: none; padding: 0; }
+.home-book .job .card-link:focus-visible::after { outline-offset: 10px; }
+
+/* 一個場景：第一個攤開成跨頁（左頁圖、右頁字），後面排成一列小圖；每張圖都連到自己的職業頁 */
+.hb-scenes { max-width: 1320px; margin: 0 auto 120px; padding-top: 72px; }
+.hb-shelf { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 44px 40px; }
+.hb-scene-pic { width: 100%; aspect-ratio: 3 / 2; }
+.hb-scene h3 { font-size: 18px; font-weight: 600; line-height: 1.5; margin: 10px 0 0; }
+.hb-scene h3 a { text-decoration: none; }
+.hb-scene.is-open { grid-column: 1 / -1; display: grid; grid-template-columns: minmax(0, 1.85fr) minmax(15em, 1fr); gap: 28px 56px; align-items: center; margin-bottom: 20px; }
+.hb-scene.is-open h3 { font-size: clamp(26px, 3vw, 34px); margin: 0 0 18px; }
+.hb-scene-text { font-size: 19px; line-height: 2.05; margin: 0; }
+[lang="en"] .hb-scene-text { font-size: 18px; line-height: 1.8; }
+
+/* 繼續往下看：數字＋蠟筆行李牌＋一句說明，整塊可點 */
+.hb-explore { max-width: 1320px; margin: 0 auto 40px; padding-top: 72px; }
+.hb-doors { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); gap: 44px 48px; }
+.hb-n { font: 600 44px/1 var(--sans); color: var(--accent); letter-spacing: -0.02em; margin: 0 0 16px; }
+.hb-n small { font-size: 13px; font-weight: 400; color: var(--muted); margin-left: 6px; letter-spacing: 0; }
+.hb-door h3 { margin: 0 0 10px; font-size: 18px; font-weight: 600; }
+.hb-door h3 a { text-decoration: none; }
+.hb-tag { position: relative; isolation: isolate; display: inline-block; padding: 10px 20px; margin-left: -6px; font-family: var(--sans); }
+.hb-tag::before { content: ''; position: absolute; inset: 0; z-index: -1; background: var(--c); opacity: 0.42; transition: opacity 0.15s;
+  -webkit-mask: url(/illustrations/ui/crayon.webp) center / 100% 100% no-repeat; mask: url(/illustrations/ui/crayon.webp) center / 100% 100% no-repeat; }
+.hb-door:hover .hb-tag::before, .hb-door:focus-within .hb-tag::before { opacity: 0.62; }
+.hb-door > p:last-child { margin: 0; font-family: var(--sans); font-size: 15px; line-height: 1.75; color: var(--muted); }
+
+@media (max-width: 900px) {
+  .hb-scene.is-open { grid-template-columns: 1fr; }
+  .hb-shelf { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 32px 20px; }
+}
+@media (max-width: 600px) {
+  .hb-scenes { margin-bottom: 88px; padding-top: 56px; }
+  .hb-scene h3 { font-size: 16px; }
+  .hb-scene-text { font-size: 17.5px; line-height: 1.95; }
+  .home-book .job-list { gap: 40px; }
+}
