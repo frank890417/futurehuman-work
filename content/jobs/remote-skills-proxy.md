@@ -32,7 +32,7 @@ zh-TW:
     - "一天接三座城市的工作，晚飯常常吃到一半，又被叫回去戴上顯示器。"
     - "學校的孩子跟著機器人學焊接，手上沒有拿過一次焊槍。他擔心他們以後只會看，不會做。"
   timeline:
-    now: "今天，國際勞工組織的研究沒有把水管師傅、電工、焊接工和堆高機司機列為生成式 AI 曝露職業。四種工作裡最難交給 AI 的，分別是安裝熱水器和鋪設排水管、剪線和接線、實際用氣焊或電焊接合金屬、操作堆高機裝卸堆疊。已經有人戴著 VR 頭盔遙控機器人，把摺衣服、搬箱子這些動作一次一次示範，產生訓練資料。"
+    now: "今天，國際勞工組織的研究沒有把水管師傅、電工、焊接工和堆高機司機列為生成式 AI 曝露職業，四種工作裡最難交給 AI 的，分別是安裝熱水器和鋪設排水管、剪線和接線、實際用氣焊或電焊接合金屬、操作堆高機裝卸堆疊。已經有人戴著 VR 頭盔遙控機器人，把摺衣服、搬箱子這些動作一次一次示範，產生訓練資料。"
     emerging: "有一家水電行讓膝蓋不好的老師傅坐在店裡，戴上頭戴顯示器，操控另一座城市的機器人修管線。客人一開始不放心，後來打電話來，指定要那位老師傅。"
     established: "遠端技藝師變成一種要考證照的工作。機器人每接一次遠端維修，都要記下是哪一位師傅在操控，按時計費，出了事照證照追責任。"
     after: "等到機器人自己學會大部分的修法，技藝師改去教它們最後那一點。他一年只接幾次，都是別人修不好、只有老師傅聽得出毛病的那種。"
@@ -71,7 +71,7 @@ en:
     - "Taking jobs in three cities a day, he is often called back to his headset halfway through dinner."
     - "Children at the school learn welding from a robot and never hold a torch themselves. He worries they'll only ever watch, never do."
   timeline:
-    now: "Today, the International Labour Organization's research does not class plumbers, building electricians, welders or lifting truck operators as exposed to generative AI. The tasks hardest to hand to AI in each are installing water heaters and laying drains, cutting and connecting wire, joining metal with gas or electric arc, and operating the truck to load and stack goods. People already put on VR headsets to operate robots remotely, demonstrating tasks like folding clothes and moving boxes over and over to produce training data."
+    now: "Today, the International Labour Organization's research does not class plumbers, building electricians, welders or lifting truck operators as exposed to generative AI, and the tasks hardest to hand to AI in each are installing water heaters and laying drains, cutting and connecting wire, joining metal with gas or electric arc, and operating the truck to load and stack goods. People already put on VR headsets to operate robots remotely, demonstrating tasks like folding clothes and moving boxes over and over to produce training data."
     emerging: "A plumbing and electrical shop sits a master with bad knees in the shop wearing a headset, steering a robot to fix pipes in another city. Customers are wary at first, then start ringing up and asking for him by name."
     established: "Remote skills proxy becomes a licensed trade. Every remote repair a robot takes on records which master was at the controls, the work is billed by the hour, and if something goes wrong, responsibility follows the licence."
     after: "Once robots have learned most repairs by themselves, the proxy turns to teaching them the last little bit. He takes on only a few jobs a year, the ones nobody else can fix, where only an old hand can hear what's wrong."

@@ -32,7 +32,7 @@ zh-TW:
     - "電網的規則一年改好幾次。她才跟鄰居解釋完一遍，下個月又得重講。"
     - "鄰居信得過她，電出了問題就打給她，半夜家裡跳電也打。"
   timeline:
-    now: "今天，國際勞工組織的研究沒有把電工和土木工程師列為曝露職業，把電子工程師列為中度曝露。三種工作裡最難交給 AI 的，分別是剪線和接線、監督既有結構的維修和安全、建立安全標準並督導電子系統的維修。AI 資料中心已經需要專門的技師，配置高密度的電力系統。"
+    now: "今天，國際勞工組織的研究沒有把電工和土木工程師列為曝露職業，把電子工程師列為中度曝露，三種工作裡最難交給 AI 的，分別是剪線和接線、監督既有結構的維修和安全、建立安全標準並督導電子系統的維修。AI 資料中心已經需要專門的技師，配置高密度的電力系統。"
     emerging: "有社區在活動中心的屋頂裝了太陽能板，請一位做過電工的住戶，幫忙排誰家什麼時候用電。颱風那一晚，整條街只有這個社區的路燈亮著，隔壁的里長隔天就來敲門。"
     established: "社區能源管家變成管委會和里辦公處的固定職位，跟社區的管理員一樣領薪水。電力公司要調整一個社區的供電，先找她開會，她再把結果貼到公布欄上。"
     after: "等到每一棟房子都會自己買電、賣電，管家的工作變成調解。誰家的電先用、颱風夜先顧誰，機器算得出來，還是要有人出面跟大家講清楚。"
@@ -71,7 +71,7 @@ en:
     - "The grid rules change several times a year. She has only just finished explaining them to the neighbours when next month she has to start again."
     - "The neighbours trust her, so whenever the power plays up they ring her, even when a fuse trips at home in the middle of the night."
   timeline:
-    now: "Today, the International Labour Organization's research does not class building electricians or civil engineers as exposed, and places electronics engineers at a moderate level. The tasks hardest to hand to AI in each are cutting and connecting wire, directing the maintenance and safety of existing structures, and setting safety standards and directing maintenance of electronic systems. AI data centres already need specialist technicians to wire high-density power systems."
+    now: "Today, the International Labour Organization's research does not class building electricians or civil engineers as exposed, and places electronics engineers at a moderate level, and the tasks hardest to hand to AI in each are cutting and connecting wire, directing the maintenance and safety of existing structures, and setting safety standards and directing maintenance of electronic systems. AI data centres already need specialist technicians to wire high-density power systems."
     emerging: "A neighbourhood puts solar panels on the roof of its community hall and asks a resident who used to be an electrician to help schedule which households use power when. On the night of a typhoon, theirs are the only streetlights still on along the road, and the next morning the chief of the neighbourhood next door comes knocking."
     established: "Community energy steward becomes a permanent post for residents' committees and neighbourhood offices, salaried like the building caretaker. When the power company wants to change a neighbourhood's supply, it meets her first, and she pins the outcome up on the noticeboard."
     after: "Once every building buys and sells its own power, the steward's job becomes mediation. Machines can work out whose power gets used first and who is looked after first on a typhoon night, but someone still has to stand up and explain it to everyone."
