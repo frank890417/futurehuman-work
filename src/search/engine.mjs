@@ -48,11 +48,32 @@ export function highlightHtml(text, q) {
 }
 
 const isLow = code => code >= 0xdc00 && code <= 0xdfff
+// 英文摘要不要從字中間切（「…nd updates」）：切點落在拉丁字母或數字中間時，起點往後、終點往前對齊到空白。
+// 中文字與字之間本來就可以切，不受影響
+const LATIN_CH = /[A-Za-z0-9À-ɏ'’-]/
+const inLatinWord = (text, at) => at > 0 && at < text.length && LATIN_CH.test(text[at - 1]) && LATIN_CH.test(text[at])
+function alignStart(text, start, limit) {
+  if (!inLatinWord(text, start)) return start
+  let s = start
+  while (s < limit && LATIN_CH.test(text[s])) s++
+  while (s < limit && /\s/.test(text[s])) s++
+  return s
+}
+function alignEnd(text, end, floor) {
+  if (!inLatinWord(text, end)) return end
+  let e = end
+  while (e > floor && LATIN_CH.test(text[e - 1])) e--
+  while (e > floor && /\s/.test(text[e - 1])) e--
+  return e > floor ? e : end
+}
+
 function windowAround(text, index, span, lead = 24) {
   let start = Math.max(0, index - lead)
   let end = Math.min(text.length, start + span)
   if (start > 0 && isLow(text.charCodeAt(start))) start++
   if (end < text.length && isLow(text.charCodeAt(end))) end--
+  start = alignStart(text, start, index)
+  end = alignEnd(text, end, Math.min(index + 20, end))
   return (start > 0 ? '…' : '') + text.slice(start, end) + (end < text.length ? '…' : '')
 }
 
@@ -65,7 +86,7 @@ export function makeSnippet(doc, q, span = 150) {
     if (at >= 0) return highlightHtml(windowAround(text, at, span), q)
   }
   const fallback = doc.d || doc.x || ''
-  return escapeHtml(fallback.length > span ? fallback.slice(0, span) + '…' : fallback)
+  return escapeHtml(fallback.length > span ? fallback.slice(0, alignEnd(fallback, span, span >> 1)) + '…' : fallback)
 }
 
 export function createEngine(docs) {

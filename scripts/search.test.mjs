@@ -125,6 +125,27 @@ test('英文標亮從字首比：打完的詞要整個字，最後一個詞可�
   assert.equal(highlightHtml('Career and care homes', 'care home'), 'Career and <mark>care</mark> <mark>home</mark>s')
   assert.equal(highlightHtml('translators', 'transl'), '<mark>transl</mark>ators')
 })
+test('英文摘要不從字中間切：頭尾都是完整的字', () => {
+  const words = 'lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt ut labore et dolore magna aliqua'
+  const text = `${words} ${words} firmware ${words} ${words}`
+  const plain = s => s.replace(/<\/?mark>/g, '')
+  const ok = new Set([...words.split(' '), 'firmware'])
+  for (const span of [60, 90, 150]) {
+    const tokens = plain(makeSnippet({ d: text, x: '' }, 'firmware', span)).replace(/^…|…$/g, '').trim().split(/\s+/)
+    assert.ok(tokens.every(t => ok.has(t)), `${span}: ${tokens.join(' ')}`)
+    assert.ok(tokens.includes('firmware'))
+  }
+  // 真的索引：切出來的頭尾要是原文裡的整個字
+  const whole = (src, tok, atStart) => new RegExp(atStart ? `(^|[^A-Za-z0-9])${tok.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}` : `${tok.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}([^A-Za-z0-9]|$)`).test(src)
+  for (const q of ['robot', 'care home', 'teacher', 'translator', 'nurse', 'climate']) {
+    for (const r of en.search(q, { limit: 40 })) {
+      const s = plain(r.snippet).replace(/&amp;/g, '&').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"').replace(/&#39;/g, "'")
+      const src = `${r.doc.d} ${r.doc.x ?? ''}`
+      if (s.startsWith('…')) { const first = s.slice(1).match(/^[A-Za-z0-9]+/)?.[0]; if (first) assert.ok(whole(src, first, true), `${q} ${r.doc.i} 開頭「${s.slice(0, 30)}」`) }
+      if (s.endsWith('…')) { const last = s.slice(0, -1).match(/[A-Za-z0-9]+$/)?.[0]; if (last) assert.ok(whole(src, last, false), `${q} ${r.doc.i} 結尾「${s.slice(-30)}」`) }
+    }
+  }
+})
 test('分組：依類型、組內保留順序、每組上限', () => {
   const r = zh.rank('機器人')
   const g = groupResults(r, { perGroup: 2 })
