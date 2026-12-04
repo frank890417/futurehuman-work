@@ -7,7 +7,9 @@ body:
     attributes:
       value: |
         謝謝你！只會寫中文或英文其中一種也可以，我們會補另一種。收錄原則見 [CONTRIBUTING.md](https://github.com/frank890417/futurehuman-work/blob/main/CONTRIBUTING.md)。
+        未來職業是想像，收錄時頁面會標明是推想。這裡填的內容是公開的，不要放電話、信箱這類個人資料。
         Thanks! Writing in just one language is fine; we'll add the other.
+        Future jobs are imagined, and the page will say so. What you write here is public; leave out personal details.
   - type: input
     id: name
     attributes:

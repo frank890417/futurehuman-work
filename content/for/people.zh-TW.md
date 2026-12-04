@@ -31,4 +31,4 @@ cta: 從你的工作出發
 
 ## 你也可以一起寫
 
-想到一個未來職業、看到一個正在出現的新工作，或發現哪裡寫錯了，寫信到 [hello@futurehuman.work](mailto:hello@futurehuman.work)。收錄的原則是：事實要有出處、想像要標明、不放個人資料。
+想到一個未來職業、看到一個正在出現的新工作，或發現哪裡寫錯了，看[一起寫這個網站](/for/contributors/)，或直接寫信到 [hello@futurehuman.work](mailto:hello@futurehuman.work)。收錄的原則是：事實要有出處、想像要標明、不放個人資料。

@@ -87,8 +87,9 @@ export function buildContent() {
   const ui = JSON.parse(fs.readFileSync(C('ui.json'), 'utf8'))
   const map = JSON.parse(fs.readFileSync(C('engineer-map.json'), 'utf8'))
 
-  // 說明書（給人、給企業、給 AI 代理）：content/for/<id>.<語言>.md，每一份都要有兩種語言
-  const GUIDES = ['people', 'companies', 'agents']
+  // 說明書（給人、給企業、給 AI 代理、一起寫的人）：content/for/<id>.<語言>.md，每一份都要有兩種語言
+  // 首頁「這裡是給誰的」只放前三份（src/content.ts 的 GUIDE_IDS）。contributors 從頁尾與「給人」那頁連過去
+  const GUIDES = ['people', 'companies', 'agents', 'contributors']
   const guides = {}
   for (const id of GUIDES) {
     guides[id] = {}

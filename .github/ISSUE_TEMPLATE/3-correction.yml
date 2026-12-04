@@ -1,0 +1,59 @@
+name: 更正或補來源 / Correction or source
+description: 數字錯了、出處失效、缺出處、翻譯不自然 / A wrong number, a dead or missing source, an awkward translation
+title: "[更正] "
+labels: ["correction"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        這裡填的內容是公開的，不要放電話、信箱這類個人資料。收錄原則見 [CONTRIBUTING.md](https://github.com/frank890417/futurehuman-work/blob/main/CONTRIBUTING.md)。
+        What you write here is public; leave out personal details.
+  - type: dropdown
+    id: kind
+    attributes:
+      label: 哪一種 / What kind
+      options:
+        - 數字或事實錯了 / A number or fact is wrong
+        - 出處失效或指錯頁 / A source link is dead or points to the wrong page
+        - 這一句缺出處，我有一個 / A claim has no source, and I have one
+        - 翻譯或用字不自然 / The translation or wording is awkward
+        - 錯字或其他 / A typo or something else
+    validations:
+      required: true
+  - type: input
+    id: page
+    attributes:
+      label: 哪一頁（貼網址）/ Which page (URL)
+      placeholder: https://futurehuman.work/...
+    validations:
+      required: true
+  - type: textarea
+    id: current
+    attributes:
+      label: 現在寫的是 / What it says now
+      description: 照頁面原文貼上那一句 / Paste the sentence as it appears
+    validations:
+      required: true
+  - type: textarea
+    id: correct
+    attributes:
+      label: 應該是 / What it should say
+      description: 補來源的話，寫這一句需要的出處就好 / If you are adding a source, just say which claim it supports
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: 依據（出處網址，指到具體頁面）/ Evidence (a link to the specific page)
+      description: 引用原文時一字不改，附上作者與日期 / Quote the source exactly, with author and date
+      placeholder: |
+        - https://...
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: 確認 / Confirm
+      options:
+        - label: 出處是公開可查的，沒有放個人資料 / The source is public and I included no personal data
+          required: true
+        - label: 我同意這份投稿以 CC BY 4.0 授權 / I agree to license this contribution under CC BY 4.0
+          required: true

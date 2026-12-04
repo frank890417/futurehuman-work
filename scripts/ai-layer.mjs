@@ -76,7 +76,8 @@ fs.writeFileSync(path.join(DIST, 'ai', 'manifest.json'), JSON.stringify({
 // llms.txt：主要頁面兩種語言，各一句說明（說明取該頁自己的 description，不另寫一份）
 const { jobs, occupations, emerging, findings, openings } = CONTENT
 const mainPages = ['home', 'guide', 'tree', 'atlas', 'emerging', 'openings', 'future', 'report']
-const listed = mainPages.flatMap(pg => ROUTES.filter(r => r.page === pg))
+// 投稿說明（/for/contributors/）是給人的：llms.txt 有 5,000 字元上限，不放在 Read 段的長描述裡，改在 Query 段用一行短連結列出
+const listed = mainPages.flatMap(pg => ROUTES.filter(r => r.page === pg && !(r.page === 'guide' && r.slug === 'contributors')))
 const desc = r => { const m = fs.readFileSync(path.join(DIST, r.path.slice(1), 'index.html'), 'utf8').match(/<meta name="description" content="([^"]*)"/)?.[1] ?? ''; return m.replace(/&quot;/g, '"').replace(/&amp;/g, '&').replace(/&#39;/g, "'") }
 const line = r => `- [${og(r.path).title}](${SITE}${r.path}): ${desc(r)} Markdown: ${SITE}${mdFile(r.path)}`
 const llms = `# futurehuman.work / 未來世界的人類職業
@@ -93,6 +94,7 @@ ${listed.filter(r => r.locale !== 'en').map(r => `- [${og(r.path).title}](${SITE
 
 ## Query
 - [Agent guide](${SITE}/en/for/agents/): how to read this site on behalf of a person, and how to cite it.
+- [Contribute](${SITE}/en/for/contributors/) / [一起寫](${SITE}/for/contributors/): how people send future jobs, sources and corrections.
 - [Site search](${SITE}/en/search/) / [搜尋](${SITE}/search/): add ?q=<words>. It runs in the browser for people; agents should read the data below.
 - Data: ${Object.keys(data).map(f => `[${f}](${SITE}/ai/data/${f})`).join(', ')}.
 - [Manifest](${SITE}/ai/manifest.json): every page with language, Markdown URL and modified time (${pages.length} pages).

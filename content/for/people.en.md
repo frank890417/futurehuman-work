@@ -31,4 +31,4 @@ The [openings board](/en/openings/) is checked by a script every week and only l
 
 ## Write it with us
 
-If you have an idea for a future job, have spotted a new kind of work, or found a mistake, write to [hello@futurehuman.work](mailto:hello@futurehuman.work). What we include: facts with sources, imagination labelled as imagination, no personal data.
+If you have an idea for a future job, have spotted a new kind of work, or found a mistake, see [Write it with us](/en/for/contributors/) or write to [hello@futurehuman.work](mailto:hello@futurehuman.work). What we include: facts with sources, imagination labelled as imagination, no personal data.

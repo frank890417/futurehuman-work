@@ -4,25 +4,32 @@ futurehuman.work 是吳哲宇與 Jenny 的藝術嘗試，記錄 AI 時代人類�
 
 *English below.*
 
-## 可以投稿的四種東西
+## 可以投稿的五種東西
 
 | 你想做的 | 怎麼投 | 需要什麼 |
 |---|---|---|
 | **提一個未來職業**（還沒出現、你想像的） | 開一個「提一個未來職業」的 Issue | 名字、這個人一天在做什麼、為什麼還需要人 |
 | **回報一個正在出現的職業**（已經真的有人在做） | 開一個「回報正在出現的職業」的 Issue | 至少一個公開出處：徵才頁、公司公告、報告或新聞 |
-| **更正資料**（數字錯了、出處失效、翻譯不自然） | 開一個「更正資料」的 Issue | 哪一頁、哪一句、正確的是什麼、依據 |
+| **更正或補來源**（數字錯了、出處失效、缺出處、翻譯不自然） | 開一個「更正或補來源」的 Issue | 哪一頁、哪一句、正確的是什麼、依據 |
+| **一般回饋**（建議、看不懂的地方、網站壞了） | 開一個「一般回饋」的 Issue | 想說的事。網站壞了的話，附上裝置與瀏覽器 |
 | **直接改內容** | 開 Pull Request | 照下面「直接改檔案」的格式 |
 
-不會用 GitHub 也沒關係，開 Issue 只要填表單，不用寫程式。開不了 Issue（repo 目前是私人的）或想直接談，寫信到 hello@futurehuman.work。企業刊登職缺的方式在網站的 /for/companies/。
+不會用 GitHub 也沒關係，開 Issue 只要填表單，不用寫程式，需要的只是一個免費的 GitHub 帳號。Issue 裡填的內容是公開的，電話、信箱這類個人資料不要寫進去。沒有帳號或想直接談，寫信到 hello@futurehuman.work（網站上的說明在 https://futurehuman.work/for/contributors/ ）。企業刊登職缺的方式在網站的 /for/companies/。
 
 ## 收錄的原則
 
 1. **事實要有出處。** 數字、引言、「某公司已經在徵這個職位」這類說法，都要附可以點開的公開來源，網址要指到具體頁面，不要只給首頁。網站會把出處排成論文式的腳註。
-2. **想像要標明是想像。** 未來職業是推想，頁面上會寫清楚。不寫成預測，也不放沒有出處的統計數字。
+2. **推測要標成推測。** 未來職業是推想，頁面上會寫清楚。不寫成預測，也不放沒有出處的統計數字。
 3. **不要放個人資料。** 不寫私人的姓名、聯絡方式、雇主內部資訊。寫到真實的人或公司，要是公開可查的事。
 4. **兩種語言。** 每份內容都要有繁體中文（台灣用語）和英文。只會寫一種也可以投，我們會補另一種，補完請你看過。
 5. **用 AI 協助可以，請說一聲。** 這個網站本身大量用 AI 協助研究與撰寫，我們不排斥，只希望在投稿裡寫明哪些部分是 AI 起草的，事實部分請自己核對過出處。
-6. **引句要是真的。** 引號裡的話一定是本人說過或寫過的，附上時間與出處。
+6. **引句要查得到。** 引號裡的話一定是本人說過或寫過的，一字不改，附上誰說的、時間與出處網址。讀者點開出處，要對得到那一句。
+
+## 寫作標準
+
+- 文字照 [`content/WRITING.md`](content/WRITING.md)：淺而有味、寫看得見的、不替讀者下結論。中文用台灣用語，不用分號、破折號、驚嘆號，不用「您」。
+- 未來職業頁有哪些區塊、各寫多少、哪些段落要標成想像，照 [`content/JOB-SECTIONS.md`](content/JOB-SECTIONS.md)。
+- 兩份文件裡「建置會擋的」那幾條，`npm run build` 會自動檢查。
 
 收到之後，哲宇或 Jenny 會看過、可能改寫，收錄時會在職業頁標上提出者的名字（你可以選擇用暱稱或不具名）。
 
@@ -76,25 +83,32 @@ futurehuman.work 是吳哲宇與 Jenny 的藝術嘗試，記錄 AI 時代人類�
 
 futurehuman.work is an art experiment by Che-Yu Wu and Jenny that records how human work is changing in the AI era. You're welcome to write it with us.
 
-### Four things you can contribute
+### Five things you can contribute
 
 | What | How | What we need |
 |---|---|---|
 | **Propose a future job** (imagined, not yet real) | Open a "Propose a future job" issue | A name, what a day in the job looks like, why people are still needed |
 | **Report an emerging job** (people already do it) | Open a "Report an emerging job" issue | At least one public source: a job posting, company announcement, report or news story |
-| **Correct something** (a wrong number, a dead link, awkward translation) | Open a "Correction" issue | Which page, which sentence, what is correct, and your evidence |
+| **Correct something or add a source** (a wrong number, a dead or missing source, awkward translation) | Open a "Correction or source" issue | Which page, which sentence, what is correct, and your evidence |
+| **General feedback** (a suggestion, something unclear, something broken) | Open a "General feedback" issue | What you want to tell us; for something broken, your device and browser |
 | **Edit content directly** | Open a pull request | Follow the format in "Editing files directly" above |
 
-If you cannot open an issue (the repository is private for now) or would rather talk, write to hello@futurehuman.work. Companies listing a job: see /en/for/companies/ on the site.
+Opening an issue only takes a free GitHub account and filling in a form. What you write in an issue is public, so leave out phone numbers, emails and other personal details. Without an account, or if you would rather talk, write to hello@futurehuman.work (the site's guide is at https://futurehuman.work/en/for/contributors/ ). Companies listing a job: see /en/for/companies/ on the site.
 
 ### Principles
 
 1. **Facts need sources.** Numbers, quotations and claims like "companies are hiring for this" need a public link to a specific page. The site renders sources as academic-style footnotes.
-2. **Label imagination as imagination.** Future jobs are speculation and the site says so. Don't present them as predictions or attach unsourced statistics.
+2. **Label speculation as speculation.** Future jobs are speculation and the site says so. Don't present them as predictions or attach unsourced statistics.
 3. **No personal data.** No private names, contact details or confidential employer information. Anything about real people or companies must be publicly verifiable.
 4. **Both languages.** Every entry needs Traditional Chinese (Taiwan usage) and English. If you can only write one, send it anyway and we'll add the other for you to check.
 5. **AI assistance is fine, just say so.** This site is itself researched and written with heavy AI assistance. Tell us which parts were AI-drafted and check the facts against their sources yourself.
-6. **Quotations must be real.** Anything in quotation marks must be something the person actually said or wrote, with date and source.
+6. **Quotations must be checkable.** Anything in quotation marks must be something the person actually said or wrote, word for word, with who, when and a link to the source. A reader who opens it should find the same sentence.
+
+### Writing standards
+
+- Text follows [`content/WRITING.md`](content/WRITING.md) (written in Chinese): plain words, concrete things you can see, no conclusions drawn for the reader. English uses British spelling, like the rest of the site.
+- The sections of a future-job page, their length and which ones are labelled as imagined are in [`content/JOB-SECTIONS.md`](content/JOB-SECTIONS.md).
+- `npm run build` checks the rules marked as enforced in both files.
 
 Che-Yu or Jenny will review, may edit, and will credit you on the job's page (a nickname or no name is fine).
 
