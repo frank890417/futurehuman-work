@@ -30,7 +30,7 @@ zh-TW:
     - "兩個鄰居在共餐的時候為了巷口停車吵起來。她牽的線，有時候也會打結。"
     - "補助的單位要她交成果，問這個月多了幾段關係。她不知道一段關係要怎麼數。"
   timeline:
-    now: "今天，國際勞工組織的研究沒有把社工師列為曝露職業，評估門市店長的曝露度很低，把市場與夜市攤商列為低度曝露。三種工作裡最難交給 AI 的，分別是親自到場保護兒童和高風險個案、檢查退貨並決定怎麼處理、搭攤收攤和搬貨陳列。攤商的工作裡，記帳和記錄庫存的評分最高。"
+    now: "今天，國際勞工組織的研究沒有把社工師列為曝露職業，評估門市店長的曝露度很低，把市場與夜市攤商列為低度曝露，三種工作裡最難交給 AI 的，分別是親自到場保護兒童和高風險個案、檢查退貨並決定怎麼處理、搭攤收攤和搬貨陳列。攤商的工作裡，記帳和記錄庫存的評分最高。"
     emerging: "有里長請一位收了攤的市場阿姨，每個月在公園辦一次共餐，順便記下誰家需要幫忙、誰會做什麼。來的人越來越多，附近的社區開始問她，能不能也去辦一次。"
     established: "鄰里織網人變成社區發展協會和里辦公處的固定職位，跟巡守隊一樣排進社區的經費。她按社區收費，每一季交一本筆記，裡面寫的是誰認識了誰。"
     after: "等到 AI 可以替一條街排好共餐和交換的時間，織網人改去照顧那些斷掉的線。吵過架的鄰居、搬走又搬回來的人，都要她親自再牽一次。"
@@ -68,7 +68,7 @@ en:
     - "Two neighbours start arguing over parking in the lane in the middle of a shared meal. The threads she ties sometimes get tangled."
     - "The funder wants results and asks how many new relationships there were this month. She doesn't know how to count a relationship."
   timeline:
-    now: "Today, the International Labour Organization's research does not class social workers as exposed, rates shop supervisors as minimally exposed and places stall and market salespersons at a low level. The tasks hardest to hand to AI in each are being there in person to protect children and people at risk, examining returned goods and deciding what to do with them, and setting up stalls, hauling goods and displaying them. For stallholders, keeping accounts and stock records scores highest."
+    now: "Today, the International Labour Organization's research does not class social workers as exposed, rates shop supervisors as minimally exposed and places stall and market salespersons at a low level, and the tasks hardest to hand to AI in each are being there in person to protect children and people at risk, examining returned goods and deciding what to do with them, and setting up stalls, hauling goods and displaying them. For stallholders, keeping accounts and stock records scores highest."
     emerging: "A neighbourhood chief asks a woman who has packed up her market stall for good to hold a shared lunch in the park once a month, and to note while she's there whose household needs help and who can do what. More and more people come, and nearby neighbourhoods start asking if she'll run one for them too."
     established: "Neighbourhood weavers become permanent posts at community associations and neighbourhood offices, budgeted for like the volunteer night patrol. She charges per neighbourhood and hands in a notebook every quarter recording who has come to know whom."
     after: "Once AI can schedule a street's shared meals and swaps, the weaver turns to the threads that have snapped. Neighbours who have fallen out, people who moved away and came back, she has to tie them in again herself."

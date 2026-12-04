@@ -32,7 +32,7 @@ zh-TW:
     - "新角色才排好三個月，系統又更新一次，她排的那張表就得重來。"
     - "有人做了十年的事被交給 AI，他嘴上說好，隔天就把辭呈放在組長桌上。"
   timeline:
-    now: "今天，國際勞工組織的研究把管理顧問列為中度曝露，寫作業手冊、分析流程圖和做工作研究最容易交給 AI，跟各層級員工訪談、到現場觀察的評分最低。人資助理被列為最高的第 4 級曝露，總經理的整體曝露度很低，為重大決策負最後責任還是得由人來扛。已經有人專門在公司裡推動員工使用 AI、重新設計工作流程，也有客服專員專門在 AI 客服之後，接手需要判斷的案件。"
+    now: "今天，國際勞工組織的研究把管理顧問列為中度曝露，寫作業手冊、分析流程圖和做工作研究最容易交給 AI，跟各層級員工訪談、到現場觀察的評分最低，總經理的整體曝露度很低，為重大決策負最後責任還是得由人來扛。已經有人專門在公司裡推動員工使用 AI、重新設計工作流程，也有客服專員專門在 AI 客服之後，接手需要判斷的案件。"
     emerging: "有客服中心請一位做過管理顧問的人，跟組員一起把每天的工作寫在卡片上，一張一張決定去留。組員自己挑新的分工，那一組留下來的人最多，總公司開始派她去別的分店。"
     established: "導入 AI 以前，公司要先請工作重設計師把每個職位拆開、重組，寫成一張分工表，員工代表要在上面簽名。她按團隊收費，半年後回來看一次，表上的人還做不做得下去。"
     after: "等到 AI 每隔幾個月就多一樣本事，分工表沒辦法一次排好。重設計師變成團隊裡固定的人，每一季跟大家把卡片重新貼一次。"
@@ -71,7 +71,7 @@ en:
     - "Three months after the new roles are set, the software updates again and her whole chart has to be redone."
     - "Someone's ten years of work goes to AI. He says that's fine, and the next day his resignation is on the team leader's desk."
   timeline:
-    now: "Today, the International Labour Organization's research places management analysts at a moderate exposure level, with drafting manuals, analysing workflow charts and work studies the most exposed tasks and talking with staff and observing work at every level the least. Personnel clerks are in Gradient 4, the highest level, while managing directors are rated as minimally exposed overall and still carry final responsibility for major decisions. There are already people whose job is to drive staff adoption of AI inside a company and redesign its workflows, and support agents who take over the cases that need judgement after AI support."
+    now: "Today, the International Labour Organization's research places management analysts at a moderate exposure level, with drafting manuals, analysing workflow charts and work studies the most exposed tasks and talking with staff and observing work at every level the least, and rates managing directors as minimally exposed overall, with final responsibility for major decisions still carried by people. There are already people whose job is to drive staff adoption of AI inside a company and redesign its workflows, and support agents who take over the cases that need judgement after AI support."
     emerging: "A customer support centre brings in someone who used to be a management consultant to write the team's daily work on cards with them and decide, card by card, what stays. The team picks its own new split of work, more of them stay than on any other team, and head office starts sending her to other branches."
     established: "Before bringing in AI, a company has to ask a work redesigner to take every role apart and put it back together as a division-of-work chart, signed by a staff representative. She charges per team and comes back six months later to see whether the people on the chart are still managing."
     after: "Once AI picks up a new skill every few months, the chart can't be set once and left. The redesigner becomes a permanent member of the team, and every quarter they stick the cards up again together."

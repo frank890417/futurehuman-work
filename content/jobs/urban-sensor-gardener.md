@@ -30,7 +30,7 @@ zh-TW:
     - "一個人顧一整區，夏天中午跪在太陽底下挖溝，膝蓋一年比一年痛。"
     - "有人想砍掉擋住感測器的樹，有人想拆掉擋住樹長大的感測器，兩邊都來找他。"
   timeline:
-    now: "今天，國際勞工組織的研究沒有把園藝師、庭園維護工和電工列為生成式 AI 曝露職業。庭園維護工的每一項任務評分都很低，澆水除草、割草都需要人在現場做。園藝師和電工最難交給 AI 的，分別是育苗和扦插、剪線和接線。"
+    now: "今天，國際勞工組織的研究沒有把園藝師、庭園維護工和電工列為生成式 AI 曝露職業，庭園維護工的每一項任務評分都很低，澆水除草、割草都需要人在現場做。園藝師和電工最難交給 AI 的，分別是育苗和扦插、剪線和接線。"
     emerging: "有區公所請一位做了三十年的老園丁，順便照顧行道樹上那些常常沒電的感測器。他換電池的時候也修枝、補土，那條路的感測器壞得最少，別區開始來問他怎麼做。"
     established: "城市感測園丁變成公所和公園管理單位的固定職位，一個人負責一區。感測器、充電樁和行道樹寫在同一張巡查表上，他每週走一輪，壞了什麼、長了什麼都記下來。"
     after: "等到感測器會自己發電、自己回報故障，園丁的工作就剩下會長的那一半。樹根、藤蔓和鳥巢不照說明書走，還是要他一棵一棵去看。"
@@ -67,9 +67,9 @@ en:
     - "One person covers a whole district. Kneeling in the summer midday sun to dig channels, his knees hurt more each year."
     - "Some people want to cut down the tree blocking the sensor. Others want to take down the sensor blocking the tree. Both come to him."
   timeline:
-    now: "Today, the International Labour Organization's research does not class gardeners and nursery growers, garden and horticultural labourers or building electricians as exposed to generative AI. Every task of a garden labourer scores low, and watering, weeding and mowing are done on site. For gardeners and electricians, the tasks hardest to hand to AI are raising plants from seeds and cuttings, and cutting and connecting wire."
+    now: "Today, the International Labour Organization's research does not class gardeners and nursery growers, garden and horticultural labourers or building electricians as exposed to generative AI, and every task of a garden labourer scores low, with watering, weeding and mowing done on site. For gardeners and electricians, the tasks hardest to hand to AI are raising plants from seeds and cuttings, and cutting and connecting wire."
     emerging: "A district office asks an old gardener with thirty years in the job to keep an eye on the sensors in the street trees that keep running flat. He prunes and tops up the soil while changing batteries, his street has the fewest broken sensors, and other districts start asking how he does it."
-    established: "Urban sensor gardeners become permanent posts at district offices and park departments, one person per district. Sensors, chargers and street trees go on the same inspection sheet. He walks the round every week and notes what has broken and what has grown."
+    established: "Urban sensor gardeners become permanent posts at district offices and park departments, one person per district, with sensors, chargers and street trees on the same inspection sheet. He walks the round every week and notes what has broken and what has grown."
     after: "Once sensors power themselves and report their own faults, the gardener is left with the half that grows. Roots, creepers and nests don't follow the manual, so he still has to go and look, tree by tree."
   roots:
     gardener: "Knowing which season a tree can be pruned in, and which node to cut at so the wound heals over."
