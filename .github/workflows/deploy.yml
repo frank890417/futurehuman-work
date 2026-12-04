@@ -39,15 +39,17 @@ jobs:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
 
+      # 兩邊都先濾掉 Cloudflare AI Search 插的 <meta name="agent:…">（只濾這種，規則與反例在 scripts/agent-meta*.mjs），
+      # 其他差異照樣失敗。2026-12-04 16:01 哲宇同意（回總管「好」）。
       - name: 確認線上是這一版
         if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
         run: |
           for p in / /en/; do
-            want=$(sha256sum "dist${p}index.html" | cut -d' ' -f1)
+            want=$(node scripts/agent-meta.mjs < "dist${p}index.html" | sha256sum | cut -d' ' -f1)
             ok=0
             for i in 1 2 3 4 5 6; do
               sleep 8
-              got=$(curl -s "https://futurehuman.work${p}?v=${GITHUB_SHA}" | sha256sum | cut -d' ' -f1)
+              got=$(curl -s "https://futurehuman.work${p}?v=${GITHUB_SHA}" | node scripts/agent-meta.mjs | sha256sum | cut -d' ' -f1)
               echo "${p} 嘗試 $i：線上 ${got:0:12}／這次 ${want:0:12}"
               [ "$got" = "$want" ] && { ok=1; break; }
             done
