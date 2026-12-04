@@ -21,6 +21,7 @@ export function pageMeta(route: Route | null, l: LocaleCode) {
   if (route.page === 'emergingJob') { const e = EMERGING.find(x => x.id === route.slug)!; return pg(l === 'en' ? e.en : e.zh, pick(e, 'what', l)) }
   if (route.page === 'guide') { const g = guide(route.slug!, l); return pg(g.title, g.lede) }
   if (route.page === 'report') return pg(REPORT[l]?.title ?? u.pages.report.title, REPORT[l]?.subtitle || u.pages.report.lede)
+  if (route.page === 'search') return pg(u.search.title, u.search.lede)
   if (route.page === 'occupation') {
     const o = OCCUPATIONS.find(x => x.id === route.slug)!
     return pg(occName(o, l), `${pick(o, 'changing', l)} ${pick(o, 'staying', l)}`.trim())
@@ -84,7 +85,9 @@ function jsonLd(route: Route, l: LocaleCode, title: string, description: string)
   if (route.page === 'home') {
     graph.push(
       { '@type': 'WebSite', '@id': SITE_ID, url: SITE_URL + '/', name: 'futurehuman.work', alternateName: [ui('zh-TW').siteTitle, ui('en').siteTitle],
-        description, inLanguage: LOCALES.map(x => x.htmlLang), creator: [CHEYU, JENNY], license: LICENSE },
+        description, inLanguage: LOCALES.map(x => x.htmlLang), creator: [CHEYU, JENNY], license: LICENSE,
+        // 站內搜尋（/search/?q=）：給搜尋引擎與 AI 代理知道這個站可以怎麼查
+        potentialAction: { '@type': 'SearchAction', target: { '@type': 'EntryPoint', urlTemplate: `${SITE_URL}${localePath(l, '/search/')}?q={search_term_string}` }, 'query-input': 'required name=search_term_string' } },
       { '@type': 'Person', ...CHEYU, name: 'Che-Yu Wu', alternateName: '吳哲宇', url: 'https://cheyuwu.com/', sameAs: ['https://www.wikidata.org/wiki/Q138836579', 'https://github.com/frank890417'] },
       { '@type': 'Person', ...JENNY, name: 'Jenny', url: 'https://bugni.cc/', sameAs: ['https://github.com/bugnimusic'] },
     )
@@ -124,6 +127,10 @@ function jsonLd(route: Route, l: LocaleCode, title: string, description: string)
     page['@type'] = ['WebPage', 'Report']
     page.headline = REPORT[l]?.title ?? name
     page.author = [CHEYU, JENNY]
+  } else if (route.page === 'search') {
+    page['@type'] = 'SearchResultsPage'
+    page.breadcrumb = { '@id': `${url}#breadcrumb` }
+    graph.push(crumbs([home, { name, path: route.path }]))
   } else {
     page['@type'] = 'CollectionPage'
   }

@@ -30,7 +30,7 @@ export interface JobText {
   /** 場景圖、一天小插圖畫的是什麼（替代文字） */
   sceneIllustration?: string; dayIllustrations?: string[]
 }
-export type PageName = 'home' | 'job' | 'future' | 'atlas' | 'occupation' | 'emerging' | 'report' | 'openings' | 'emergingJob' | 'tree' | 'guide'
+export type PageName = 'home' | 'job' | 'future' | 'atlas' | 'occupation' | 'emerging' | 'report' | 'openings' | 'emergingJob' | 'tree' | 'guide' | 'search'
 export interface Route { path: string; locale: LocaleCode; page: PageName; slug?: string; alternates: Record<string, string> }
 export interface Evidence { title: string; url: string; year?: number; publisher?: string }
 export interface Occupation {
