@@ -12,6 +12,11 @@ zh-TW:
   day: "上午，他蹲在一座資料中心的機櫃前，清點一批要汰換的 GPU。下午，他一張一張判斷，能整新轉賣給學校的放左邊，要拆出金屬的放右邊。傍晚，他打三通電話，安排三家回收廠接手。"
   why: "AI 的硬體換得很快，換下來的廢棄物也很多。什麼值得救、要怎麼救，得有一個懂材料、也懂市場的人來判斷。"
   illustration: "搬著一箱舊電路板走路的人"
+  sceneIllustration: "午後大雨，回收場的鐵皮屋簷下，戴白帽的偵探彎腰把一顆鼓起來的電池放進沙桶；穿綠圍裙的老闆娘站在一堆舊電扇和電鍋旁邊看著"
+  dayIllustrations:
+    - "蹲在機櫃前、拿著夾板清點電路板的人"
+    - "把電路板分成左右兩疊的人"
+    - "一手講電話、一手扶著一箱電路板的人"
   situations:
     - "公司的機房換了一批新機器，舊的那幾櫃伺服器堆在走廊，沒有人知道該送去哪裡。"
     - "資源回收場收到一台壞掉的掃地機器人，大家不確定裡面的電池可不可以直接壓扁。"
@@ -50,6 +55,11 @@ en:
   day: "In the morning, crouched by the racks in a data centre, he counts a batch of GPUs due to be retired. In the afternoon, he goes through them one by one, putting those that can be refurbished and sold on to schools on the left and those that must be stripped for metal on the right. Towards evening, he makes three phone calls and lines up three recyclers to take them."
   why: "AI hardware turns over fast and leaves a lot behind. Judging what's worth saving, and how, takes someone who knows both materials and markets."
   illustration: "A person carrying a box of old circuit boards"
+  sceneIllustration: "Heavy afternoon rain beyond the metal roof of a recycling yard: the detective in a white cap bends to lower a swollen battery into a bucket of sand, while the owner, in a green apron, watches beside a heap of old fans and rice cookers"
+  dayIllustrations:
+    - "A person crouching in front of a server rack, counting circuit boards with a clipboard"
+    - "A person sorting circuit boards into two piles, left and right"
+    - "A person on the phone, one hand resting on a crate of circuit boards"
   situations:
     - "Your company's server room gets a batch of new machines, and the old racks sit in the corridor with nobody knowing where they should go."
     - "A recycling yard takes in a broken robot vacuum, and nobody is sure whether the battery inside can be crushed with the rest."
