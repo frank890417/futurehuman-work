@@ -4,6 +4,7 @@ import { JobCard } from '../components/JobCard'
 import { EngineerMap } from '../components/EngineerMap'
 import { JobSearch } from '../components/JobSearch'
 import { Procession } from '../components/Procession'
+import { CardGrid, SectionHead } from '../components/Card'
 import { GuideCards } from './GuidePage'
 
 export function Home({ l }: { l: LocaleCode }) {
@@ -37,9 +38,8 @@ export function Home({ l }: { l: LocaleCode }) {
         </article>
         <EngineerMap l={l} />
         <section className="jobs" id="jobs">
-          <h2>{u.jobsTitle}</h2>
-          <p className="section-lede">{u.jobsLede}</p>
-          <ol className="job-list">{JOBS.filter(j => j.kind === 'conversation').map(j => <JobCard key={j.slug} job={j} l={l} />)}</ol>
+          <SectionHead title={u.jobsTitle} lede={u.jobsLede} />
+          <CardGrid ordered className="job-list">{JOBS.filter(j => j.kind === 'conversation').map(j => <JobCard key={j.slug} job={j} l={l} />)}</CardGrid>
         </section>
         <section className="explore" aria-labelledby="explore-title">
           <h2 id="explore-title">{u.explore.title}</h2>

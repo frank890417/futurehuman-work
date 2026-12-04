@@ -942,3 +942,14 @@ a.evo-node:hover { border-color: var(--accent); color: var(--accent); }
   .related-jobs { margin-top: 64px; padding-top: 48px; }
   .related-list { grid-template-columns: minmax(0, 1fr); }
 }
+
+/* ── 卡片：整張可點（src/components/Card.tsx）──────────────
+   一張卡只有一個主連結 .card-link（通常是標題），它的 ::after 撐滿整張卡：點圖、點摘要都會進到那一頁，鍵盤上仍只有一個停靠點。
+   卡裡其他會動的東西（相關舊職業、出處編號、看原始職缺）浮在撐滿的那一層上面，照樣點得到。
+   滑過整張卡時標題變色、鍵盤聚焦時框住整張卡；其他外觀不變。 */
+.card { position: relative; }
+.card-link::after { content: ''; position: absolute; inset: 0; z-index: 1; }
+.card :is(a, button, input, select, summary, [tabindex]):not(.card-link) { position: relative; z-index: 2; }
+.card:hover .card-link { color: var(--accent); }
+.card-link:focus-visible { outline: none; }
+.card-link:focus-visible::after { outline: 2px solid var(--accent); outline-offset: -2px; }

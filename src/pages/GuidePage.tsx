@@ -1,6 +1,7 @@
 import { GUIDE_IDS, guide, localePath, ui, type GuideId, type LocaleCode } from '../content'
 import { PageHead } from '../components/Bits'
 import { JobSearch } from '../components/JobSearch'
+import { SectionHead } from '../components/Card'
 import { track } from '../analytics'
 
 export const CONTACT = 'hello@futurehuman.work'
@@ -41,8 +42,7 @@ function ListJob({ l }: { l: LocaleCode }) {
 export function GuideCards({ l, exclude, title, lede }: { l: LocaleCode; exclude?: GuideId; title: string; lede?: string }) {
   return (
     <section className="guides" aria-labelledby={`guides-${exclude ?? 'all'}`}>
-      <h2 id={`guides-${exclude ?? 'all'}`}>{title}</h2>
-      {lede && <p className="section-lede">{lede}</p>}
+      <SectionHead id={`guides-${exclude ?? 'all'}`} title={title} lede={lede} />
       <ul>
         {GUIDE_IDS.filter(x => x !== exclude).map(id => {
           const g = guide(id, l)

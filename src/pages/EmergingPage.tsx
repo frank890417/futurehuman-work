@@ -1,5 +1,6 @@
 import { EMERGING, localePath, OCCUPATIONS, occName, pick, ui, type LocaleCode } from '../content'
 import { PageHead } from '../components/Bits'
+import { Card, CardGrid, CardLink, SectionHead } from '../components/Card'
 import { Cites, References, numberSources } from '../components/References'
 
 const CATS = ['build', 'data', 'governance', 'business', 'creative', 'human-loop', 'physical'] as const
@@ -20,12 +21,12 @@ export function EmergingPage({ l }: { l: LocaleCode }) {
         if (!rows.length) return null
         return (
           <section className="em-group" key={c}>
-            <h2>{u.emergingCat[c]}<span className="count">{rows.length}</span></h2>
-            <ul className="em-list">
+            <SectionHead title={u.emergingCat[c]} count={rows.length} />
+            <CardGrid className="em-list">
               {rows.map(e => (
-                <li key={e.id} id={e.id} className={`em st-${e.status}`}>
+                <Card key={e.id} id={e.id} className={`em st-${e.status}`}>
                   <div className="em-top">
-                    <h3><a href={localePath(l, `/emerging/${e.id}/`)}>{l === 'en' ? e.en : e.zh}</a></h3>
+                    <h3><CardLink href={localePath(l, `/emerging/${e.id}/`)}>{l === 'en' ? e.en : e.zh}</CardLink></h3>
                     <span className="em-meta">{p.since} {e.since}　·　<span className="st">{u.status[e.status]}</span></span>
                   </div>
                   <p className="em-alt">{l === 'en' ? e.zh : e.en}</p>
@@ -34,9 +35,9 @@ export function EmergingPage({ l }: { l: LocaleCode }) {
                   {(e.fromOccupations || []).length > 0 && (
                     <p className="em-links">{(e.fromOccupations || []).map(id => { const o = OCCUPATIONS.find(x => x.id === id); return o ? <a key={id} className="mini" href={localePath(l, `/atlas/${id}/`)}>{occName(o, l)}</a> : null })}</p>
                   )}
-                </li>
+                </Card>
               ))}
-            </ul>
+            </CardGrid>
           </section>
         )
       })}
