@@ -60,3 +60,29 @@ test('擋：寫完了還標 sectionsPending；沒寫的標了就放行', () => {
   const bare = clone(pending); delete bare.sectionsPending
   assert.throws(() => check(bare), /必備區塊不完整/)
 })
+
+// 文字標準（content/WRITING.md「建置會擋的」）
+test('擋：驚嘆號、您、AI 腔的詞', () => {
+  const a = clone(read('room-tuner')); a['zh-TW'].why = '要有人待在房間裡！'
+  assert.throws(() => check(a), /驚嘆號/)
+  const b = clone(read('room-tuner')); b['zh-TW'].start[0] = '請您帶一支錄音筆。'
+  assert.throws(() => check(b), /您/)
+  const c = clone(read('room-tuner')); c['zh-TW'].worries[0] = '調音師扮演著關鍵的角色。'
+  assert.throws(() => check(c), /AI 腔的詞：扮演著/)
+})
+
+test('擋：場景字數、對話太長、句子太長', () => {
+  const a = clone(read('room-tuner')); a['zh-TW'].scene = '凌晨一點，走廊很安靜。'
+  assert.throws(() => check(a), /場景 120 到 220 字/)
+  const b = clone(read('room-tuner')); b['zh-TW'].dialogue[0].line = '你在聽什麼'.repeat(9)
+  assert.throws(() => check(b), /對話一行 40 字以內/)
+  const c = clone(read('room-tuner')); c['zh-TW'].worries[0] = '調好的聲音看不見'.repeat(8) + '。'
+  assert.throws(() => check(c), /一句 60 字以內/)
+})
+
+test('放行：英文不套中文的字數與標點規則；今天那段不算句長', () => {
+  const a = clone(read('room-tuner')); a.en.why = 'Someone has to be in the room!'
+  assert.doesNotThrow(() => check(a))
+  const b = clone(read('room-tuner')); b['zh-TW'].timeline.now = '今天國際勞工組織的研究'.repeat(7) + '。'
+  assert.doesNotThrow(() => check(b))
+})

@@ -59,6 +59,25 @@ function sectionProblems(data, lc, kind, ui) {
   const imagined = [t.scene, ...(t.situations || []), ...(t.dialogue || []).map(d => d?.line), ...(t.worries || []), ...Object.values(t.timeline || {}), ...(t.start || [])].filter(str)
   if (imagined.some(x => /(^|[^0-9])(19|20)[0-9]{2}([^0-9]|$)/.test(x))) out.push('想像的段落不寫年份（時間軸用「今天、開始有人做、變成一份工作、再往後」）')
   if (lc === 'zh-TW' && imagined.concat([t.day, t.why].filter(str)).some(x => /[；—]/.test(x))) out.push('中文不用分號與破折號')
+  if (lc === 'zh-TW') out.push(...proseProblems(t))
+  return out
+}
+
+// 文字標準（content/WRITING.md「建置會擋的」）：台灣文學與繪本的質地裡，機器量得到的那幾條。
+const AI_PHRASES = ['賦能', '不僅', '不只是', '日新月異', '隨著科技', '至關重要', '扮演著', '無縫', '值得一提', '總而言之', '讓我們', '與此同時', '此外']
+export function proseProblems(t) {
+  const str = v => typeof v === 'string' && v.trim().length > 0
+  const out = []
+  const lines = (t.dialogue || []).map(d => d?.line).filter(str)
+  const body = [t.scene, t.day, t.why, ...(t.situations || []), ...(t.worries || []), ...Object.entries(t.timeline || {}).filter(([k]) => k !== 'now').map(([, v]) => v), ...Object.values(t.roots || {}), ...(t.start || [])].filter(str)
+  const all = body.concat(lines, [t.timeline?.now].filter(str))
+  if (all.some(x => /[！!]/.test(x))) out.push('中文不用驚嘆號')
+  if (all.some(x => x.includes('您'))) out.push('不用「您」')
+  const hits = AI_PHRASES.filter(p => all.some(x => x.includes(p)))
+  if (hits.length) out.push(`AI 腔的詞：${hits.join('、')}（WRITING.md）`)
+  if (str(t.scene) && (t.scene.length < 120 || t.scene.length > 220)) out.push(`場景 120 到 220 字（現在 ${t.scene.length}）`)
+  for (const l of lines) if (l.length > 40) out.push(`對話一行 40 字以內：「${l.slice(0, 16)}…」${l.length} 字`)
+  for (const s of body.flatMap(x => x.split(/[。？]/)).map(x => x.trim())) if (s.length > 60) out.push(`一句 60 字以內：「${s.slice(0, 16)}…」${s.length} 字`)
   return out
 }
 
