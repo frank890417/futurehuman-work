@@ -4,6 +4,7 @@ kind: draft
 theme: community
 proposer: draft
 added: 2026-11-23
+sectionsPending: true
 growsFrom: []
 zh-TW:
   name: "公民審議員"

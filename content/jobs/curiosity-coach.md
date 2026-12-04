@@ -4,6 +4,7 @@ kind: draft
 theme: learning
 proposer: draft
 added: 2026-11-23
+sectionsPending: true
 growsFrom: ["primary-school-teacher", "teaching-assistant", "preschool-teacher"]
 zh-TW:
   name: "好奇心教練"

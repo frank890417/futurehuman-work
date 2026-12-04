@@ -4,6 +4,7 @@ kind: draft
 theme: physical
 proposer: draft
 added: 2026-11-23
+sectionsPending: true
 growsFrom: ["electrician", "civil-engineer", "electronics-engineer"]
 zh-TW:
   name: "社區能源管家"

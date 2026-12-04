@@ -4,6 +4,7 @@ kind: draft
 theme: care
 proposer: draft
 added: 2026-11-23
+sectionsPending: true
 growsFrom: ["social-worker", "registered-nurse", "home-care-aide"]
 zh-TW:
   name: "孤獨處方師"

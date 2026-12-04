@@ -4,6 +4,7 @@ kind: draft
 theme: physical
 proposer: draft
 added: 2026-11-23
+sectionsPending: true
 growsFrom: ["vehicle-mechanic", "electrician", "machinery-mechanic"]
 zh-TW:
   name: "機器人整備師"

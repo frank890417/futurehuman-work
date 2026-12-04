@@ -4,6 +4,7 @@ kind: draft
 theme: learning
 proposer: draft
 added: 2026-11-23
+sectionsPending: true
 growsFrom: ["machinery-mechanic", "photographer", "production-supervisor"]
 zh-TW:
   name: "手感記錄師"

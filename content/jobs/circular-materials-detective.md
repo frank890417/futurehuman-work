@@ -4,6 +4,7 @@ kind: draft
 theme: physical
 proposer: draft
 added: 2026-11-23
+sectionsPending: true
 growsFrom: ["garbage-collector", "hand-packer", "electronics-assembler"]
 zh-TW:
   name: "循環材料偵探"

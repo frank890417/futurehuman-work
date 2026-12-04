@@ -19,6 +19,49 @@ export const LOCALES = [
 
 const fail = msg => { throw new Error(`content: ${msg}`) }
 
+// 未來職業頁的必備區塊（規範 content/JOB-SECTIONS.md）。還沒寫完的標 sectionsPending: true 才放行。
+const RANGE = { situations: [2, 3], dialogue: [4, 8], worries: [2, 4], start: [2, 4] }
+const STAGE_KEYS = ['now', 'emerging', 'established', 'after']
+export function checkSections(f, data, kind, ui) {
+  const has = LOCALES.some(l => ['scene', 'situations', 'dialogue', 'worries', 'timeline', 'roots', 'start'].some(k => data[l.code]?.[k] != null))
+  if (data.sectionsPending) {
+    if (has && LOCALES.every(l => sectionProblems(data, l.code, kind, ui).length === 0) && (kind !== 'conversation' || data.quote)) fail(`${f} 的必備區塊都寫好了，拿掉 sectionsPending`)
+    return
+  }
+  const probs = LOCALES.flatMap(l => sectionProblems(data, l.code, kind, ui).map(p => `${l.code} ${p}`))
+  if (kind === 'conversation') {
+    const q = data.quote
+    if (!q) probs.push('對談長出來的職業要有 quote（逐字稿原句、who、date、at、zh-TW、en）')
+    else for (const k of ['who', 'date', 'at', 'zh-TW', 'en']) if (!q[k]) probs.push(`quote 缺 ${k}`)
+    if (q?.who && !ui.people[q.who]) probs.push(`quote.who「${q.who}」不在 ui.json 的 people`)
+  }
+  if (probs.length) fail(`${f} 的必備區塊不完整（規範 content/JOB-SECTIONS.md；還沒寫完先標 sectionsPending: true）：\n  - ${probs.join('\n  - ')}`)
+}
+function sectionProblems(data, lc, kind, ui) {
+  const t = data[lc] || {}, out = []
+  const str = v => typeof v === 'string' && v.trim().length > 0
+  for (const k of ['day', 'why', 'scene']) if (!str(t[k])) out.push(`缺 ${k}`)
+  for (const [k, [lo, hi]] of Object.entries(RANGE)) {
+    const v = t[k]
+    if (!Array.isArray(v) || v.length < lo || v.length > hi) out.push(`${k} 要 ${lo} 到 ${hi} 項（現在 ${Array.isArray(v) ? v.length : 0}）`)
+  }
+  if (Array.isArray(t.dialogue)) {
+    const real = new Set(Object.values(ui.people).flatMap(p => Object.values(p)).concat(['哲宇', 'Che-Yu', '吳哲宇', 'Jenny']))
+    for (const d of t.dialogue) {
+      if (!str(d?.who) || !str(d?.line)) out.push('dialogue 每一行都要有 who 與 line')
+      else if ([...real].some(n => d.who.includes(n))) out.push(`dialogue 的說話者「${d.who}」是真人，對話一律用虛構的角色`)
+    }
+  }
+  if (!t.timeline || STAGE_KEYS.some(k => !str(t.timeline[k]))) out.push(`timeline 要有 ${STAGE_KEYS.join('、')} 四段`)
+  const roots = t.roots || {}, from = data.growsFrom || []
+  for (const g of from) if (!str(roots[g])) out.push(`roots 缺 ${g}（從這個舊職業帶走什麼）`)
+  for (const g of Object.keys(roots)) if (!from.includes(g)) out.push(`roots 的 ${g} 不在 growsFrom`)
+  const imagined = [t.scene, ...(t.situations || []), ...(t.dialogue || []).map(d => d?.line), ...(t.worries || []), ...Object.values(t.timeline || {}), ...(t.start || [])].filter(str)
+  if (imagined.some(x => /(^|[^0-9])(19|20)[0-9]{2}([^0-9]|$)/.test(x))) out.push('想像的段落不寫年份（時間軸用「今天、開始有人做、變成一份工作、再往後」）')
+  if (lc === 'zh-TW' && imagined.concat([t.day, t.why].filter(str)).some(x => /[；—]/.test(x))) out.push('中文不用分號與破折號')
+  return out
+}
+
 export function buildContent() {
   const ui = JSON.parse(fs.readFileSync(C('ui.json'), 'utf8'))
   const map = JSON.parse(fs.readFileSync(C('engineer-map.json'), 'utf8'))
@@ -68,7 +111,10 @@ export function buildContent() {
     } else if (!data.illustrationPending) {
       fail(`${f} 沒有插圖。每個未來職業都要有一張（做法 visual/illustration/SPEC.md）；還沒畫好就先標 illustrationPending: true`)
     }
-    return { slug, order: data.order ?? 999, kind: data.kind || 'conversation', theme: data.theme || null, proposer: data.proposer || null, credit: data.credit || null, added, source: data.source || null, namePending: !!data.namePending, illustration, growsFrom: data.growsFrom || [], i18n: Object.fromEntries(LOCALES.map(l => [l.code, data[l.code]])) }
+    const kind = data.kind || 'conversation'
+    checkSections(f, data, kind, ui)
+    const quote = data.quote ? { ...data.quote, date: data.quote.date instanceof Date ? data.quote.date.toISOString().slice(0, 10) : String(data.quote.date) } : null
+    return { slug, order: data.order ?? 999, kind, theme: data.theme || null, proposer: data.proposer || null, credit: data.credit || null, added, source: data.source || null, namePending: !!data.namePending, illustration, growsFrom: data.growsFrom || [], quote, signals: data.signals || [], sectionsPending: !!data.sectionsPending, i18n: Object.fromEntries(LOCALES.map(l => [l.code, data[l.code]])) }
   }).sort((a, b) => a.order - b.order || a.slug.localeCompare(b.slug))
 
   // 百種職業、正在出現的職業、報告（檔案還沒有就是空的，網站照樣建得起來）
@@ -94,6 +140,8 @@ export function buildContent() {
   if (occIds.size !== occupations.length) fail('atlas/occupations.json 有重複的 id')
   for (const o of occupations) if (!/^[a-z0-9-]+$/.test(o.id)) fail(`職業 id 只能用小寫英文、數字、連字號：${o.id}`)
   for (const j of jobs) for (const g of j.growsFrom) if (!occIds.has(g)) fail(`jobs/${j.slug}.md 的 growsFrom「${g}」不在 atlas/occupations.json`)
+  const emIds = new Set(emerging.map(e => e.id))
+  for (const j of jobs) for (const g of j.signals) if (!emIds.has(g)) fail(`jobs/${j.slug}.md 的 signals「${g}」不在 emerging.json`)
   for (const em of emerging) for (const g of em.fromOccupations || []) if (!occIds.has(g)) fail(`emerging.json ${em.id} 的 fromOccupations「${g}」不在 atlas/occupations.json`)
   // 反向連結：每種舊職業可能長成哪些未來職業／正在出現的職業
   for (const o of occupations) {

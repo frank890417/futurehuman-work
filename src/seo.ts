@@ -151,7 +151,7 @@ export function buildHead(route: Route | null, l: LocaleCode): string {
     const url = SITE_URL + route.path
     const img = SITE_URL + ogImagePath(route.path)
     tags.push(`<meta name="robots" content="index, follow, max-image-preview:large" />`)
-    tags.push(`<meta property="og:image" content="${img}" />`, `<meta property="og:image:width" content="1200" />`, `<meta property="og:image:height" content="630" />`, `<meta property="og:image:alt" content="${esc(title)}" />`, `<meta name="twitter:image" content="${img}" />`)
+    tags.push(`<meta property="og:image" content="${img}" />`, `<meta property="og:image:width" content="1200" />`, `<meta property="og:image:height" content="630" />`, `<meta property="og:image:type" content="image/png" />`, `<meta property="og:image:alt" content="${esc(title)}" />`, `<meta name="twitter:image" content="${img}" />`, `<meta name="twitter:image:alt" content="${esc(title)}" />`)
     tags.push(`<link rel="canonical" href="${url}" />`, `<meta property="og:url" content="${url}" />`,
       `<meta property="og:type" content="${route.page === 'job' || route.page === 'report' ? 'article' : 'website'}" />`)
     for (const [hl, p] of Object.entries(route.alternates)) tags.push(`<link rel="alternate" hreflang="${hl}" href="${SITE_URL + p}" />`)

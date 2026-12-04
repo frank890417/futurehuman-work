@@ -9,7 +9,20 @@ export interface Job {
   source: string | null; namePending: boolean; growsFrom: string[]
   /** 插圖網址（帶內容雜湊）：淺色／深色模式各一張，800 與 400 寬；還沒有插圖就是 null */
   illustration: { light: string; dark: string; lightSm: string; darkSm: string } | null
-  i18n: Record<LocaleCode, { name: string; summary: string; day?: string; why?: string; illustration?: string }>
+  /** 對談長出來的職業（kind=conversation）的原話：逐字稿那一句、誰說的、哪一天幾分；en 是翻譯 */
+  quote: { who: string; date: string; at: string; 'zh-TW': string; en: string } | null
+  /** 今天已經在出現、跟它有關的新職業（content/emerging.json 的 id，頁面上有出處） */
+  signals: string[]
+  /** 還沒寫完必備區塊（規範 content/JOB-SECTIONS.md） */
+  sectionsPending: boolean
+  i18n: Record<LocaleCode, JobText>
+}
+export type Stage = 'now' | 'emerging' | 'established' | 'after'
+export const STAGES: Stage[] = ['now', 'emerging', 'established', 'after']
+export interface JobText {
+  name: string; summary: string; day?: string; why?: string; illustration?: string
+  situations?: string[]; scene?: string; dialogue?: { who: string; line: string }[]; worries?: string[]
+  timeline?: Record<Stage, string>; roots?: Record<string, string>; start?: string[]
 }
 export type PageName = 'home' | 'job' | 'future' | 'atlas' | 'occupation' | 'emerging' | 'report' | 'openings' | 'emergingJob' | 'tree' | 'guide'
 export interface Route { path: string; locale: LocaleCode; page: PageName; slug?: string; alternates: Record<string, string> }
@@ -81,6 +94,8 @@ export const guide = (id: string, l: LocaleCode) => (content as unknown as { gui
 export const ui = (l: LocaleCode): Ui => content.ui[l] as Ui
 export const locale = (l: LocaleCode) => LOCALES.find(x => x.code === l)!
 export const localePath = (l: LocaleCode, p: string) => `${locale(l).prefix}${p}`
+/** 人名（ui.json 的 people）：cheyu → 吳哲宇／Che-Yu Wu */
+export const personName = (id: string, l: LocaleCode) => ((content.ui as unknown as { people: Record<string, Record<LocaleCode, string>> }).people[id]?.[l] ?? id)
 export const fill = (s: string, vars: Record<string, string>) => s.replace(/\{(\w+)\}/g, (_, k) => vars[k] ?? '')
 
 /** 網址 → 路由；找不到回 null（404） */

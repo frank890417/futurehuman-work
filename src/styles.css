@@ -315,6 +315,34 @@ a { color: inherit; text-decoration-color: var(--accent); text-underline-offset:
 .job-meta dt { color: var(--muted); }
 .job-meta dd { margin: 0; }
 .job-practice { font-size: 16px; border-left: 2px solid var(--accent); padding-left: 16px; }
+/* 職業單頁的必備區塊（content/JOB-SECTIONS.md） */
+.job-imagined { font-family: var(--sans); font-size: 13px; color: var(--muted); margin: 28px 0 0; padding-top: 14px; border-top: 1px solid var(--line); }
+.jp-list { max-width: 46em; margin: 0; padding-left: 1.2em; }
+.jp-list li { margin: 0 0 8px; }
+.jp-list li::marker { color: var(--accent); }
+.job-scene { font-size: 18px; line-height: 1.9; }
+.job-quote { max-width: 46em; margin: 0; padding: 4px 0 4px 18px; border-left: 2px solid var(--signal); }
+.job-quote blockquote { margin: 0; font-size: 18px; line-height: 1.85; }
+.job-quote blockquote p { margin: 0; }
+.job-quote figcaption { margin-top: 8px; font-family: var(--sans); font-size: 13px; color: var(--muted); }
+.job-dialogue { max-width: 46em; margin: 0; display: grid; gap: 10px; }
+.job-dialogue > div { display: grid; grid-template-columns: 9em 1fr; gap: 14px; align-items: baseline; }
+.job-dialogue dt { font-family: var(--sans); font-size: 13px; color: var(--muted); text-align: right; }
+.job-dialogue dd { margin: 0; }
+.job-timeline { max-width: 46em; margin: 0; padding: 0; list-style: none; border-left: 2px solid var(--line-2); }
+.job-timeline li { position: relative; padding: 0 0 18px 22px; }
+.job-timeline li::before { content: ''; position: absolute; left: -6px; top: 6px; width: 10px; height: 10px; border-radius: 50%; background: var(--paper); border: 2px solid var(--accent); }
+.job-timeline li:first-child::before { background: var(--accent); }
+.job-timeline p { margin: 0; }
+.jt-stage { font-family: var(--sans); font-size: 13px; font-weight: 500; color: var(--accent); margin-bottom: 4px !important; }
+.jt-signals { margin-top: 6px !important; font-family: var(--sans); font-size: 14px; color: var(--muted); }
+.job-roots { max-width: 46em; margin: 0 0 8px; padding: 0; list-style: none; display: grid; gap: 8px; }
+.job-roots li { display: grid; grid-template-columns: 10em 1fr; gap: 14px; align-items: baseline; }
+.job-roots a { font-family: var(--sans); font-size: 15px; }
+@media (max-width: 600px) {
+  .job-dialogue > div, .job-roots li { grid-template-columns: 1fr; gap: 2px; }
+  .job-dialogue dt { text-align: left; }
+}
 
 @media (max-width: 600px) {
   .map-board { column-gap: 36px; }

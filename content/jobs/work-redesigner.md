@@ -4,6 +4,7 @@ kind: draft
 theme: learning
 proposer: draft
 added: 2026-11-23
+sectionsPending: true
 growsFrom: ["management-consultant", "hr-assistant", "general-manager"]
 zh-TW:
   name: "工作重設計師"

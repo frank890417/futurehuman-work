@@ -4,6 +4,7 @@ kind: draft
 theme: culture
 proposer: draft
 added: 2026-11-23
+sectionsPending: true
 growsFrom: ["carpenter", "tailor", "baker"]
 zh-TW:
   name: "手作認證匠人"

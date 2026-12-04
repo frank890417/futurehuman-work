@@ -3,6 +3,7 @@ order: 1
 theme: physical
 proposer: cheyu
 added: 2026-11-23
+sectionsPending: true
 growsFrom: ["electronics-engineer", "electrician", "machinery-mechanic"]
 source: conversation-2026-11-23
 zh-TW:
