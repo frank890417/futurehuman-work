@@ -17,6 +17,8 @@ export interface Job {
   quote: { who: string; date: string; at: string; 'zh-TW': string; en: string } | null
   /** 今天已經在出現、跟它有關的新職業（content/emerging.json 的 id，頁面上有出處） */
   signals: string[]
+  /** 職業頁底下推薦的相關職業（建置時算，規則在 scripts/related-jobs.mjs） */
+  related: string[]
   /** 還沒寫完必備區塊（規範 content/JOB-SECTIONS.md） */
   sectionsPending: boolean
   i18n: Record<LocaleCode, JobText>

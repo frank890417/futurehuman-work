@@ -3,6 +3,7 @@
 //   ① 必要檔 ② 每條路由都有 index.html，且 <html lang> 對、整頁恰好一個 h1、canonical 唯一且指自己、
 //      hreflang 只指向存在的路由且清單裡的對應都在、有 JSON-LD 且 url 對得上、沒有 noindex、有 GA4、主內容不是空的
 //   ③ sitemap ＝ 路由清單（守恆）④ 每份 404 都 noindex ⑤ 範本佔位都換掉了 ⑥ 單檔 ≤ 25 MiB
+//   ⑦ 職業頁的相關職業 3–4 張、不推自己、中英一致
 import fs from 'node:fs'
 import path from 'node:path'
 
@@ -13,6 +14,7 @@ const GA = fs.readFileSync('src/config.ts', 'utf8').match(/G-[A-Z0-9]+/)[0]
 const all = new Set(routes.map(r => r.path))
 let failed = false
 const fail = m => { console.error('❌ ' + m); failed = true }
+const relatedSeen = {}
 const attrs = tag => Object.fromEntries([...tag.matchAll(/([\w:-]+)="([^"]*)"/g)].map(m => [m[1], m[2]]))
 
 for (const f of ['index.html', 'sitemap.xml', 'robots.txt', 'favicon.svg', 'llms.txt', 'llms-full.txt', ...locales.map(l => path.join(l.prefix.slice(1), '404.html'))])
@@ -48,7 +50,16 @@ for (const r of routes) {
   if (!html.includes(GA)) fail(`${r.path}: 沒有 GA4（${GA}）`)
   const text = (html.match(/<main[\s\S]*?<\/main>/)?.[0] || '').replace(/<[^>]+>/g, '').trim()
   if (text.length < 30) fail(`${r.path}: 主內容太少（${text.length} 字）`)
+  // ⑦ 職業頁底下的「相關職業」：3–4 張、不推自己、中英同一組同一個順序（規則 scripts/related-jobs.mjs）
+  if (r.page === 'job') {
+    const sec = html.match(/<section class="related-jobs"[\s\S]*?<\/section>/)?.[0] || ''
+    const got = [...new Set([...sec.matchAll(/href="(?:\/en)?\/jobs\/([a-z0-9-]+)\/"/g)].map(m => m[1]))]
+    if (got.length < 3 || got.length > 4) fail(`${r.path}: 相關職業有 ${got.length} 張，要 3 到 4 張`)
+    if (got.includes(r.slug)) fail(`${r.path}: 相關職業推到自己`)
+    ;(relatedSeen[r.slug] ??= []).push(got.join(','))
+  }
 }
+for (const [slug, v] of Object.entries(relatedSeen)) if (v.length !== locales.length || new Set(v).size !== 1) fail(`/jobs/${slug}/: 中英的相關職業不一樣（${v.join(' ／ ')}）`)
 
 const sm = fs.readFileSync(path.join(DIST, 'sitemap.xml'), 'utf8')
 const locs = [...sm.matchAll(/<loc>([^<]+)<\/loc>/g)].map(m => m[1].replace(SITE, ''))
