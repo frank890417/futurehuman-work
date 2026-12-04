@@ -28,8 +28,10 @@ const mdFile = p => `/ai/pages${p === '/' ? '/index' : p.replace(/\/$/, '')}.md`
 const pages = []
 for (const r of ROUTES) {
   const html = fs.readFileSync(path.join(DIST, r.path.slice(1), 'index.html'), 'utf8')
-  // 首頁的頁首（標題、引言）在 <main> 外面，一起收；其他頁只收 <main>
-  const hero = r.page === 'home' ? (html.match(/<header class="hero">([\s\S]*?)<\/header>\s*<main/)?.[1] ?? '') : ''
+  // 首頁的頁首（標題、引言、入口）在 <main> 外面，一起收；其他頁只收 <main>。
+  // 頁首的 class 不只一個（hero hero-walk）；最後面那支走路的隊伍（.procession，27 個職業名＋暫停鈕）是裝飾，不收
+  const hero = r.page === 'home' ? (html.match(/<header class="hero(?: [^"]*)?">([\s\S]*?)<\/header>\s*<main/)?.[1] ?? '').replace(/<div class="procession"[\s\S]*$/, '') : ''
+  if (r.page === 'home' && !/<h1[\s>]/.test(hero)) throw new Error(`${r.path}: 首頁頁首沒收到標題（header 的 class 或結構改了？）`)
   const main = html.match(/<main[^>]*>([\s\S]*?)<\/main>/)?.[1]
   if (!main) throw new Error(`${r.path}: 找不到 <main>`)
   const d = og(r.path)
