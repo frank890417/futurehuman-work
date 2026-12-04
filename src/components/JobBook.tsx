@@ -98,7 +98,7 @@ export function JobBook({ l, job }: { l: LocaleCode; job: Job }) {
         </ol>
       </section>}
 
-      {t.roots && <section className="bk-roots">
+      {t.roots && job.growsFrom.length > 0 && <section className="bk-roots">
         <h2 className="bk-label">{p.roots}</h2>
         <ul>{job.growsFrom.map((id, i) => {
           const o = OCCUPATIONS.find(x => x.id === id)!
