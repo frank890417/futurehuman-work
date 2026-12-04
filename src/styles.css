@@ -925,3 +925,20 @@ a.evo-node:hover { border-color: var(--accent); color: var(--accent); }
   .guide-body td { border: 0; padding: 2px 0; }
   .guide-body td:first-child { font-weight: 600; }
 }
+
+/* 職業頁底下的「相關職業」（components/RelatedJobs）。卡片是全站共用的 JobCard，這裡只排版、不改卡片本身；
+   不靠 .book 祖先，短版頁也能用。上緣一條手繪波浪接在繪本最後一頁後面，標題底下一筆蠟筆。
+   格線固定 4 → 2 → 1 欄（不用 auto-fill，平板寬度才不會多出一格空的）。 */
+.related-jobs { position: relative; margin: 96px 0 0; padding-top: 64px; }
+.related-jobs::before { content: ''; position: absolute; top: 0; left: 6%; right: 6%; height: 30px; background: var(--line-2);
+  -webkit-mask: url(/illustrations/ui/wave.webp) center / 100% 100% no-repeat; mask: url(/illustrations/ui/wave.webp) center / 100% 100% no-repeat; }
+.related-label { position: relative; display: inline-block; font-family: var(--sans); font-size: 13px; font-weight: 500; letter-spacing: 0.14em; color: var(--accent); margin: 0 0 14px; padding-bottom: 8px; }
+.related-label::after { content: ''; position: absolute; left: -4px; right: -4px; bottom: 0; height: 8px; background: var(--cr-yellow); opacity: 0.7;
+  -webkit-mask: url(/illustrations/ui/crayon.webp) center / 100% 100% no-repeat; mask: url(/illustrations/ui/crayon.webp) center / 100% 100% no-repeat; }
+.related-note { color: var(--muted); font-size: 15px; line-height: 1.8; max-width: 40em; margin: 0 0 28px; }
+.related-list { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+@media (max-width: 1000px) { .related-list { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 600px) {
+  .related-jobs { margin-top: 64px; padding-top: 48px; }
+  .related-list { grid-template-columns: minmax(0, 1fr); }
+}

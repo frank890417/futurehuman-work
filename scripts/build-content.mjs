@@ -7,6 +7,7 @@ import { createHash } from 'node:crypto'
 import matter from 'gray-matter'
 import { marked } from 'marked'
 import { searchDocs, expectedCounts, KINDS } from './search-index.mjs'
+import { relatedJobs } from './related-jobs.mjs'
 
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..')
 const C = p => path.join(ROOT, 'content', p)
@@ -177,6 +178,9 @@ export function buildContent() {
   for (const j of jobs) for (const g of j.growsFrom) if (!occIds.has(g)) fail(`jobs/${j.slug}.md 的 growsFrom「${g}」不在 atlas/occupations.json`)
   const emIds = new Set(emerging.map(e => e.id))
   for (const j of jobs) for (const g of j.signals) if (!emIds.has(g)) fail(`jobs/${j.slug}.md 的 signals「${g}」不在 emerging.json`)
+  // 職業頁底下的「相關職業」（規則在 scripts/related-jobs.mjs）
+  const related = relatedJobs(jobs)
+  for (const j of jobs) j.related = related[j.slug]
   for (const em of emerging) for (const g of em.fromOccupations || []) if (!occIds.has(g)) fail(`emerging.json ${em.id} 的 fromOccupations「${g}」不在 atlas/occupations.json`)
   // 反向連結：每種舊職業可能長成哪些未來職業／正在出現的職業
   for (const o of occupations) {
