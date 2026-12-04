@@ -30,7 +30,7 @@ zh-TW:
     - "學校和政府想要一個確定的答案：哪些工作會留下來。她交得出來的，是一張畫滿問號的地圖。"
     - "新的研究報告一個月出十幾份，她讀不完。只讀幾份，又怕漏掉一個正在出現的工作。"
   timeline:
-    now: "今天，國際勞工組織的研究把記者列為高曝露，核對稿件和校對最容易交給 AI，採訪和寫評論的評分最低。管理顧問被列為中度曝露，跟各層級員工訪談、到現場觀察制度怎麼運作的評分最低。金融分析師被列為最高的第 4 級曝露，寫產業與經濟趨勢報告、做財務預測的評分都很高，最終的投資決定仍由人來做。"
+    now: "今天，國際勞工組織的研究把記者列為高曝露，核對稿件和校對最容易交給 AI，採訪政治人物與公眾人物、寫評論的評分最低，管理顧問是中度曝露，跟各層級員工訪談、到現場觀察制度怎麼運作的評分最低。金融分析師被列為最高的第 4 級曝露，寫產業與經濟趨勢報告、做財務預測的評分都很高，美國勞工統計局則指出，最終的投資決定仍由人來做。"
     emerging: "有職訓中心請一位做過記者的人，每個月把新出現的職稱整理成一張表，旁邊寫上她訪問了誰。老師們拿這張表去排課，問她下個月能不能早幾天給。"
     established: "未來職業偵察員變成學校、職訓中心和縣市政府固定訂閱的工作。她的地圖每一季更新一次，每一條線都附上出處，沒查到的地方照實留白。"
     after: "等到 AI 自己就能把職缺整理成地圖，偵察員改去做地圖背後的那一半。她去找地圖上的人，問他們新工作做不做得下去，再把答案畫回地圖上。"
@@ -67,7 +67,7 @@ en:
     - "Schools and governments want a definite answer about which jobs will last. What she can hand them is a map full of question marks."
     - "More than a dozen new research reports come out every month, and she can't read them all. Read only a few, and she might miss a job that's just appearing."
   timeline:
-    now: "Today, the International Labour Organization's research rates journalists as highly exposed, with checking copy and proofreading the most exposed tasks and interviewing and writing reviews the least. Management analysts are placed at a moderate level, with talking with staff and observing how systems work at every level scoring lowest. Financial analysts are in Gradient 4, the highest level, with reports on economic and industry trends and forecasting scoring high, while final investment decisions still rest with people."
+    now: "Today, the International Labour Organization's research rates journalists as highly exposed, with checking copy and proofreading the most exposed tasks and interviewing politicians and public figures and writing critical reviews the least, and places management analysts at a moderate level, with talking with staff and observing how systems work at every level scoring lowest. Financial analysts are in Gradient 4, the highest level, with reports on economic and industry trends and forecasting scoring high, while the US Bureau of Labor Statistics notes that final investment decisions still rest with people."
     emerging: "A training centre asks someone who used to be a journalist to gather the newly appearing job titles into a table each month, with a note of who she interviewed. The teachers plan courses from it and ask if she can get next month's to them a few days early."
     established: "Future jobs scouts become a service that schools, training centres and local governments subscribe to. The map is updated every quarter, every line comes with its sources, and anything not yet confirmed is honestly left blank."
     after: "Once AI can turn job listings into a map on its own, the scout turns to the other half of the map. She goes and finds the people on it, asks whether the new jobs are working out, and draws their answers back onto the map."

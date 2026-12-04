@@ -31,8 +31,8 @@ zh-TW:
     - "有人在新工作的第一個月就打電話來說想辭職。她不知道該勸他撐下去，還是承認這條路選錯了。"
   timeline:
     now: "今天，國際勞工組織的研究把人資助理列為最高的第 4 級曝露，發職缺公告、維護人事檔案、編製人事報表的評分都很高，處理求職與升遷申請、回答員工權益問題的評分相對最低。社工師和國高中老師沒有被列為曝露職業，最難交給 AI 的分別是親自到場保護高風險個案，以及在教室裡訂規矩、維持秩序。"
-    emerging: "有公司的人資部門找來一位做過社工的同事，陪記帳的同事一個一個坐下來談，新系統已經拿走他們大半的工作。談完，她再陪他們去上第一堂課。別的公司聽說了，打電話來問能不能借她幾天。"
-    established: "轉職領航員變成就業服務站和人資部門的固定職位。公司換系統以前，要先編好一筆轉職的預算。領航員按人收費，陪到新工作滿一個月才結案。"
+    emerging: "有公司的人資部門找來一位做過社工的同事，陪被新系統拿走大半工作的記帳同事一個一個談，再陪他們去上第一堂課。別的公司聽說了，打電話來問能不能借她幾天。"
+    established: "轉職領航員變成就業服務站和人資部門的固定職位，公司換系統以前，要先編好一筆轉職的預算。領航員按人收費，陪到新工作滿一個月才結案。"
     after: "等到換工作變成一輩子會遇到好幾次的事，領航員不再等人被換掉才出現。她開始每隔幾年回來找同一個人，陪他把會的事重新盤點一次。"
   roots:
     hr-assistant: "看過一張一張求職和升遷申請，知道一個人的本事寫進表格會剩下什麼，又漏掉什麼。"
@@ -68,9 +68,9 @@ en:
     - "The company pays, but the person across the table is the one being moved aside. The company wants the list cleared fast. She wants each person to land on their feet."
     - "Someone rings in their first month at the new job to say they want to quit. She doesn't know whether to tell them to hang on or admit it was the wrong path."
   timeline:
-    now: "Today, the International Labour Organization's research puts personnel clerks in Gradient 4, its highest level of exposure, with posting vacancies, maintaining personnel records and compiling reports all scoring high, and processing job and promotion applications and answering questions about entitlements scoring lowest. Social workers and secondary school teachers are not classed as exposed. The tasks hardest to hand to AI are being there in person to protect people at risk, and setting and enforcing rules in the classroom."
+    now: "Today, the International Labour Organization's research puts personnel clerks in Gradient 4, its highest level of exposure, with posting vacancies, maintaining personnel records and compiling reports all scoring high, and processing job and promotion applications and answering questions about entitlements scoring lowest. Social workers and secondary school teachers are not classed as exposed, and the tasks hardest to hand to AI are being there in person to protect people at risk, and setting and enforcing rules in the classroom."
     emerging: "A company's HR department brings in a colleague who used to be a social worker to sit down one by one with bookkeepers whose work the new software has mostly taken over, then go with them to their first class. Other companies hear about it and ring to ask if they can borrow her for a few days."
-    established: "Career transition navigators become permanent posts at job centres and in HR departments. Before a company changes its systems, it has to set aside a budget for people changing roles. Navigators charge per person and only close a case after the first month in the new job."
+    established: "Career transition navigators become permanent posts at job centres and in HR departments, and before a company changes its systems, it has to set aside a budget for people changing roles. Navigators charge per person and only close a case after the first month in the new job."
     after: "Once changing jobs becomes something that happens several times in a life, navigators stop waiting for people to be replaced. Every few years, they sit down with the same person again and take fresh stock of what they can do."
   roots:
     hr-assistant: "Having read stacks of job and promotion applications, and knowing what a person's skills shrink to on a form, and what the form leaves out."

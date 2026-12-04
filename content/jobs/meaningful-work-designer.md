@@ -70,7 +70,7 @@ en:
   timeline:
     now: "Today, the International Labour Organization's research does not class social workers as exposed to generative AI, and the task hardest to hand to AI is being there in person to protect children and people at risk. Personnel clerks are in Gradient 4, the highest level, with posting vacancies and maintaining personnel records scoring high and answering questions about entitlements scoring lowest."
     emerging: "A community college asks someone who used to be a social worker to keep one afternoon a week for chatting with newly retired people about what they have done, then going through the course list together. A few of them go on to teach courses of their own, and the college turns the one afternoon into two."
-    established: "Once income no longer follows work, meaningful work designers become permanent posts at community colleges, libraries and district offices. Everyone can apply for a few sessions a year. He charges per session and stays with each person until they have actually walked into a place."
+    established: "Once income no longer follows work, meaningful work designers become permanent posts at community colleges, libraries and district offices, and everyone can apply for a few sessions a year. He charges per session and stays with each person until they have actually walked into a place."
     after: "Once everyone has several stretches of life without a job, the designer no longer works only with retired people. New graduates and people changing course in midlife come to him too, to list their happy things again before the next stretch begins."
   roots:
     social-worker: "Sitting in someone's home, listening to them talk, and hearing what they care about from whose name makes their voice rise."
