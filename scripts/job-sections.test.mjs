@@ -54,8 +54,10 @@ test('擋：對談職業沒有原句', () => {
 test('擋：寫完了還標 sectionsPending；沒寫的標了就放行', () => {
   const d = clone(read('room-tuner')); d.sectionsPending = true
   assert.throws(() => check(d), /拿掉 sectionsPending/)
-  const pending = read('idea-miner')
-  assert.equal(pending.sectionsPending, true)
+  // 待寫範例自己造（不借真的職業：等全部職業寫完就沒有待寫的了）
+  const pending = clone(read('room-tuner'))
+  for (const l of ['zh-TW', 'en']) for (const k of ['scene', 'situations', 'dialogue', 'worries', 'timeline', 'roots', 'start']) delete pending[l][k]
+  pending.sectionsPending = true
   assert.doesNotThrow(() => check(pending))
   const bare = clone(pending); delete bare.sectionsPending
   assert.throws(() => check(bare), /必備區塊不完整/)
