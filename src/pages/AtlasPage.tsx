@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import { OCCUPATIONS, fill, localePath, occName, pick, ui, type LocaleCode } from '../content'
 import { ExposureBadge, ExposureByGroup, LEVELS, PageHead, levelOf, type Level } from '../components/Bits'
+import { CardGrid, SectionHead } from '../components/Card'
 import { JobSearch } from '../components/JobSearch'
 import { track } from '../analytics'
 
@@ -27,8 +28,8 @@ export function AtlasPage({ l }: { l: LocaleCode }) {
         if (!rows.length) return null
         return (
           <section className="atlas-group" key={g}>
-            <h2><span className="gnum">{g}</span>{u.isco[String(g) as keyof typeof u.isco]}</h2>
-            <ul className="occ-list">
+            <SectionHead title={<><span className="gnum">{g}</span>{u.isco[String(g) as keyof typeof u.isco]}</>} />
+            <CardGrid className="occ-list">
               {rows.map(o => (
                 <li key={o.id} className="occ">
                   <a href={localePath(l, `/atlas/${o.id}/`)}>
@@ -38,7 +39,7 @@ export function AtlasPage({ l }: { l: LocaleCode }) {
                   </a>
                 </li>
               ))}
-            </ul>
+            </CardGrid>
           </section>
         )
       })}
