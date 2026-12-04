@@ -64,6 +64,7 @@ export function Layout({ l, route, children }: { l: LocaleCode; route: Route | n
           <nav aria-label={l === 'en' ? 'Guides' : '說明書'}>
             <p className="foot-h">{l === 'en' ? 'Guides' : '說明書'}</p>
             {GUIDE_IDS.map(id => <a key={id} href={localePath(l, `/for/${id}/`)}>{guide(id, l).title}</a>)}
+            <a href={localePath(l, '/for/contributors/')}>{guide('contributors', l).title}</a>
             <a href="mailto:hello@futurehuman.work">hello@futurehuman.work</a>
           </nav>
           <nav aria-label={u.foot.people}>

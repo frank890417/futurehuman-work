@@ -3,6 +3,11 @@ description: AI 時代已經真的有人在做的工作，需附公開出處 / A
 title: "[正在出現] "
 labels: ["emerging-job"]
 body:
+  - type: markdown
+    attributes:
+      value: |
+        已經真的有人在做的工作，出處要能點開看到。收錄原則見 [CONTRIBUTING.md](https://github.com/frank890417/futurehuman-work/blob/main/CONTRIBUTING.md)。這裡填的內容是公開的，不要放個人資料。
+        Work people already do, with a source anyone can open. What you write here is public; leave out personal details.
   - type: input
     id: name
     attributes:

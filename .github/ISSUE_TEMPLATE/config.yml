@@ -1,5 +1,8 @@
-blank_issues_enabled: true
+blank_issues_enabled: false
 contact_links:
   - name: 投稿說明 / Contributing guide
     url: https://github.com/frank890417/futurehuman-work/blob/main/CONTRIBUTING.md
     about: 收錄原則、格式與授權 / Principles, format and license
+  - name: 不用 GitHub，寫信給我們 / Prefer email
+    url: https://futurehuman.work/for/contributors/
+    about: 網站上的「一起寫這個網站」，有寫信的方式 / The site's contributor guide, with how to reach us by email

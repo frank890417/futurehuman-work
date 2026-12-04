@@ -1,0 +1,37 @@
+name: 一般回饋 / General feedback
+description: 建議、看不懂的地方、網站哪裡壞了 / A suggestion, something unclear, or something broken
+title: "[回饋] "
+labels: ["feedback"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        謝謝你寫給我們。這裡填的內容是公開的，不要放電話、信箱這類個人資料。
+        Thanks for writing. What you write here is public; leave out personal details.
+  - type: dropdown
+    id: kind
+    attributes:
+      label: 哪一種 / What kind
+      options:
+        - 建議 / A suggestion
+        - 看不懂或找不到 / Something unclear or hard to find
+        - 網站壞了 / Something is broken
+        - 其他 / Something else
+    validations:
+      required: true
+  - type: input
+    id: page
+    attributes:
+      label: 哪一頁（選填，貼網址）/ Which page (optional URL)
+      placeholder: https://futurehuman.work/...
+  - type: textarea
+    id: message
+    attributes:
+      label: 想說的 / What you want to tell us
+    validations:
+      required: true
+  - type: textarea
+    id: device
+    attributes:
+      label: "網站壞了的話：用什麼裝置與瀏覽器、做了什麼 / If something broke: device, browser and what you did"
+      placeholder: 例如：iPhone、Safari，點了職業卡片 / e.g. iPhone, Safari, tapped a job card

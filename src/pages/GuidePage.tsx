@@ -3,6 +3,7 @@ import { PageHead } from '../components/Bits'
 import { JobSearch } from '../components/JobSearch'
 import { SectionHead } from '../components/Card'
 import { track } from '../analytics'
+import { ContributeLinks } from '../components/ContributeLinks'
 
 export const CONTACT = 'hello@futurehuman.work'
 
@@ -15,6 +16,7 @@ export function GuidePage({ l, id }: { l: LocaleCode; id: string }) {
       <PageHead eyebrow={g.eyebrow} title={g.title} lede={g.lede} />
       {id === 'people' && <JobSearch l={l} id="guide-search" />}
       {id === 'companies' && <ListJob l={l} />}
+      {id === 'contributors' && <ContributeLinks l={l} />}
       <div className="guide-body" dangerouslySetInnerHTML={{ __html: g.html }} />
       <GuideCards l={l} exclude={id as GuideId} title={l === 'en' ? 'Other guides' : '其他說明書'} />
     </main>

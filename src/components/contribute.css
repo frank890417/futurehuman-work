@@ -1,0 +1,6 @@
+/* 投稿頁（/for/contributors/）最上面的「怎麼交給我們」。按鈕沿用 styles.css 的 .contact-box、.contact-btn。 */
+.contribute { margin: 8px 0 24px; }
+.contribute-forms { display: flex; flex-wrap: wrap; gap: 10px 12px; margin: 0 0 12px; padding: 0; list-style: none; }
+.contribute-note { margin: 0 0 16px; color: var(--muted); font-family: var(--sans); font-size: 14px; line-height: 1.7; }
+.contribute .contact-box { margin: 0; }
+.contribute-mail { font-weight: 600; }
