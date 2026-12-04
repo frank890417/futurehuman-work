@@ -4,6 +4,7 @@ kind: draft
 theme: learning
 proposer: draft
 added: 2026-11-23
+sectionsPending: true
 growsFrom: ["translator", "primary-school-teacher"]
 zh-TW:
   name: "語言守護人"

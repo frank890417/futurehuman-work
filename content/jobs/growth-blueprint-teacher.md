@@ -3,6 +3,7 @@ order: 4
 theme: learning
 proposer: cheyu
 added: 2026-11-23
+sectionsPending: true
 growsFrom: ["primary-school-teacher", "secondary-school-teacher", "preschool-teacher"]
 source: conversation-2026-11-23
 zh-TW:

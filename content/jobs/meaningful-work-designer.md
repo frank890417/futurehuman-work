@@ -4,6 +4,7 @@ kind: draft
 theme: community
 proposer: draft
 added: 2026-11-23
+sectionsPending: true
 growsFrom: ["social-worker", "hr-assistant"]
 zh-TW:
   name: "意義設計師"

@@ -19,6 +19,68 @@ export const LOCALES = [
 
 const fail = msg => { throw new Error(`content: ${msg}`) }
 
+// 未來職業頁的必備區塊（規範 content/JOB-SECTIONS.md）。還沒寫完的標 sectionsPending: true 才放行。
+const RANGE = { situations: [2, 3], dialogue: [4, 8], worries: [2, 4], start: [2, 4] }
+const STAGE_KEYS = ['now', 'emerging', 'established', 'after']
+export function checkSections(f, data, kind, ui) {
+  const has = LOCALES.some(l => ['scene', 'situations', 'dialogue', 'worries', 'timeline', 'roots', 'start'].some(k => data[l.code]?.[k] != null))
+  if (data.sectionsPending) {
+    if (has && LOCALES.every(l => sectionProblems(data, l.code, kind, ui).length === 0) && (kind !== 'conversation' || data.quote)) fail(`${f} 的必備區塊都寫好了，拿掉 sectionsPending`)
+    return
+  }
+  const probs = LOCALES.flatMap(l => sectionProblems(data, l.code, kind, ui).map(p => `${l.code} ${p}`))
+  if (kind === 'conversation') {
+    const q = data.quote
+    if (!q) probs.push('對談長出來的職業要有 quote（逐字稿原句、who、date、at、zh-TW、en）')
+    else for (const k of ['who', 'date', 'at', 'zh-TW', 'en']) if (!q[k]) probs.push(`quote 缺 ${k}`)
+    if (q?.who && !ui.people[q.who]) probs.push(`quote.who「${q.who}」不在 ui.json 的 people`)
+  }
+  if (probs.length) fail(`${f} 的必備區塊不完整（規範 content/JOB-SECTIONS.md；還沒寫完先標 sectionsPending: true）：\n  - ${probs.join('\n  - ')}`)
+}
+function sectionProblems(data, lc, kind, ui) {
+  const t = data[lc] || {}, out = []
+  const str = v => typeof v === 'string' && v.trim().length > 0
+  for (const k of ['day', 'why', 'scene']) if (!str(t[k])) out.push(`缺 ${k}`)
+  for (const [k, [lo, hi]] of Object.entries(RANGE)) {
+    const v = t[k]
+    if (!Array.isArray(v) || v.length < lo || v.length > hi) out.push(`${k} 要 ${lo} 到 ${hi} 項（現在 ${Array.isArray(v) ? v.length : 0}）`)
+  }
+  if (Array.isArray(t.dialogue)) {
+    const real = new Set(Object.values(ui.people).flatMap(p => Object.values(p)).concat(['哲宇', 'Che-Yu', '吳哲宇', 'Jenny']))
+    for (const d of t.dialogue) {
+      if (!str(d?.who) || !str(d?.line)) out.push('dialogue 每一行都要有 who 與 line')
+      else if ([...real].some(n => d.who.includes(n))) out.push(`dialogue 的說話者「${d.who}」是真人，對話一律用虛構的角色`)
+    }
+  }
+  if (!t.timeline || STAGE_KEYS.some(k => !str(t.timeline[k]))) out.push(`timeline 要有 ${STAGE_KEYS.join('、')} 四段`)
+  const roots = t.roots || {}, from = data.growsFrom || []
+  for (const g of from) if (!str(roots[g])) out.push(`roots 缺 ${g}（從這個舊職業帶走什麼）`)
+  for (const g of Object.keys(roots)) if (!from.includes(g)) out.push(`roots 的 ${g} 不在 growsFrom`)
+  const imagined = [t.scene, ...(t.situations || []), ...(t.dialogue || []).map(d => d?.line), ...(t.worries || []), ...Object.values(t.timeline || {}), ...(t.start || [])].filter(str)
+  if (imagined.some(x => /(^|[^0-9])(19|20)[0-9]{2}([^0-9]|$)/.test(x))) out.push('想像的段落不寫年份（時間軸用「今天、開始有人做、變成一份工作、再往後」）')
+  if (lc === 'zh-TW' && imagined.concat([t.day, t.why].filter(str)).some(x => /[；—]/.test(x))) out.push('中文不用分號與破折號')
+  if (lc === 'zh-TW') out.push(...proseProblems(t))
+  return out
+}
+
+// 文字標準（content/WRITING.md「建置會擋的」）：台灣文學與繪本的質地裡，機器量得到的那幾條。
+const AI_PHRASES = ['賦能', '不僅', '不只是', '日新月異', '隨著科技', '至關重要', '扮演著', '無縫', '值得一提', '總而言之', '讓我們', '與此同時', '此外']
+export function proseProblems(t) {
+  const str = v => typeof v === 'string' && v.trim().length > 0
+  const out = []
+  const lines = (t.dialogue || []).map(d => d?.line).filter(str)
+  const body = [t.scene, t.day, t.why, ...(t.situations || []), ...(t.worries || []), ...Object.entries(t.timeline || {}).filter(([k]) => k !== 'now').map(([, v]) => v), ...Object.values(t.roots || {}), ...(t.start || [])].filter(str)
+  const all = body.concat(lines, [t.timeline?.now].filter(str))
+  if (all.some(x => /[！!]/.test(x))) out.push('中文不用驚嘆號')
+  if (all.some(x => x.includes('您'))) out.push('不用「您」')
+  const hits = AI_PHRASES.filter(p => all.some(x => x.includes(p)))
+  if (hits.length) out.push(`AI 腔的詞：${hits.join('、')}（WRITING.md）`)
+  if (str(t.scene) && (t.scene.length < 120 || t.scene.length > 220)) out.push(`場景 120 到 220 字（現在 ${t.scene.length}）`)
+  for (const l of lines) if (l.length > 40) out.push(`對話一行 40 字以內：「${l.slice(0, 16)}…」${l.length} 字`)
+  for (const s of body.flatMap(x => x.split(/[。？]/)).map(x => x.trim())) if (s.length > 60) out.push(`一句 60 字以內：「${s.slice(0, 16)}…」${s.length} 字`)
+  return out
+}
+
 export function buildContent() {
   const ui = JSON.parse(fs.readFileSync(C('ui.json'), 'utf8'))
   const map = JSON.parse(fs.readFileSync(C('engineer-map.json'), 'utf8'))
@@ -68,7 +130,25 @@ export function buildContent() {
     } else if (!data.illustrationPending) {
       fail(`${f} 沒有插圖。每個未來職業都要有一張（做法 visual/illustration/SPEC.md）；還沒畫好就先標 illustrationPending: true`)
     }
-    return { slug, order: data.order ?? 999, kind: data.kind || 'conversation', theme: data.theme || null, proposer: data.proposer || null, credit: data.credit || null, added, source: data.source || null, namePending: !!data.namePending, illustration, growsFrom: data.growsFrom || [], i18n: Object.fromEntries(LOCALES.map(l => [l.code, data[l.code]])) }
+    // 繪本版面的圖（樣張，2026-12-04）：public/illustrations/scenes/<代號>.{light,dark}[.600].webp 是場景圖，
+    // <代號>.day<n>.{light,dark}[.300].webp 是「一天」的小插圖。做法 process.py --scene；有圖就要有兩種語言的替代文字。
+    const SC = path.join(ROOT, 'public', 'illustrations', 'scenes')
+    const ilSet = (name, small) => {
+      const ps = ['light', 'dark', `light.${small}`, `dark.${small}`].map(k => [k, path.join(SC, `${name}.${k}.webp`)])
+      const have = ps.filter(([, p]) => fs.existsSync(p))
+      if (!have.length) return null
+      if (have.length < ps.length) fail(`${f} 的繪本圖 ${name} 缺檔：${ps.filter(([, p]) => !fs.existsSync(p)).map(([, p]) => path.basename(p)).join('、')}`)
+      const v = Object.fromEntries(ps.map(([k, p]) => [k, `/illustrations/scenes/${name}.${k}.webp?v=${createHash('sha1').update(fs.readFileSync(p)).digest('hex').slice(0, 8)}`]))
+      return { light: v.light, dark: v.dark, lightSm: v[`light.${small}`], darkSm: v[`dark.${small}`] }
+    }
+    const sceneIl = ilSet(slug, 600)
+    if (sceneIl) for (const l of LOCALES) if (!data[l.code]?.sceneIllustration) fail(`${f} 有場景圖，但 ${l.code} 缺 sceneIllustration（畫面上看得到什麼，一句話）`)
+    const dayIls = [1, 2, 3, 4].map(i => ilSet(`${slug}.day${i}`, 300)).filter(Boolean)
+    for (const l of LOCALES) if ((data[l.code]?.dayIllustrations || []).length !== dayIls.length) fail(`${f} 有 ${dayIls.length} 張「一天」小插圖，${l.code} 的 dayIllustrations 要有同樣多句替代文字`)
+    const kind = data.kind || 'conversation'
+    checkSections(f, data, kind, ui)
+    const quote = data.quote ? { ...data.quote, date: data.quote.date instanceof Date ? data.quote.date.toISOString().slice(0, 10) : String(data.quote.date) } : null
+    return { slug, order: data.order ?? 999, kind, theme: data.theme || null, proposer: data.proposer || null, credit: data.credit || null, added, source: data.source || null, namePending: !!data.namePending, illustration, sceneIl, dayIls, growsFrom: data.growsFrom || [], quote, signals: data.signals || [], sectionsPending: !!data.sectionsPending, i18n: Object.fromEntries(LOCALES.map(l => [l.code, data[l.code]])) }
   }).sort((a, b) => a.order - b.order || a.slug.localeCompare(b.slug))
 
   // 百種職業、正在出現的職業、報告（檔案還沒有就是空的，網站照樣建得起來）
@@ -94,6 +174,8 @@ export function buildContent() {
   if (occIds.size !== occupations.length) fail('atlas/occupations.json 有重複的 id')
   for (const o of occupations) if (!/^[a-z0-9-]+$/.test(o.id)) fail(`職業 id 只能用小寫英文、數字、連字號：${o.id}`)
   for (const j of jobs) for (const g of j.growsFrom) if (!occIds.has(g)) fail(`jobs/${j.slug}.md 的 growsFrom「${g}」不在 atlas/occupations.json`)
+  const emIds = new Set(emerging.map(e => e.id))
+  for (const j of jobs) for (const g of j.signals) if (!emIds.has(g)) fail(`jobs/${j.slug}.md 的 signals「${g}」不在 emerging.json`)
   for (const em of emerging) for (const g of em.fromOccupations || []) if (!occIds.has(g)) fail(`emerging.json ${em.id} 的 fromOccupations「${g}」不在 atlas/occupations.json`)
   // 反向連結：每種舊職業可能長成哪些未來職業／正在出現的職業
   for (const o of occupations) {

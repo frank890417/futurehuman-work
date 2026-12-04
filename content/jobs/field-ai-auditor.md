@@ -4,6 +4,7 @@ kind: draft
 theme: trust
 proposer: draft
 added: 2026-11-23
+sectionsPending: true
 growsFrom: ["accountant", "production-supervisor", "management-consultant"]
 zh-TW:
   name: "AI 現場稽核員"

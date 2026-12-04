@@ -4,6 +4,7 @@ kind: draft
 theme: trust
 proposer: draft
 added: 2026-11-23
+sectionsPending: true
 growsFrom: ["musician", "lawyer", "sales-representative"]
 zh-TW:
   name: "聲音與肖像授權經紀人"

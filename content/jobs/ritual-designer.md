@@ -4,6 +4,7 @@ kind: draft
 theme: community
 proposer: draft
 added: 2026-11-23
+sectionsPending: true
 growsFrom: ["restaurant-manager", "musician", "photographer"]
 zh-TW:
   name: "儀式設計師"

@@ -4,6 +4,7 @@ kind: draft
 theme: trust
 proposer: draft
 added: 2026-11-23
+sectionsPending: true
 growsFrom: ["paralegal", "customer-service-rep", "social-worker", "loan-officer"]
 zh-TW:
   name: "機器決策說明員"

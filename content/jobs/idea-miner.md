@@ -3,6 +3,7 @@ order: 3
 theme: culture
 proposer: jenny
 added: 2026-11-23
+sectionsPending: true
 growsFrom: ["management-consultant", "marketing-specialist"]
 source: conversation-2026-11-23
 zh-TW:

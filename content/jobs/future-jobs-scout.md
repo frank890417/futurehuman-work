@@ -4,6 +4,7 @@ kind: draft
 theme: community
 proposer: draft
 added: 2026-11-23
+sectionsPending: true
 growsFrom: ["journalist", "management-consultant", "financial-analyst"]
 zh-TW:
   name: "未來職業偵察員"

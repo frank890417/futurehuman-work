@@ -92,7 +92,8 @@ function jsonLd(route: Route, l: LocaleCode, title: string, description: string)
   } else if (route.page === 'job') {
     const job = JOBS.find(j => j.slug === route.slug)!
     page['@type'] = ['WebPage', 'CreativeWork']
-    page.author = job.kind === 'conversation' ? [CHEYU, JENNY] : undefined
+    // 對談職業：名字、一句話、原句是兩人的。必備區塊寫好之後頁面大半是 AI 協助起草的想像（頁面上有標），就不再把整頁標成兩人寫的
+    page.author = job.kind === 'conversation' && job.sectionsPending ? [CHEYU, JENNY] : undefined
     page.genre = l === 'en' ? 'Speculative future job' : '推想的未來職業'
     if (job.illustration) page.image = { '@type': 'ImageObject', url: SITE_URL + job.illustration.light, width: 800, height: 800, caption: job.i18n[l].illustration }
     page.breadcrumb = { '@id': `${url}#breadcrumb` }
@@ -151,7 +152,7 @@ export function buildHead(route: Route | null, l: LocaleCode): string {
     const url = SITE_URL + route.path
     const img = SITE_URL + ogImagePath(route.path)
     tags.push(`<meta name="robots" content="index, follow, max-image-preview:large" />`)
-    tags.push(`<meta property="og:image" content="${img}" />`, `<meta property="og:image:width" content="1200" />`, `<meta property="og:image:height" content="630" />`, `<meta property="og:image:alt" content="${esc(title)}" />`, `<meta name="twitter:image" content="${img}" />`)
+    tags.push(`<meta property="og:image" content="${img}" />`, `<meta property="og:image:width" content="1200" />`, `<meta property="og:image:height" content="630" />`, `<meta property="og:image:type" content="image/png" />`, `<meta property="og:image:alt" content="${esc(title)}" />`, `<meta name="twitter:image" content="${img}" />`, `<meta name="twitter:image:alt" content="${esc(title)}" />`)
     tags.push(`<link rel="canonical" href="${url}" />`, `<meta property="og:url" content="${url}" />`,
       `<meta property="og:type" content="${route.page === 'job' || route.page === 'report' ? 'article' : 'website'}" />`)
     for (const [hl, p] of Object.entries(route.alternates)) tags.push(`<link rel="alternate" hreflang="${hl}" href="${SITE_URL + p}" />`)

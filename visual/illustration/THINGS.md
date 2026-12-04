@@ -50,6 +50,7 @@
 | 39 | meaningful-work-designer | 意義設計師 | community | 放著一只風箏 | summary：找到讓自己覺得有意義的事（隱喻） | 紅 |
 | 40 | neighbourhood-weaver | 鄰里織網人 | community | 一大團毛線球，線拖在身後 | 職稱「織網」＋day：牽線讓鄰居交換 | 紅 |
 | 41 | ritual-designer | 儀式設計師 | community | 抱著一大捲要貼上牆的海報 | day：請老同事每人印一張最後的海報，貼滿整面牆 | 黃 |
+| 42 | dream-maker | 造夢師 | culture | 舉著一根指揮棒，棒尖拖出五條彩帶（五種感官） | quote＋summary：統合所有不同的感官，打造一段體驗（隱喻） | 不上色外套＋五色彩帶 |
 
 ## 撞題檢查
 

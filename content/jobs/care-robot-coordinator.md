@@ -4,6 +4,7 @@ kind: draft
 theme: care
 proposer: draft
 added: 2026-11-23
+sectionsPending: true
 growsFrom: ["nursing-aide", "home-care-aide", "registered-nurse", "practical-nurse"]
 zh-TW:
   name: "照護機器人協調員"

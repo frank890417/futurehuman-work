@@ -4,6 +4,7 @@ kind: draft
 theme: learning
 proposer: draft
 added: 2026-11-23
+sectionsPending: true
 growsFrom: ["secondary-school-teacher", "carpenter", "fitness-instructor"]
 zh-TW:
   name: "實作工坊主持人"

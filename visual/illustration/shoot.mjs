@@ -4,6 +4,7 @@
 //   [--selector ".job.has-il"]   只截這些元素合起來的範圍
 //   [--eval "js"]                載入後先跑一段 JS（例如加一段 CSS 做變體）
 //   [--full]                     截整頁
+// 截之前會把延遲載入的圖改成立即載入、等全部解碼完（最多 10 秒）。
 // 需要 Node 22（內建 WebSocket）。沒有 Chrome 就用 CHROME 環境變數指定路徑。
 import { spawn } from 'node:child_process'
 import fs from 'node:fs'
@@ -48,6 +49,8 @@ try {
   await loaded
   await sleep(600)
   if (evalJs) await send('Runtime.evaluate', { expression: evalJs, awaitPromise: true })
+  // 延遲載入的圖改成立即載入，等全部解碼完（最多 10 秒）再截，整頁截圖才不會有空白的圖位
+  await send('Runtime.evaluate', { awaitPromise: true, expression: `(async () => { const imgs=[...document.images]; imgs.forEach(i => { i.loading='eager' }); await Promise.race([Promise.all(imgs.map(i => i.decode().catch(() => {}))), new Promise(r => setTimeout(r, 10000))]) })()` })
   await sleep(400)
   let clip
   if (selector) {

@@ -4,6 +4,7 @@ kind: draft
 theme: physical
 proposer: draft
 added: 2026-11-23
+sectionsPending: true
 growsFrom: ["gardener", "landscaping-labourer", "electrician"]
 zh-TW:
   name: "城市感測園丁"

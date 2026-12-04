@@ -53,10 +53,13 @@ futurehuman.work 是吳哲宇與 Jenny 的藝術嘗試，記錄 AI 時代人類�
     why: ...
     illustration: What the illustration shows, in one sentence.
   illustrationPending: true      # 還沒有插圖時加這行；維護者補上插圖後拿掉
+  sectionsPending: true          # 還沒寫情境、場景、對話、煩惱、時間軸等必備區塊時加這行（規範 content/JOB-SECTIONS.md）
   ---
   ```
 
 - **每個未來職業都要有一張插圖**：一個人帶著一件說出這份工作的東西。規範與做法在 `visual/illustration/SPEC.md`。投稿時不用自己畫：先標 `illustrationPending: true`、`illustration` 兩行可以先不寫，維護者會補上插圖與替代文字。沒有插圖又沒標 `illustrationPending` 的職業，`npm run build` 會失敗。
+
+- **每個未來職業的頁面都有一組必備區塊**：什麼時候會需要這份工作、一個場景、一段想像的對話、這份工作的煩惱、這份工作怎麼長出來（時間軸）、從舊職業帶走什麼、想往這裡走現在可以先練的。欄位、份量和寫法在 `content/JOB-SECTIONS.md`，範例看 `content/jobs/room-tuner.md`。投稿時可以只寫名字、一句話、一天和為什麼，標 `sectionsPending: true`，維護者會一起補完。
 
 - **正在出現的職業**：在 `content/emerging.json` 加一筆，`evidence` 至少一個出處。
 - **更正**：直接改對應的檔案，在 Pull Request 說明裡附上依據。
@@ -96,6 +99,8 @@ If you cannot open an issue (the repository is private for now) or would rather 
 Che-Yu or Jenny will review, may edit, and will credit you on the job's page (a nickname or no name is fine).
 
 Every future job gets an illustration: one person carrying one thing that says what the job is (spec: `visual/illustration/SPEC.md`). You don't need to draw it. Add `illustrationPending: true` to your file and the maintainers will add the illustration and its alt text; a job with neither fails the build.
+
+Every future job page also has a set of required sections: when you might need one, a scene, an imagined conversation, what people in the job worry about, how the job could take shape (a timeline without years), what it takes from older jobs, and where to start. Fields and guidance are in `content/JOB-SECTIONS.md` (example: `content/jobs/room-tuner.md`). You can send just the name, summary, day and why with `sectionsPending: true`, and the maintainers will help fill in the rest.
 
 Run `npm run build` before sending a pull request. It checks both languages, linked ids, that every job has an illustration (or is marked pending) and every page's markup, and the same checks run automatically on your PR. Merged changes go live within two minutes.
 
