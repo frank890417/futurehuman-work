@@ -4,15 +4,25 @@ import { EMERGING, JOBS, LOCALES, guide, localePath, OCCUPATIONS, REPORT, fill, 
 
 const esc = (s: string) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;')
 
+/** 標題寬度：中日韓全形字算 2，其他算 1（搜尋結果大約顯示 60 個半形寬） */
+export const titleWidth = (s: string) => [...s].reduce((a, c) => a + (/[⺀-鿿豈-﫿＀-￯　-〿]/.test(c) ? 2 : 1), 0)
+export const TITLE_MAX = 60
+/** 頁名｜站名｜網域；超過 TITLE_MAX 就拿掉中間的站名，只拿掉、不換字（英文舊職業名常常很長） */
+export function pageTitle(name: string, l: LocaleCode) {
+  const u = ui(l)
+  const full = `${name}｜${u.siteTitle}｜${u.siteName}`
+  return titleWidth(full) > TITLE_MAX ? `${name}｜${u.siteName}` : full
+}
+
 export function pageMeta(route: Route | null, l: LocaleCode) {
   const u = ui(l)
   if (!route) return { title: `${u.notFoundTitle}｜${u.siteName}`, description: u.notFoundBody }
   if (route.page === 'job') {
     const job = JOBS.find(j => j.slug === route.slug)!
     const t = job.i18n[l]
-    return { title: `${t.name}｜${u.siteTitle}｜${u.siteName}`, description: fill(u.jobPageDescription, { name: t.name, summary: t.summary }) }
+    return { title: pageTitle(t.name, l), description: fill(u.jobPageDescription, { name: t.name, summary: t.summary }) }
   }
-  const pg = (t: string, d: string) => ({ title: `${t}｜${u.siteTitle}｜${u.siteName}`, description: d })
+  const pg = (t: string, d: string) => ({ title: pageTitle(t, l), description: d })
   if (route.page === 'future') return pg(u.pages.future.title, u.pages.future.lede)
   if (route.page === 'atlas') return pg(u.pages.atlas.title, u.pages.atlas.lede)
   if (route.page === 'emerging') return pg(u.pages.emerging.title, u.pages.emerging.lede)
@@ -32,15 +42,51 @@ export function pageMeta(route: Route | null, l: LocaleCode) {
 /** 分享圖路徑：/ → /og/index.png、/jobs/x/ → /og/jobs/x.png（建置時由 scripts/og-images.mjs 產生） */
 export const ogImagePath = (path: string) => `/og${path === '/' ? '/index' : path.replace(/\/$/, '')}.png`
 
-/** 分享圖上的字：小標（哪一層）、標題、一句描述 */
+/**
+ * 分享圖網址：檔案路徑加 ?v=<圖檔內容雜湊>。圖一改網址就跟著換，各平台才會重抓圖；舊網址照樣可以讀（檔案路徑不變）。
+ * 雜湊由 scripts/og-images.mjs 算好、scripts/prerender.mjs 放進 globalThis（跟 __FH_LASTMOD 同一種做法）
+ */
+export const ogImageUrl = (path: string) => {
+  const v = (globalThis as { __FH_OG?: Record<string, string> }).__FH_OG?.[path]
+  return ogImagePath(path) + (v ? `?v=${v}` : '')
+}
+
+const jobName = (slug: string, l: LocaleCode) => JOBS.find(j => j.slug === slug)?.i18n[l].name ?? slug
+const hasIl = (slug: string) => !!JOBS.find(j => j.slug === slug)?.illustration
+
+/**
+ * 分享圖上的字與圖：小標（哪一層，加上這一頁自己的一筆資料，小尺寸也分得出是哪一種頁）、標題、一句描述，
+ * figures＝右邊放哪幾個未來職業的插圖（代號），空的就畫族譜弧。舊職業只放它自己「可能長成」的未來職業（growsInto），
+ * 沒有去向的不借別人的（演化圖譜 b8bc0ed 的原則）。字都取自站上已有的介面文字。
+ */
 export function ogCard(route: Route, l: LocaleCode) {
   const u = ui(l)
   const m = pageMeta(route, l)
-  const layer: Record<string, string> = { job: u.nav.future, occupation: u.nav.atlas, emergingJob: u.nav.emerging }
-  if (route.page === 'guide') layer.guide = guide(route.slug!, l).eyebrow
+  const dot = '　·　'
   const title = route.page === 'home' ? u.siteTitle : m.title.split('｜')[0]
   const description = route.page === 'home' ? u.heroLede : route.page === 'job' ? JOBS.find(j => j.slug === route.slug)!.i18n[l].summary : m.description
-  return { eyebrow: route.page === 'home' ? u.byline : layer[route.page] ?? 'futurehuman.work', title, description, path: route.path }
+  let eyebrow: string = u.siteTitle, figures: string[] = [], caption = ''
+  if (route.page === 'home') { eyebrow = u.byline; figures = JOBS.filter(j => j.kind === 'conversation' && j.illustration).map(j => j.slug).slice(0, 5) }
+  else if (route.page === 'future') figures = JOBS.filter(j => j.kind === 'draft' && j.illustration).map(j => j.slug).slice(0, 5)
+  else if (route.page === 'job') { eyebrow = u.nav.future; figures = hasIl(route.slug!) ? [route.slug!] : [] }
+  else if (route.page === 'guide') eyebrow = guide(route.slug!, l).eyebrow
+  else if (route.page === 'occupation') {
+    const o = OCCUPATIONS.find(x => x.id === route.slug)!
+    eyebrow = `${u.nav.atlas}${dot}${u.exposure.label}${l === 'en' ? ': ' : '：'}${u.exposure[o.exposure?.level ?? 'none']}`
+    figures = o.growsInto.filter(hasIl).slice(0, 2)
+    if (figures.length) caption = `${u.pages.atlas.growsInto}　${figures.map(s => jobName(s, l)).join(l === 'en' ? ', ' : '、')}`
+  } else if (route.page === 'emergingJob') {
+    const e = EMERGING.find(x => x.id === route.slug)!
+    eyebrow = `${u.nav.emerging}${dot}${u.pages.emerging.since} ${e.since}${dot}${u.status[e.status as keyof typeof u.status]}`
+  }
+  return { eyebrow, title, description, path: route.path, figures, caption }
+}
+
+/** 頁面的主圖（JSON-LD primaryImageOfPage）：職業頁是那張沒有字的插圖，其他頁是分享圖（技能反模式 29：搜尋縮圖偏好頁面上看得到、不帶字的圖） */
+function primaryImage(route: Route, l: LocaleCode) {
+  const job = route.page === 'job' ? JOBS.find(j => j.slug === route.slug) : undefined
+  if (job?.illustration) return { '@type': 'ImageObject', url: SITE_URL + job.illustration.light, width: 800, height: 800, caption: job.i18n[l].illustration }
+  return { '@type': 'ImageObject', url: SITE_URL + ogImageUrl(route.path), width: 1200, height: 630 }
 }
 
 
@@ -77,7 +123,7 @@ function jsonLd(route: Route, l: LocaleCode, title: string, description: string)
   const home = { name: u.siteTitle, path: localePath(l, '/') }
   const page: Record<string, unknown> = {
     '@type': 'WebPage', '@id': `${url}#webpage`, url, name, description, inLanguage: loc.htmlLang, isPartOf: { '@id': SITE_ID },
-    primaryImageOfPage: { '@type': 'ImageObject', url: SITE_URL + ogImagePath(route.path), width: 1200, height: 630 },
+    primaryImageOfPage: primaryImage(route, l),
     ...(modified ? { dateModified: modified } : {}),
   }
   const graph: Record<string, unknown>[] = [page]
@@ -111,6 +157,8 @@ function jsonLd(route: Route, l: LocaleCode, title: string, description: string)
   } else if (route.page === 'emergingJob') {
     const e = EMERGING.find(x => x.id === route.slug)!
     page.mainEntity = { '@type': 'Occupation', name: l === 'en' ? e.en : e.zh, alternateName: l === 'en' ? e.zh : e.en, description }
+    // 這一頁列出的出處（徵才、企業公告、勞動市場報告），讓引用的人找得到原始來源
+    page.citation = e.evidence.map(x => x.url)
     page.breadcrumb = { '@id': `${url}#breadcrumb` }
     graph.push(crumbs([home, list('emerging', '/emerging/'), { name, path: route.path }]))
   } else if (route.page === 'guide') {
@@ -121,6 +169,8 @@ function jsonLd(route: Route, l: LocaleCode, title: string, description: string)
     graph.push({ '@type': 'Dataset', '@id': `${url}#dataset`, name, description, url, inLanguage: loc.htmlLang, license: LICENSE,
       creator: [CHEYU, JENNY], isBasedOn: ILO_WP140, keywords: ['ISCO-08', 'generative AI exposure', 'occupations'],
       variableMeasured: l === 'en' ? 'Generative AI exposure level (ILO 2025)' : '生成式 AI 曝露程度（國際勞工組織 2025）',
+      // 同一份資料的機器可讀版（/for/agents/ 有說明），Google 資料集搜尋看 distribution
+      distribution: [{ '@type': 'DataDownload', encodingFormat: 'application/json', contentUrl: `${SITE_URL}/ai/data/occupations.json` }],
       ...(modified ? { dateModified: modified } : {}) })
     page.mainEntity = { '@id': `${url}#dataset` }
   } else if (route.page === 'report') {
@@ -141,12 +191,14 @@ export function buildHead(route: Route | null, l: LocaleCode): string {
   const { title, description: fullDescription } = pageMeta(route, l)
   const description = clip(fullDescription, l === 'en' ? 160 : 110)
   const loc = locale(l)
+  // 分享卡的標題：網域各平台會另外顯示（og:site_name），這裡只放頁名＋中文站名，首頁只放站名
+  const ogTitle = !route ? title : route.page === 'home' ? ui(l).siteTitle : `${title.split('｜')[0]}｜${ui(l).siteTitle}`
   const other = LOCALES.find(x => x.code !== l)
   const tags: string[] = [
     `<title>${esc(title)}</title>`,
     `<meta name="description" content="${esc(description)}" />`,
     `<meta property="og:site_name" content="futurehuman.work" />`,
-    `<meta property="og:title" content="${esc(title)}" />`,
+    `<meta property="og:title" content="${esc(ogTitle)}" />`,
     `<meta property="og:description" content="${esc(description)}" />`,
     `<meta property="og:locale" content="${loc.ogLocale}" />`,
     ...(other ? [`<meta property="og:locale:alternate" content="${other.ogLocale}" />`] : []),
@@ -157,7 +209,7 @@ export function buildHead(route: Route | null, l: LocaleCode): string {
     tags.push(`<meta name="robots" content="noindex, follow" />`)
   } else {
     const url = SITE_URL + route.path
-    const img = SITE_URL + ogImagePath(route.path)
+    const img = SITE_URL + ogImageUrl(route.path)
     tags.push(`<meta name="robots" content="index, follow, max-image-preview:large" />`)
     tags.push(`<meta property="og:image" content="${img}" />`, `<meta property="og:image:width" content="1200" />`, `<meta property="og:image:height" content="630" />`, `<meta property="og:image:type" content="image/png" />`, `<meta property="og:image:alt" content="${esc(title)}" />`, `<meta name="twitter:image" content="${img}" />`, `<meta name="twitter:image:alt" content="${esc(title)}" />`)
     tags.push(`<link rel="canonical" href="${url}" />`, `<meta property="og:url" content="${url}" />`,
