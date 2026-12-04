@@ -8,7 +8,7 @@ growsFrom: ["musician", "nursing-aide", "civil-engineer"]
 zh-TW:
   name: "空間調音師"
   summary: "到病房、長照機構和教室待上一整天，記下冷氣、腳步和機器提示音，再重新安排這些聲音。"
-  day: "半夜，他拿著錄音機對著牆上的呼叫鈴，聽出它和電視廣告是同一個音。天亮前，他打開呼叫鈴的背蓋，用螺絲起子把鈴聲調低一個全音。交班的時候，他跪在推車旁邊，換掉那個一推就嘎嘎響的輪子。"
+  day: "他在長照中心的走廊待到半夜，拿錄音機對著牆上的呼叫鈴，聽出它和電視廣告是同一個音。天亮前，他打開呼叫鈴的背蓋，用螺絲起子把鈴聲調低一個全音。交班的時候，他跪在推車旁邊，換掉那個一推就嘎嘎響的輪子。"
   why: "一個房間讓人安心還是煩躁，要有身體待在裡面才知道。"
   illustration: "扶著一支跟人一樣高的音叉的人"
   sceneIllustration: "夜裡長照中心的走廊，綁馬尾的調音師坐在折疊椅上，膝上放記錄板，把一邊耳機遞給推著推車的照服員"
@@ -49,7 +49,7 @@ zh-TW:
 en:
   name: "Room tuner"
   summary: "Spends whole days in hospital wards, care homes and classrooms, noting the air conditioning, footsteps and machine alerts, then rearranges those sounds."
-  day: "At midnight, holds a recorder up to the call bell on the wall and hears that it plays the same note as the TV ad. Before dawn, opens the back of the bell and turns it down a whole tone with a screwdriver. At shift change, kneels by the cart and swaps out the wheel that squeaks every time it moves."
+  day: "He stays in a care home corridor until midnight, holds a recorder up to the call bell on the wall and hears that it plays the same note as the TV ad. Before dawn, he opens the back of the bell and turns it down a whole tone with a screwdriver. At shift change, he kneels by the cart and swaps out the wheel that squeaks every time it moves."
   why: "Whether a room calms you or sets you on edge is something only a body in that room can tell."
   illustration: "A person holding a tuning fork as tall as they are"
   sceneIllustration: "A care home corridor at night: the tuner, hair in a ponytail, sits on a folding chair with a clipboard and holds out an earphone to an aide behind a cart"

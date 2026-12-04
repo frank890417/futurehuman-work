@@ -22,6 +22,11 @@ function Pic({ il, alt, wide, className = '' }: { il: IlSet; alt: string; wide?:
 
 const COLORS = ['yellow', 'red', 'blue', 'green'] as const
 
+// 「一天」切成幾拍：中文以。？為界，英文以句點、問號後的空白為界
+export function dayBeats(s: string, l: LocaleCode): string[] {
+  return s.split(l === 'en' ? /(?<=[.?!])\s+/ : /(?<=[。？])/).map(x => x.trim()).filter(Boolean)
+}
+
 export function JobBook({ l, job }: { l: LocaleCode; job: Job }) {
   const u = ui(l), p = u.pages.future
   const t = job.i18n[l]
@@ -72,8 +77,13 @@ export function JobBook({ l, job }: { l: LocaleCode; job: Job }) {
 
       {t.day && <section className={`bk-day${job.dayIls.length ? ' has-pics' : ''}`}>
         <h2 className="bk-label">{p.day}</h2>
-        {job.dayIls.length > 0 && <div className="bk-strip">{job.dayIls.map((il, i) => <Pic key={i} il={il} alt={t.dayIllustrations?.[i] || ''} className="bk-spot" />)}</div>}
-        <p>{t.day}</p>
+        {(() => {
+          // 句數等於小插圖張數：一句放在一張圖下面（繪本的「三張小插圖下面的字」，WRITING.md）；對不上就照舊排一段
+          const steps = dayBeats(t.day, l)
+          if (job.dayIls.length > 1 && steps.length === job.dayIls.length) return <ol className="bk-strip bk-steps">{job.dayIls.map((il, i) => <li key={i}><Pic il={il} alt={t.dayIllustrations?.[i] || ''} className="bk-spot" /><p>{steps[i]}</p></li>)}</ol>
+          return <>{job.dayIls.length > 0 && <div className="bk-strip">{job.dayIls.map((il, i) => <Pic key={i} il={il} alt={t.dayIllustrations?.[i] || ''} className="bk-spot" />)}</div>}
+            <p>{t.day}</p></>
+        })()}
       </section>}
 
       {t.worries && <section className="bk-worries">
