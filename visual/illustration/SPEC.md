@@ -88,6 +88,7 @@
 | `public/illustrations/jobs/` | 網站用的 WebP（產物，不要手改） |
 | `public/illustrations/scenes/`、`ui/` | 繪本版面的場景圖、小插圖與手繪零件（草案，見上） |
 | `visual/illustration/source/scenes/` | 場景圖與小插圖的原圖 |
+| `visual/illustration/source/ui/ornaments.png` | 手繪零件圖的原圖（`process.py --ui` 重做零件用） |
 | `scripts/check-illustrations.mjs` | 驗收；測試在 `check-illustrations.test.mjs` |
 
 ## 揭露與授權

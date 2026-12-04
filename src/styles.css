@@ -401,8 +401,9 @@ a { color: inherit; text-decoration-color: var(--accent); text-underline-offset:
 .bk-path .jt-signals { margin-top: 10px !important; }
 
 /* 從舊職業帶走什麼：蠟筆行李牌 */
-.bk-roots ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 20px; max-width: 50em; }
-.bk-roots li { display: grid; grid-template-columns: minmax(9em, max-content) 1fr; gap: 22px; align-items: center; }
+/* 整個清單共用一組欄（subgrid），標籤長短不一時右邊的說明仍然對齊 */
+.bk-roots ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: minmax(9em, max-content) 1fr; gap: 20px 22px; max-width: 50em; }
+.bk-roots li { display: grid; grid-column: 1 / -1; grid-template-columns: subgrid; align-items: center; }
 .bk-roots li > span { font-size: 16.5px; line-height: 1.8; }
 .bk-tag { position: relative; isolation: isolate; display: inline-block; justify-self: start; padding: 12px 22px; font-family: var(--sans); font-size: 15px; color: var(--ink); text-decoration: none; }
 .bk-tag::before { content: ''; position: absolute; inset: 0; z-index: -1; background: var(--c); opacity: 0.42; -webkit-mask-image: url(/illustrations/ui/crayon.webp); mask-image: url(/illustrations/ui/crayon.webp); -webkit-mask-size: 100% 100%; mask-size: 100% 100%; transition: opacity 0.15s; }
@@ -430,6 +431,7 @@ a { color: inherit; text-decoration-color: var(--accent); text-underline-offset:
   .bk-cover .job-summary { font-size: 19px; }
   .bk-talk li { max-width: 92%; }
   .bk-strip { grid-template-columns: repeat(3, 1fr); gap: 8px 12px; }
+  .bk-roots ul { grid-template-columns: 1fr; }
   .bk-roots li { grid-template-columns: 1fr; gap: 6px; }
   .bk-notebook { padding: 16px 18px 16px 56px; }
   .bk-notebook::before { left: 40px; }
