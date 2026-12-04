@@ -8,7 +8,7 @@ growsFrom: ["secondary-school-teacher", "carpenter", "fitness-instructor"]
 zh-TW:
   name: "實作工坊主持人"
   summary: "經營讓人親手做東西的社區空間：木工、電子、烹飪、樂器，讓人在螢幕之外重新學會用手。"
-  day: "週末上午，她帶十個家庭圍著長桌，一起做一台會發聲的小樂器。下午，她握著一個小孩的手，教他焊下第一個接點。收尾時，她舉起手數一二三，大家一起合奏一首走音的歌。"
+  day: "週末上午，她帶十個家庭圍著長桌，一起做一台會發聲的小樂器。下午，她站在一個小孩後面，教他焊下第一個接點。收尾時，她舉起手數一二三，大家一起合奏一首走音的歌。"
   why: "用手做出東西的那種自信，看影片學不來。要有人在現場示範、有人在旁邊鼓勵，才會發生。"
   illustration: "提著一個工具箱走路的人"
   situations:
@@ -46,7 +46,7 @@ zh-TW:
 en:
   name: "Hands-on lab host"
   summary: "Runs community spaces where people make things by hand, such as woodwork, electronics, cooking and instruments, so they relearn using their hands away from screens."
-  day: "On a weekend morning, she gathers ten families round a long table to build a small instrument that makes a sound. In the afternoon, she holds a child's hand and shows him how to solder his first joint. To finish, she raises a hand, counts to three, and everyone plays an out-of-tune song together."
+  day: "On a weekend morning, she gathers ten families round a long table to build a small instrument that makes a sound. In the afternoon, she stands behind a child and talks him through soldering his first joint. To finish, she raises a hand, counts to three, and everyone plays an out-of-tune song together."
   why: "The confidence that comes from making something with your own hands can't be learned from a video. It happens when someone is there to show you and someone beside you cheers you on."
   illustration: "A person walking with a toolbox"
   situations:
