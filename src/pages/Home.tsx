@@ -3,19 +3,22 @@ import { Field } from '../components/Field'
 import { JobCard } from '../components/JobCard'
 import { EngineerMap } from '../components/EngineerMap'
 import { JobSearch } from '../components/JobSearch'
+import { Procession } from '../components/Procession'
 import { GuideCards } from './GuidePage'
 
 export function Home({ l }: { l: LocaleCode }) {
   const u = ui(l), o = origin(l)
   return (
     <>
-      <header className="hero">
+      <header className="hero hero-walk">
         <Field />
-        <div className="hero-text">
+        <div className="hero-head">
           <p className="eyebrow">futurehuman.work</p>
           <h1>{u.heroTitleLines.map((line, i) => <span key={i}>{line}<br /></span>)}</h1>
           <p className="lede">{u.heroLede}</p>
           <p className="byline">{u.byline}</p>
+        </div>
+        <div className="hero-tools">
           <JobSearch l={l} id="hero-search" />
           <nav className="hero-doors" aria-label={l === 'en' ? 'Where to start' : '從哪裡開始'}>
             <a href={localePath(l, '/tree/')}>{l === 'en' ? 'The family tree of work' : '看職業全圖譜'}<span aria-hidden="true">→</span></a>
@@ -23,6 +26,7 @@ export function Home({ l }: { l: LocaleCode }) {
             <a href={localePath(l, '/openings/')}>{l === 'en' ? 'Hiring now' : '正在徵人的新工作'}<span aria-hidden="true">→</span></a>
           </nav>
         </div>
+        <Procession l={l} />
       </header>
       <main>
         <GuideCards l={l} title={l === 'en' ? 'Who this is for' : '這裡是給誰的'} lede={l === 'en' ? 'A short guide for each kind of visitor: what you can find here and what you can do with it.' : '每一種來到這裡的人，各有一份說明書：這裡有什麼給你、你可以怎麼用。'} />
