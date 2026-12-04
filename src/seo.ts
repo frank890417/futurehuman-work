@@ -92,7 +92,8 @@ function jsonLd(route: Route, l: LocaleCode, title: string, description: string)
   } else if (route.page === 'job') {
     const job = JOBS.find(j => j.slug === route.slug)!
     page['@type'] = ['WebPage', 'CreativeWork']
-    page.author = job.kind === 'conversation' ? [CHEYU, JENNY] : undefined
+    // 對談職業：名字、一句話、原句是兩人的。必備區塊寫好之後頁面大半是 AI 協助起草的想像（頁面上有標），就不再把整頁標成兩人寫的
+    page.author = job.kind === 'conversation' && job.sectionsPending ? [CHEYU, JENNY] : undefined
     page.genre = l === 'en' ? 'Speculative future job' : '推想的未來職業'
     if (job.illustration) page.image = { '@type': 'ImageObject', url: SITE_URL + job.illustration.light, width: 800, height: 800, caption: job.i18n[l].illustration }
     page.breadcrumb = { '@id': `${url}#breadcrumb` }

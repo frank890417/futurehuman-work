@@ -57,7 +57,7 @@ export function JobPage({ l, slug }: { l: LocaleCode; slug: string }) {
           return <li key={id}><a href={localePath(l, `/atlas/${id}/`)}>{occName(o, l)}</a><span>{t.roots![id]}</span></li>
         })}</ul>
       </>}
-      <JobEvolution l={l} slug={slug} />
+      {full && <JobEvolution l={l} slug={slug} />}
       {full && t.start && <><h2 className="h-small">{p.start}</h2><ul className="jp-list">{t.start.map((x, i) => <li key={i}>{x}</li>)}</ul></>}
 
       <dl className="job-meta">
@@ -65,6 +65,7 @@ export function JobPage({ l, slug }: { l: LocaleCode; slug: string }) {
         <dt>{u.added}</dt><dd>{job.added}</dd>
         {onMap && <><dt>{u.mightComeFrom}</dt><dd>{fromRoles.join(sep)}</dd></>}
       </dl>
+      {!full && <JobEvolution l={l} slug={slug} />}
       {onMap && <p className="job-practice"><strong>{u.map.practice}：</strong>{onMap[l].practice}</p>}
       <p className="who">{p.note}</p>
     </main>

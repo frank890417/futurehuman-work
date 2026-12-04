@@ -35,7 +35,7 @@ zh-TW:
     - "工具換得太快。上個月推薦的服務，這個月就被收購或停掉，要回去一家一家道歉。"
     - "客人把信任交給你，你卻沒辦法保證系統裡的資料以後會被怎麼用。"
   timeline:
-    now: "今天已經有工程師直接進駐客戶公司，把 AI 工具接進對方的系統，也有人以接案的方式替企業串接 AI，業務員開始專門賣 AI 產品。客人多半是企業。"
+    now: "今天已經有工程師直接進駐客戶公司，把 AI 工具接進對方的系統，也有人以接案的方式替企業串接 AI，也有業務員專門向客戶介紹 AI 產品與服務。客人多半是企業。"
     emerging: "小店、診所、社區據點也需要同一件事，卻請不起一整個工程團隊。有業務背景的人帶著幾個現成的工具，一家一家去談，按月收費。"
     established: "科技 BD 變成一個在地的職業，像以前的保險業務員一樣有自己的客戶名單，替一條街上的店家決定該用什麼、不該用什麼。"
     after: "大部分工具裝好就會自己設定以後，科技 BD 的工作變成幫人決定什麼時候不要再加新的科技。"
@@ -69,7 +69,7 @@ en:
     - "Tools change too fast. The service you recommended last month gets bought up or shut down this month, and you have to go back and apologise to every shop."
     - "Clients hand you their trust, and you can't promise what will happen to the data inside the system later."
   timeline:
-    now: "Today, engineers already move into client companies to wire AI tools into their systems, freelancers connect AI for businesses project by project, and salespeople specialise in AI products. Most of the clients are companies."
+    now: "Today, engineers already move into client companies to wire AI tools into their systems, freelancers connect AI for businesses project by project, and some salespeople now focus on introducing AI products and services. Most of the clients are companies."
     emerging: "Small shops, clinics and community centres need the same thing but can't afford an engineering team. People with a sales background carry a few ready-made tools from door to door and charge by the month."
     established: "Tech BD becomes a local job. Like insurance agents once did, each one has a client list and decides for the shops on a street what to use and what to skip."
     after: "Once most tools set themselves up, the tech BD's job becomes helping people decide when to stop adding new technology."

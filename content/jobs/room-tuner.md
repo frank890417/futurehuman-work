@@ -29,7 +29,7 @@ zh-TW:
     - "每個人的耳朵不一樣。為了讓一位怕吵的長輩睡著，可能讓另一位聽力退化的長輩聽不到叫人的鈴。"
     - "機器的提示音由廠商決定，想改一個音，常常要跟好幾家公司解釋為什麼。"
   timeline:
-    now: "今天，病房和教室裡的聲音沒有專人負責。照服員聽得最清楚，音樂人懂音高，土木工程師管牆和管線，三種人很少為了同一個房間坐下來談。"
+    now: "今天，國際勞工組織的研究沒有把照服員、音樂人和土木工程師列為生成式 AI 曝露職業。三種工作裡最難交給 AI 的，分別是幫人翻身和移位、用旋律和節奏表達感受、監督既有結構的維修和安全。"
     emerging: "有長照中心請一位玩過樂團的照服員，花一個月記下夜裡的每一種聲音，再找工程師一起改。住民半夜按鈴的次數變少，附近的機構開始來問怎麼做。"
     established: "調音變成照護機構和學校的固定項目：新空間啟用前調一次，住進人以後定期回來聽。機器的提示音要附一份聲音規格，跟電線規格一樣要審。"
     after: "提示音能由機器自己依房間調整以後，調音師的工作變成決定哪些聲音要留下來：老人認得的鐘聲、孩子下課的鈴聲，讓房間聽起來還是自己的。"
@@ -65,7 +65,7 @@ en:
     - "Every ear is different. Helping one light sleeper rest might mean a resident with hearing loss can no longer hear the bell."
     - "Machine alerts are set by the manufacturers. Changing a single tone can mean explaining yourself to several companies."
   timeline:
-    now: "Today nobody is in charge of how a ward or classroom sounds. Care aides hear it best, musicians know pitch, civil engineers know walls and pipes, and the three rarely sit down together about one room."
+    now: "Today, the International Labour Organization's research does not class care aides, musicians or civil engineers as exposed to generative AI. The tasks hardest to hand to AI in each are lifting and moving patients, expressing feeling through melody and rhythm, and directing the upkeep and safety of existing structures."
     emerging: "A care home asks an aide who used to play in a band to spend a month logging every sound at night, then brings in an engineer to fix them. Residents ring the bell less at night, and other homes nearby start asking how it was done."
     established: "Tuning becomes a routine part of opening a care home or school: once before the space opens, then regular visits after people move in. Machine alerts come with a sound specification that gets reviewed like the wiring."
     after: "Once machines can adjust their own alerts to the room, the tuner's job becomes deciding which sounds to keep: the clock chime the residents know, the school bell, the sounds that make a room feel like theirs."
