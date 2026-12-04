@@ -503,6 +503,7 @@
         "action": "bending close over a sheet of paper under a desk lamp in the evening, writing with a short pencil, the lamp glow a small warm yellow crayon block, the paper showing only a few loose black scribble lines"
       },
       "likeness-licensing-agent": {
+        "done": "2026-12-04",
         "note": "分鏡：（見 storyboards）",
         "setting": "Setting: a small office in an old building in the afternoon, suggested with only a few things: a window air conditioner set into the wall, one wooden desk between two chairs, an open notebook, a smartphone lying flat on the desk with a few loose black sound strokes rising from it. On the left, a man with slicked-back black hair, wearing a vermilion coat and deep green trousers, sits at the desk and slides the phone across towards the other person with two fingers, his notebook open beside him. On the right, a woman voice actor with short hair, wearing a cobalt blue sweater, sits holding a tall cup of bubble tea with a straw, the cup warm yellow crayon with small black dots of tapioca at the bottom, she has just taken the straw out of her mouth and stares at the phone. No letters or numbers anywhere."
       },
@@ -510,37 +511,44 @@
         "person": "man",
         "scene": "small office",
         "look": "with slicked-back black hair, wearing a vermilion coat and deep green trousers",
-        "action": "sitting at a desk and reading a thick stapled contract held up in both hands, the pages showing only a few loose black lines"
+        "action": "standing beside the window air conditioner set into the wall, reading a thick stapled contract held up in both hands, the pages showing only a few loose black lines",
+        "note": "第一次（12/04 16:4x）跟 day2、day3 同一張桌子、同一個坐姿：改成站在牆上的窗型冷氣旁讀合約、從零構圖（lessons ㉞）"
       },
       "likeness-licensing-agent.day2": {
+        "done": "2026-12-04",
         "person": "man",
         "scene": "small office",
         "look": "with slicked-back black hair, wearing a vermilion coat and deep green trousers",
         "action": "leaning over a contract page on the desk and drawing one long firm vermilion line through a whole paragraph with a vermilion pencil"
       },
       "likeness-licensing-agent.day3": {
+        "done": "2026-12-04",
         "person": "man",
         "scene": "small office",
         "look": "with slicked-back black hair, wearing a vermilion coat and deep green trousers",
         "action": "wearing big black headphones, leaning towards a laptop whose screen shows a row of small blank cobalt blue rectangles, one finger pointing at one of them as if he has just heard something"
       },
       "live-presence-designer": {
+        "done": "2026-12-04",
         "note": "分鏡：（見 storyboards）",
         "setting": "Setting: the upstairs room of an old clinic at night, used as a tiny venue, suggested with only a few things: a small old registration window still set into the wall, a ring of wooden chairs with a few seated audience members (left uncolored, just black brush lines) seen from behind, and one hanging lamp whose glow is a small warm yellow crayon block. On the left, a man with short hair, wearing a deep green coat and cobalt blue trousers crouches behind the back row of chairs with one hand raised in the air, about to lower it. On the right, in the middle of the ring, a cellist, a woman with long hair wearing a cobalt blue dress, plays a cello drawn in black brush, her bow almost still, eyes closed. No letters or numbers anywhere."
       },
       "live-presence-designer.day1": {
+        "done": "2026-12-04",
         "person": "man",
         "scene": "old clinic upstairs room",
         "look": "with short hair, wearing a deep green coat and cobalt blue trousers",
         "action": "sitting alone on one chair in an empty room, one hand raised, looking up at a hanging lamp"
       },
       "live-presence-designer.day2": {
+        "done": "2026-12-04",
         "person": "man",
         "scene": "old clinic upstairs room",
         "look": "with short hair, wearing a deep green coat and cobalt blue trousers",
         "action": "carrying a folding wooden chair and setting it down into a ring of chairs, head tilted as if listening"
       },
       "live-presence-designer.day3": {
+        "done": "2026-12-04",
         "person": "man",
         "scene": "old clinic upstairs room",
         "look": "with short hair, wearing a deep green coat and cobalt blue trousers",
