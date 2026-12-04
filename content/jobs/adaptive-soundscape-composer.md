@@ -11,6 +11,11 @@ zh-TW:
   day: "她蹲在一座車站大廳的柱子旁，早上錄一次人流的聲音，晚上再錄一次。接著，她攤開筆記本，寫下和聲的規則：尖峰時刻變慢，深夜變亮。最後，她站在月台上，聽音樂跟著列車進站變化。"
   why: "AI 可以生出無限多首歌，但「這個地方此刻應該聽起來像什麼」需要一個用身體去聽的人。"
   illustration: "舉著長桿收音麥克風走路的人"
+  sceneIllustration: "夜裡的小鎮月台，屋簷下掛著喇叭，作曲家一手按著耳機往月台另一頭走，兩個人坐在長椅上等車，穿綠制服的站務員站在月台邊，列車的燈從彎道那邊照過來"
+  dayIllustrations:
+    - "蹲在柱子旁、把錄音機伸向走過的人群的人"
+    - "坐在長椅上、在筆記本畫一條起伏的線的人"
+    - "站在月台邊、一手按著耳機，看列車的燈照過來的人"
   situations:
     - "車站的廣播和背景音樂混在一起，旅客常常聽漏月台變更。"
     - "社區公園想在晚上放一點聲音，讓散步的人安心，又不吵到旁邊的住戶。"
@@ -45,6 +50,11 @@ en:
   day: "She crouches by a pillar in a station concourse and records the crowd going past, once in the morning and again at night. Then she opens her notebook and writes harmonic rules: slow down at rush hour, brighten late at night. Finally, she stands on the platform and listens as the music shifts with each arriving train."
   why: "AI can produce endless songs, but what a place should sound like right now takes someone who listens with their body."
   illustration: "A person walking with a boom microphone held overhead"
+  sceneIllustration: "A small-town platform at night, a speaker hanging under the eaves: the composer walks towards the far end with one hand on her headphones, two people wait on a bench, and the attendant in a green uniform stands at the edge as a train's headlight sweeps in from the curve"
+  dayIllustrations:
+    - "A person crouching by a pillar, holding a recorder out towards a passing crowd"
+    - "A person on a bench drawing a wavy line in a notebook"
+    - "A person at the edge of a platform, one hand on their headphones, as a train's headlight comes towards them"
   situations:
     - "The station announcements and the background music blur together, and passengers keep missing platform changes."
     - "A neighbourhood park wants a little sound at night so walkers feel safe, without disturbing the people living next to it."

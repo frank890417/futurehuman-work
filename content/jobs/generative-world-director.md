@@ -12,6 +12,11 @@ zh-TW:
   day: "早上，她一段一段檢查昨晚世界自己長出的三百段劇情。中午，她挑出一段，寫進這個世界的正史。傍晚，她找出一條讓角色變得太順從的規則，動手改掉。"
   why: "生成可以交給機器，「這個世界想說什麼」只能由作者決定。導演的工作從拍片變成照顧一個世界。"
   illustration: "捧著一個裝著小小世界的玻璃罩走路的人"
+  sceneIllustration: "太陽曬著鐵皮屋頂的頂樓工作室：導演站在桌邊，把一張紙夾到牆上手畫的小鎮地圖旁邊，桌上放著一碗稀飯，隔壁桌穿綠色帽T的工程師摀著嘴打哈欠"
+  dayIllustrations:
+    - "坐在桌前、旁邊一碗稀飯，往下看一長條螢幕的人"
+    - "站在桌邊、拿起一張印出來的紙仔細看的人"
+    - "在檯燈下的桌邊、用鉛筆在一本厚書上劃一條線的人"
   situations:
     - "孩子每晚聽的睡前故事都不一樣，可是主角越來越愛說教，你不知道該找誰。"
     - "博物館想做一座會自己長故事的老城模型，讓每天來的人遇到不一樣的街坊。"
@@ -51,6 +56,11 @@ en:
   day: "In the morning, she goes through the three hundred storylines the world grew on its own overnight, one by one. At noon, she picks one and writes it into the world's canon. Towards evening, she finds the rule that was making the characters too obedient and changes it."
   why: "Generation can be handed to machines. What the world is trying to say can only be decided by its author. Directing shifts from shooting films to tending a world."
   illustration: "A person carrying a glass dome with a tiny world inside"
+  sceneIllustration: "A rooftop studio under a sun-warmed tin roof: the director stands at her desk and clips a printed page beside a hand-drawn map of a small town on the wall, a bowl of porridge on the desk, while the engineer in a green hoodie yawns at the next desk"
+  dayIllustrations:
+    - "A person at a desk with a bowl of porridge, reading down a tall screen"
+    - "A person standing at a desk, holding up a printed page to read it closely"
+    - "A person at a desk under a lamp, striking out a line in a thick book with a pencil"
   situations:
     - "Your child's bedtime story is different every night, but the hero keeps getting preachier, and you don't know who to ask."
     - "A museum wants a model of the old town that grows its own stories, so visitors meet different neighbours every day."
