@@ -9,7 +9,7 @@ signals: ["ai-assurance-evaluator", "ai-evaluation-engineer"]
 zh-TW:
   name: "AI 現場稽核員"
   summary: "到醫院、學校、工廠，在真實環境裡測試 AI 系統會不會出錯、偏誤，或讓某些人被排除。"
-  day: "一大早，她在一間長照中心的交誼廳架好三腳架，看跌倒偵測系統一整天。警報每響一次，她就跑過去，記下它又把坐輪椅的阿嬤當成跌倒。傍晚，她回頭找廠商的工程師，一起把測試規格改掉。"
+  day: "一大早，她在一間長照中心的交誼廳架好三腳架，看跌倒偵測系統一整天。警報每響一次，她就跑過去，把它對輪椅使用者的誤報記下來。傍晚，她回頭找廠商的工程師，一起把測試規格改掉。"
   why: "實驗室的分數擋不住真實世界的意外。要有人到現場，用眼睛和常識看系統怎麼對待人。"
   illustration: "肩扛三腳架、架頂裝著感測盒走路的人"
   situations:
@@ -48,7 +48,7 @@ zh-TW:
 en:
   name: "Field AI auditor"
   summary: "Goes into hospitals, schools and factories to test whether AI systems fail, discriminate or shut certain people out in real conditions."
-  day: "Early in the morning, she sets up her tripod in a care home lounge and watches the fall-detection system for the whole day. Each time the alarm goes off, she hurries over and logs another false alarm for a resident in a wheelchair. In the evening, she goes back to the vendor's engineers and rewrites the test spec with them."
+  day: "Early in the morning, she sets up her tripod in a care home lounge and watches the fall-detection system for the whole day. Each time the alarm goes off, she hurries over and logs its false alarms for wheelchair users. In the evening, she goes back to the vendor's engineers and rewrites the test spec with them."
   why: "Lab scores don't catch real-world surprises. Someone has to be on site, using eyes and common sense to see how a system treats people."
   illustration: "A person walking with a tripod on one shoulder, a sensor box on top"
   situations:
