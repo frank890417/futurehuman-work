@@ -489,6 +489,7 @@
         "action": "sitting at a wooden desk and pushing a stack of printed pages back across the desk away from her with one hand, three big vermilion crosses on the top page"
       },
       "human-touch-editor.day2": {
+        "done": "2026-12-04",
         "person": "woman",
         "scene": "small study",
         "look": "with her hair in a small bun, wearing a cobalt blue coat and deep green trousers",
@@ -555,44 +556,52 @@
         "action": "standing by a doorway at night with a small open notebook, leaning towards a departing audience member (left uncolored) who is saying something to him"
       },
       "provenance-examiner": {
+        "done": "2026-12-04",
         "note": "分鏡：（見 storyboards）",
         "setting": "Setting: a small meeting room at a TV newsroom in the early morning, suggested with only a few things: a long table with three paper coffee cups, a laptop, and a big wall screen showing a simple drawing of a mountain road with muddy water drawn as loose black wavy strokes rushing across it, one utility pole on the right with a small blank plate on it, and one big tree on the hillside. On the left, a woman with long straight hair, wearing a deep green coat and black trousers stands by the screen, one hand pointing at the tree, the other holding a marker, a vermilion circle drawn round the tree on the screen. On the right, a news editor, a man with short hair and round glasses wearing a cobalt blue shirt, stands holding up his wrist and tapping his watch, mouth open mid-question. No letters or numbers anywhere."
       },
       "provenance-examiner.day1": {
+        "done": "2026-12-04",
         "person": "woman",
         "scene": "newsroom meeting room",
         "look": "with long straight hair, wearing a deep green coat and black trousers",
         "action": "standing in front of a big screen that shows a simple mountain road with muddy water and one utility pole, pointing at the pole and leaning in to look closely"
       },
       "provenance-examiner.day2": {
+        "done": "2026-12-04",
         "person": "woman",
         "scene": "newsroom meeting room",
         "look": "with long straight hair, wearing a deep green coat and black trousers",
         "action": "sitting at a table and signing the last page of a thick report with a pen, the signature only a loose black scribble"
       },
       "provenance-examiner.day3": {
+        "done": "2026-12-04",
         "person": "woman",
         "scene": "newsroom meeting room",
         "look": "with long straight hair, wearing a deep green coat and black trousers",
         "action": "pinning small blank cards one by one onto a cork board on the wall at night, a desk lamp beside her glowing as a small warm yellow crayon block"
       },
       "ritual-designer": {
+        "done": "2026-12-04",
         "note": "分鏡：（見 storyboards）",
         "setting": "Setting: a small print shop down a lane in the early evening, suggested with only a few things: a rolling shutter pulled halfway down, one wall covered edge to edge with posters drawn as plain blocks of warm yellow, cobalt blue and vermilion crayon, and an old printing press with a big black roller. On the left, a young man with his hair tied up in a small bun, wearing a vermilion coat and deep green trousers lays one last blank sheet of paper (left uncolored) onto the feed board of the press and takes a small step back. On the right, an old printer, a man with short hair (left uncolored, just black brush lines) wearing a cobalt blue work apron, stands beside the press with a rag in one hand, wiping the same spot on the machine. No letters or numbers anywhere on the posters."
       },
       "ritual-designer.day1": {
+        "done": "2026-12-04",
         "person": "man",
         "scene": "print shop",
         "look": "with his hair tied up in a small bun, wearing a vermilion coat and deep green trousers",
         "action": "sitting at a small table across from an old printer (left uncolored) who holds a cup of tea, leaning forward and listening"
       },
       "ritual-designer.day2": {
+        "done": "2026-12-04",
         "person": "man",
         "scene": "print shop",
         "look": "with his hair tied up in a small bun, wearing a vermilion coat and deep green trousers",
         "action": "holding a phone to his ear, a sheet of paper in his other hand with a column of small black ticks"
       },
       "ritual-designer.day3": {
+        "done": "2026-12-04",
         "person": "man",
         "scene": "print shop",
         "look": "with his hair tied up in a small bun, wearing a vermilion coat and deep green trousers",
