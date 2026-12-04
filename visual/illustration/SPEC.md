@@ -94,7 +94,7 @@
 ## 揭露與授權
 
 - 插圖由 Google Gemini 生成，構想、prompt、挑選與後製是我們做的；網站的 `/ai/data/future-jobs.json` 與這份規範都寫明。
-- 插圖**不在** `LICENSE-CONTENT.md`（CC BY 4.0）或 `LICENSE`（MIT）的涵蓋範圍內，等哲宇與 Jenny 決定。
+- 插圖以 CC BY 4.0 授權（2026-12-04 哲宇決定），範圍與標示方式見 `LICENSE-CONTENT.md`。
 
 ## 繪本版面的圖（2026-12-04 起量產）
 

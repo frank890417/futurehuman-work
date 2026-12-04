@@ -1,8 +1,14 @@
-# 內容授權 / Content license
+# 內容與插圖授權 / Content and illustration license
 
 ## 中文
 
-`content/` 資料夾裡的文字與整理過的資料（〈緣起〉、分析報告、職業描述、未來職業、工程師的未來圖譜、研究摘錄的中英文摘要），以 [創用 CC 姓名標示 4.0 國際（CC BY 4.0）](https://creativecommons.org/licenses/by/4.0/deed.zh-hant) 授權。程式碼另以 MIT 授權，見 `LICENSE`。
+下面三類以 [創用 CC 姓名標示 4.0 國際（CC BY 4.0）](https://creativecommons.org/licenses/by/4.0/deed.zh-hant) 授權：
+
+- **文字與資料**：`content/` 資料夾裡的文字與整理過的資料（〈緣起〉、分析報告、職業描述、未來職業、工程師的未來圖譜、研究摘錄的中英文摘要）。
+- **插圖**：`public/illustrations/` 與 `visual/illustration/` 裡的插圖、原圖、prompt 與插圖規範。插圖由 Google Gemini 生成，構想、prompt、挑選與後製是我們做的。我們就自己擁有的權利，以 CC BY 4.0 授權。
+- **文件**：`README.md`、`CONTRIBUTING.md`、`ROADMAP.md`、`CLAUDE.md`、`refs/README.md`。
+
+程式碼與設定檔另以 MIT 授權，資料夾清單見 `LICENSE`。網站名稱與識別（`public/favicon.svg`、`visual/identity/`）保留所有權利。
 
 你可以自由分享、改作、商業使用，只要標示來源：
 
@@ -21,12 +27,18 @@
 - **微軟研究院 AI 適用度分數**：`content/atlas/occupations.json` 的 `exposure_alt` 欄位取自 [microsoft/working-with-ai](https://github.com/microsoft/working-with-ai)（CC BY 4.0）。出處：Tomlinson, K., Jaffe, S., Wang, W., Counts, S., Suri, S. *Working with AI: Measuring the Applicability of Generative AI to Occupations*. Microsoft Research, 2025。其中部分資料來自 O\*NET（CC BY 4.0，O\*NET® 為美國勞工部的商標）。
 - **美國勞工統計局（BLS）就業人數**：OEWS 2025 年 5 月資料，屬美國政府公共領域資料。
 - **研究摘錄**：分析報告與研究摘錄裡的數字與短句引自各篇研究，版權屬原作者與出版者，每一筆都附出處。我們的授權只涵蓋我們自己寫的摘要文字，不涵蓋被引用的原文。
-- **公司 logo**：職缺版上的公司 logo（`public/logos/`）取自各公司官網宣告的圖示，是各公司的商標，只用來標示是哪一家公司的職缺。它們不在 CC BY 4.0 授權範圍內，也不代表那些公司與本站有任何關係或認可。公司若不希望出現，開一個「更正資料」的 Issue，我們會移除。
+- **公司 logo**：職缺版上的公司 logo（`public/logos/`）取自各公司官網宣告的圖示，是各公司的商標，只用來標示是哪一家公司的職缺。它們不在 CC BY 4.0 或 MIT 授權範圍內，也不代表那些公司與本站有任何關係或認可。公司若不希望出現，開一個「更正或補來源」的 Issue，或寫信到 hello@futurehuman.work，我們會移除。
 - **〈緣起〉裡的引句**：出自吳哲宇與 Jenny 2026 年 11 月 23 日的對談錄音，錄音本身沒有公開，也不在這份授權裡。
 
 ## English
 
-The texts and curated data in the `content/` directory (the origin essay, the report, occupation descriptions, future jobs, the engineer future map, and the bilingual summaries of research findings) are licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). The source code is licensed separately under MIT; see `LICENSE`.
+Three kinds of material are licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/):
+
+- **Text and data**: the texts and curated data in the `content/` directory (the origin essay, the report, occupation descriptions, future jobs, the engineer future map, and the bilingual summaries of research findings).
+- **Illustrations**: the illustrations, source images, prompts and illustration specification in `public/illustrations/` and `visual/illustration/`. They were generated with Google Gemini from our ideas and prompts, then selected and edited by us. We license whatever rights we hold in them under CC BY 4.0.
+- **Documentation**: `README.md`, `CONTRIBUTING.md`, `ROADMAP.md`, `CLAUDE.md` and `refs/README.md`.
+
+The source code and configuration files are licensed separately under MIT; `LICENSE` lists the folders. The site's name and visual identity (`public/favicon.svg`, `visual/identity/`) are all rights reserved.
 
 You may share, adapt and use them commercially, as long as you credit:
 
@@ -45,5 +57,5 @@ This site curates and adapts other people's data, which come with their own term
 - **Microsoft Research AI applicability scores**: the `exposure_alt` field in `content/atlas/occupations.json` comes from [microsoft/working-with-ai](https://github.com/microsoft/working-with-ai) (CC BY 4.0). Cite: Tomlinson, K., Jaffe, S., Wang, W., Counts, S., Suri, S. *Working with AI: Measuring the Applicability of Generative AI to Occupations*. Microsoft Research, 2025. Parts of that data derive from O\*NET (CC BY 4.0; O\*NET® is a trademark of USDOL/ETA).
 - **US Bureau of Labor Statistics employment figures**: OEWS May 2025 data, in the US public domain.
 - **Research findings**: figures and short quotations in the report and findings come from the cited studies, whose copyright stays with their authors and publishers. Each one links its source. Our license covers only the summaries we wrote, not the quoted originals.
-- **Company logos**: the logos on the openings page (`public/logos/`) come from each company's own site icon. They are trademarks of their owners, used only to identify whose posting it is. They are not covered by CC BY 4.0 and do not imply any affiliation with or endorsement of this site. A company that prefers not to appear can open a "Correction" issue and we will remove it.
+- **Company logos**: the logos on the openings page (`public/logos/`) come from each company's own site icon. They are trademarks of their owners, used only to identify whose posting it is. They are not covered by CC BY 4.0 or MIT and do not imply any affiliation with or endorsement of this site. A company that prefers not to appear can open a "Correction or source" issue or write to hello@futurehuman.work, and we will remove it.
 - **Quotations in the origin essay** come from an unpublished recording of a conversation between Che-Yu Wu and Jenny on 23 November 2026. The recording itself is not published and not covered by this license.

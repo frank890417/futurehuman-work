@@ -75,7 +75,7 @@ futurehuman.work 是吳哲宇與 Jenny 的藝術嘗試，記錄 AI 時代人類�
 
 ## 授權
 
-投稿即表示你同意你的投稿以和本站相同的條款授權：文字與資料用 CC BY 4.0，程式碼用 MIT（見 `LICENSE-CONTENT.md` 與 `LICENSE`）。
+投稿即表示你同意你的投稿以和本站相同的條款授權：文字、資料與圖用 CC BY 4.0，程式碼用 MIT（見 `LICENSE-CONTENT.md` 與 `LICENSE`）。
 
 ---
 
@@ -120,4 +120,4 @@ Run `npm run build` before sending a pull request. It checks both languages, lin
 
 ### License
 
-By contributing, you agree that your contribution is licensed under the same terms as the site: CC BY 4.0 for text and data, MIT for code (see `LICENSE-CONTENT.md` and `LICENSE`).
+By contributing, you agree that your contribution is licensed under the same terms as the site: CC BY 4.0 for text, data and images, MIT for code (see `LICENSE-CONTENT.md` and `LICENSE`).

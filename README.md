@@ -91,4 +91,4 @@ Mac Studio 每週四 03:30 自動跑一次（routine `futurehuman-jobradar-weekl
 ## 投稿與授權
 
 - 歡迎投稿未來職業、回報正在出現的職業、更正或補來源、一般回饋，見 [CONTRIBUTING.md](CONTRIBUTING.md)。GitHub 上有四張投稿表單（`.github/ISSUE_TEMPLATE/`），不用寫程式。網站上的說明在 `/for/contributors/`。
-- 程式碼：MIT（[LICENSE](LICENSE)）。文字與資料（`content/`）：CC BY 4.0（[LICENSE-CONTENT.md](LICENSE-CONTENT.md)）。第三方資料依各自條款：國際勞工組織的曝露資料（CC BY 4.0，改作聲明見 LICENSE-CONTENT）、微軟研究院的適用度分數（CC BY 4.0）、美國勞工統計局的就業人數（公共領域）。
+- 程式碼與設定檔：MIT（[LICENSE](LICENSE) 列出資料夾）。文字與資料（`content/`）、插圖（`public/illustrations/`、`visual/illustration/`，由 Google Gemini 生成，構想、prompt、挑選與後製是我們做的）、文件：CC BY 4.0（[LICENSE-CONTENT.md](LICENSE-CONTENT.md)）。公司 logo（`public/logos/`）是各公司的商標，不在授權範圍內。網站名稱與識別保留所有權利。第三方資料依各自條款：國際勞工組織的曝露資料（CC BY 4.0，改作聲明見 LICENSE-CONTENT）、微軟研究院的適用度分數（CC BY 4.0）、美國勞工統計局的就業人數（公共領域）。
