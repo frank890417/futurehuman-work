@@ -244,6 +244,12 @@
       "action": "hugging a big roll of posters, a few loose sheets slipping out",
       "colors": "His coat is one vermilion crayon block. The posters are warm yellow crayon.",
       "done": "2026-12-03"
+    },
+    "dream-maker": {
+      "person": "a tall woman with a short black bob, wearing a long coat and wide trousers, walking briskly in side view",
+      "action": "holding a long thin conductor's baton raised in one hand, and from its tip five long loose ribbons stream back through the air behind her in big gentle waves",
+      "colors": "Her coat is left uncolored (just black brush lines) and her wide trousers are deep green crayon. The five ribbons are cobalt blue, warm yellow, vermilion, deep green and black.",
+      "done": "2026-12-04"
     }
   },
   "picturebook": {
@@ -287,6 +293,58 @@
         "scene": "care home",
         "look": "with light grey hair tied back in a low ponytail, wearing a warm yellow coat and deep green trousers",
         "action": "kneeling beside a small cobalt blue cart tipped on its side, fitting a new wheel onto it, an old wheel lying next to him"
+      },
+      "dream-maker": {
+        "done": "2026-12-04",
+        "setting": "Setting: an old sugar mill warehouse at night, suggested with only a few things: two tall old wooden pillars, one hanging work lamp, a long bare table with three chairs, a wide doorway on the left. On the left, a tall woman with a short black bob, wearing a long coat left uncolored (just black brush lines) and deep green wide trousers, takes one slow step in through the doorway, head slightly lowered as if listening, one hand raised a little. On the right, a chef in a white jacket and a vermilion apron stands by the table and holds out a plate of roasted sweet potatoes toward her, a few warm yellow wavy strokes of warmth rising from the plate. In the far right corner, a small cobalt blue speaker with a few loose cobalt blue wind strokes drifting from it. The lamp glow is a small warm yellow crayon block."
+      },
+      "dream-maker.day1": {
+        "done": "2026-12-04",
+        "person": "woman",
+        "scene": "sugar mill warehouse",
+        "look": "with a short black bob, wearing a long coat left uncolored (just black brush lines) and deep green wide trousers",
+        "action": "standing beside a few tall deep green sugar cane stalks bending in the wind, holding up a small phone toward them to record the sound"
+      },
+      "dream-maker.day2": {
+        "done": "2026-12-04",
+        "person": "woman",
+        "scene": "sugar mill warehouse",
+        "look": "with a short black bob, wearing a long coat left uncolored (just black brush lines) and deep green wide trousers",
+        "action": "leaning over a table and drawing one long wavy line with small dots along it on a very long strip of paper that spills off the table edge, a pencil in her hand"
+      },
+      "dream-maker.day3": {
+        "done": "2026-12-04",
+        "person": "woman",
+        "scene": "sugar mill warehouse",
+        "look": "with a short black bob, wearing a long coat left uncolored (just black brush lines) and deep green wide trousers",
+        "action": "walking slowly through an open doorway, one hand raised a little, head tilted as if listening, a small notebook held in her other hand"
+      },
+      "loneliness-prescriber": {
+        "todo": true,
+        "storyboard": "星期三上午九點半，里民活動中心的木工坊門口。東西：拉起一半的鐵捲門、兩張圓板凳、放著鉋刀和刨花的工作台、架上的小收音機、男人手裡的一張單子。她（包頭、鈷藍外套，照封面）把一張圓板凳放到最靠近門的地方；右邊是退休的公車司機站在門口捏著單子，穿深綠外套。",
+        "day": [
+          "陪一位男人並肩走進木工坊的門",
+          "翻開記事本",
+          "低頭、兩手拿著手機打字"
+        ]
+      },
+      "certified-handmade-maker": {
+        "todo": true,
+        "storyboard": "下午三點，巷子底的鐵皮工作室。東西：左右擺頭的電風扇、還沒上油的木椅、游標卡尺、鉋刀、地上一捲一捲的鉋花。他（短髮、鈷藍外套，照封面）蹲在椅背後面用鉋刀順著木紋推一下；右邊是國小老師坐在椅子上往後靠，穿朱紅上衣。",
+        "day": [
+          "把做好的木椅翻正放在地上",
+          "舉著相機對著椅子",
+          "拿鉛筆寫一張小卡片"
+        ]
+      },
+      "circular-materials-detective": {
+        "todo": true,
+        "storyboard": "下午四點，雷陣雨裡的回收場鐵皮棚。東西：有雨絲的鐵皮屋頂、一堆舊電扇和電鍋、翻過來拆掉底板的掃地機器人、一桶乾沙、十字螺絲起子。他（戴帽、朱紅外套，照封面）戴著手套兩手把鼓起來的電池放進沙桶；右邊是回收場老闆娘站在舊家電堆旁，穿鈷藍。",
+        "day": [
+          "蹲在機櫃前清點",
+          "兩手各拿一張卡，分到左右兩堆",
+          "手機貼耳講電話"
+        ]
       }
     }
   }
