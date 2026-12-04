@@ -12,6 +12,11 @@ zh-TW:
   day: "上午，他幫一位配音員審一份遊戲公司的合成聲音合約。中午，他拿紅筆，把永久授權的條款整條刪掉。下午，他戴上耳機一支一支聽，查出一支沒經過她同意、用了她聲音的廣告。"
   why: "一個人的聲音可以被無限複製以後，同意與報酬需要有人代為把關，這是關係與談判的工作。"
   illustration: "舉著一張空白面具走路的人"
+  sceneIllustration: "老大樓的小辦公室，牆上嵌著一台窗型冷氣。經紀人坐在桌前，用兩根手指把手機推向對面，手機冒出幾道聲音的線，配音員坐在對面，手上一杯珍珠奶茶，看著那支手機"
+  dayIllustrations:
+    - "站在窗型冷氣旁、雙手拿著一份厚合約讀的人"
+    - "彎腰在合約上、用紅筆劃掉一整段的人"
+    - "戴著耳機、湊近筆電，指著螢幕上一格藍色方塊的人"
   situations:
     - "你在電台主持了二十年，有一天在一支廣告裡聽到自己的聲音，可是你沒錄過。"
     - "遊戲公司寄來一份合約，要把你的聲音做成 AI，你看不出哪一條最危險。"
@@ -50,6 +55,11 @@ en:
   day: "In the morning, he goes through a game studio's synthetic-voice contract for a voice actor. At noon, he strikes out the perpetual-licence clause in red. In the afternoon, he puts on his headphones and listens to ad after ad until he finds one that used her voice without her consent."
   why: "Once a voice can be copied endlessly, consent and payment need someone guarding them. That is work of relationships and negotiation."
   illustration: "A person walking with a blank mask held up on a stick"
+  sceneIllustration: "A small office in an old building, a window air conditioner set into the wall: the agent sits at the desk and slides his phone across with two fingers, a few sound lines rising from it, while the voice actor sits opposite with a cup of bubble tea, watching the phone"
+  dayIllustrations:
+    - "A person standing by a window air conditioner, reading a thick contract held in both hands"
+    - "A person bent over a contract, striking out a whole paragraph in red pencil"
+    - "A person in headphones leaning towards a laptop, pointing at one of a row of blue blocks on the screen"
   situations:
     - "You've hosted a radio show for twenty years, and one day you hear your own voice in an ad you never recorded."
     - "A game studio sends you a contract to turn your voice into AI, and you can't tell which clause is the dangerous one."
