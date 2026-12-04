@@ -31,7 +31,7 @@ function Scenes({ l }: { l: LocaleCode }) {
               <IlPic il={j.sceneIl!} alt={t.sceneIllustration || ''} wide className="hb-scene-pic"
                 sizes={i === 0 ? '(max-width: 900px) 100vw, 760px' : '(max-width: 600px) 50vw, (max-width: 1000px) 33vw, 400px'} />
               <div className="hb-scene-page">
-                <h3><CardLink href={localePath(l, `/jobs/${j.slug}/`)}>{t.name}<span aria-hidden="true"> →</span></CardLink></h3>
+                <h3><CardLink href={localePath(l, `/jobs/${j.slug}/`)}>{t.name}</CardLink></h3>
                 {i === 0 && <>
                   <p className="hb-scene-text">{t.scene}</p>
                   <p className="hb-scene-note">{u.homeSceneNote}</p>
