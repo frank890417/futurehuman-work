@@ -660,44 +660,52 @@
         "action": "kneeling beside an old water valve among a few tomato plants with small vermilion tomatoes, strapping a small black motor onto the valve handle, a vermilion cable trailing from it"
       },
       "algorithm-ombudsperson": {
+        "done": "2026-12-04",
         "note": "分鏡：（見 storyboards）（總管修正：三張都坐在桌前，day1 改站在檔案櫃旁（lessons ㉞））",
         "setting": "Setting: a government agency meeting room in the afternoon with the curtains drawn, suggested with only a few things: a long table, a projector screen showing a few blank cobalt blue boxes joined by lines (no text), an open laptop, a warm yellow box with one big round vermilion pause button on top sitting at the end of the table. On the left, a woman with her black hair in a low bun, wearing a deep green coat and trousers left uncolored (just black brush lines), stands and slides one sheet of paper across the table with her fingertips. On the right, a young caseworker in a vermilion cardigan sits behind the laptop, both hands raised a little, palms open."
       },
       "algorithm-ombudsperson.day1": {
+        "done": "2026-12-04",
         "person": "woman",
         "scene": "agency meeting room",
         "look": "with her black hair in a low bun, wearing a deep green coat and trousers left uncolored (just black brush lines)",
         "action": "standing beside a tall filing cabinet with one drawer pulled out, turning the pages of a thick open case file held on her arm, one page at a time"
       },
       "algorithm-ombudsperson.day2": {
+        "done": "2026-12-04",
         "person": "woman",
         "scene": "agency meeting room",
         "look": "with her black hair in a low bun, wearing a deep green coat and trousers left uncolored (just black brush lines)",
         "action": "sitting across a table from an official in a vermilion cardigan and pointing at a projector screen that shows a few blank cobalt blue boxes joined by lines"
       },
       "algorithm-ombudsperson.day3": {
+        "done": "2026-12-04",
         "person": "woman",
         "scene": "agency meeting room",
         "look": "with her black hair in a low bun, wearing a deep green coat and trousers left uncolored (just black brush lines)",
         "action": "writing in a thick report at a desk at night under a small warm yellow lamp, a stack of case files beside her"
       },
       "animal-seat-delegate": {
+        "done": "2026-12-04",
         "note": "分鏡：（見 storyboards）",
         "setting": "Setting: inside a large automated hen house at dawn, suggested with only a few things: a row of ceiling lamps as small warm yellow crayon glows, a long feed track along the floor, a small boxy egg-collecting robot on wheels, a big round wall fan at the left edge with a few loose cobalt blue wind strokes blowing from it. On the left, right in front of the fan in an empty patch of floor, a man with short black hair, wearing a cobalt blue coat and trousers left uncolored (just black brush lines), sits alone on an upturned plastic crate with a notebook open on his knee, shoulders hunched against the wind, head turned toward the hens. On the right, many warm yellow hens with vermilion combs crowd together in one tight bunch."
       },
       "animal-seat-delegate.day1": {
+        "done": "2026-12-04",
         "person": "man",
         "scene": "automated hen house",
         "look": "with short black hair, wearing a cobalt blue coat and trousers left uncolored (just black brush lines)",
         "action": "crouching in a long aisle between warm yellow hens before dawn, one small warm yellow lamp glowing above him"
       },
       "animal-seat-delegate.day2": {
+        "done": "2026-12-04",
         "person": "man",
         "scene": "automated hen house",
         "look": "with short black hair, wearing a cobalt blue coat and trousers left uncolored (just black brush lines)",
         "action": "sitting on an upturned plastic crate and writing in a notebook on his knee, a tight bunch of warm yellow hens huddled in a corner in front of him"
       },
       "animal-seat-delegate.day3": {
+        "done": "2026-12-04",
         "person": "man",
         "scene": "automated hen house",
         "look": "with short black hair, wearing a cobalt blue coat and trousers left uncolored (just black brush lines)",
@@ -770,8 +778,8 @@
         "action": "sitting beside an open laptop with a blank screen, holding an open diary and drawing a circle on one of its blank pages with a pen"
       },
       "civic-jury-member": {
-        "note": "分鏡：（見 storyboards）（總管修正：三張都寫到坐或桌，day2 寫明站著（lessons ㉞））",
-        "setting": "Setting: a primary school audio-visual room on a Saturday morning, suggested with only a few things: long tables pushed into a circle, a few folding chairs, an air conditioner high on the wall with a few loose cobalt blue cool-air strokes, a cobalt blue ballot box on a side table. On the left, an older man with short white hair left uncolored (just black brush lines), wearing a deep green coat and cobalt blue trousers, sits at the table in small reading glasses, holding up one sheet of essay paper covered in a child's scribble lines (not letters) and raising his other hand. On the right, a high-school girl in a warm yellow hoodie sits laughing, one hand on her stomach. Behind them, two or three other seated people drawn only in black brush lines."
+        "note": "分鏡：（見 storyboards）（總管修正：三張都寫到坐或桌，day2 寫明站著（lessons ㉞））；第一次（12/04 17:3x）高中生畫了張大嘴笑：setting 拿掉 laughing，改成肩膀抖動、臉留白",
+        "setting": "Setting: a primary school audio-visual room on a Saturday morning, suggested with only a few things: long tables pushed into a circle, a few folding chairs, an air conditioner high on the wall with a few loose cobalt blue cool-air strokes, a cobalt blue ballot box on a side table. On the left, an older man with short white hair left uncolored (just black brush lines), wearing a deep green coat and cobalt blue trousers, sits at the table in small reading glasses, holding up one sheet of essay paper covered in a child's scribble lines (not letters) and raising his other hand. On the right, a high-school girl in a warm yellow hoodie sits leaning back with her shoulders shaking, one hand on her stomach, her face left completely blank. Behind them, two or three other seated people drawn only in black brush lines."
       },
       "civic-jury-member.day1": {
         "person": "man",
@@ -858,29 +866,33 @@
         "action": "walking outside at the head of a short line of small children, carrying a glass of water in one hand and a torch in the other"
       },
       "decision-interpreter": {
+        "done": "2026-12-04",
         "note": "分鏡：（見 storyboards）（總管修正：white 不在色票：條紋袋只留朱紅）",
         "setting": "Setting: a small office beside a market in the afternoon, suggested with only a few things: a standing electric fan, a plain desk with a small printer on it, a plastic chair, a half-raised rolling shutter at the right edge. On the left, a man with short curly hair, wearing a cobalt blue coat and trousers left uncolored (just black brush lines), stands holding up with both hands a very long paper printout that unrolls all the way down to the floor and curls on itself; the printout has rows of thin black scribble lines (not letters) and one row is circled in vermilion crayon, a vermilion pen in one hand. On the right, a middle-aged woman in a warm yellow apron sits on the plastic chair with a vermilion striped plastic bag on her lap, holding up one small slip of paper toward him."
       },
       "decision-interpreter.day1": {
+        "done": "2026-12-04",
         "person": "man",
         "scene": "small office beside a market",
         "look": "with short curly hair, wearing a cobalt blue coat and trousers left uncolored (just black brush lines)",
         "action": "holding up a very long paper printout as it comes out of a small desk printer and unrolls down to the floor"
       },
       "decision-interpreter.day2": {
+        "done": "2026-12-04",
         "person": "man",
         "scene": "small office beside a market",
         "look": "with short curly hair, wearing a cobalt blue coat and trousers left uncolored (just black brush lines)",
         "action": "sitting beside a woman in a warm yellow apron and pointing with a vermilion pen at one row of a long paper printout spread across both their laps"
       },
       "decision-interpreter.day3": {
+        "done": "2026-12-04",
         "person": "man",
         "scene": "small office beside a market",
         "look": "with short curly hair, wearing a cobalt blue coat and trousers left uncolored (just black brush lines)",
         "action": "sitting at a plain desk and slipping one sheet of paper into a cobalt blue envelope, a long printout curled on the floor beside him with one row circled in vermilion"
       },
       "digital-legacy-steward": {
-        "note": "分鏡：（見 storyboards）（總管修正：grey 不在色票，改白髮不上色；三張都坐著（沙發、桌前、矮桌），day2 改站著（lessons ㉞））",
+        "note": "分鏡：（見 storyboards）（總管修正：grey 不在色票，改白髮不上色；三張都坐著（沙發、桌前、矮桌），day2 改站著（lessons ㉞））；第一張（12/04 17:38）構圖可用，但低頭的女兒被畫了一道往下的嘴；同時 Gemini 生圖額度用完，day1–3 沒生。額度重置後重畫或修掉那道嘴，再接 day1–3",
         "setting": "Setting: a family living room at night, suggested with only a few things: a rice cooker on a side cabinet with a small warm yellow light glowing, a low table with one old phone lying screen up in the middle of it, a ceiling lamp drawn as a warm yellow crayon glow, a sofa. On the left, an older man with white hair left uncolored (just black brush lines), wearing a deep green coat and black trousers, sits at the table leaning forward a little, one hand just letting go of the phone he has placed in the middle. On the right, a family of three sit close together: a mother in a cobalt blue cardigan rising from her seat, a grown daughter with her head lowered, a grown son in a vermilion sweater with one hand over his mouth. A few small warm yellow sound strokes rise from the phone."
       },
       "digital-legacy-steward.day1": {

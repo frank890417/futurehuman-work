@@ -11,6 +11,11 @@ zh-TW:
   day: "他在一座自動化蛋雞場住滿一週，每天天還沒亮，就蹲在雞舍的走道上。他在筆記本上記下，母雞什麼時候擠在一起、哪一區不願意走過去。回到公司的董事會，他對新的餵食排程投下反對票。"
   why: "動物不會填問卷，需要有人替牠們的處境負責。"
   illustration: "抱著一隻大母雞走路的人"
+  sceneIllustration: "清晨的自動化雞舍：代表坐在倒過來的塑膠籃上，筆記本攤在膝蓋，牆上的大風扇正對著他吹，一台撿蛋機器人開過餵料軌道，母雞全擠在另一頭"
+  dayIllustrations:
+    - "天亮前蹲在雞舍走道上、兩邊都是母雞的人"
+    - "坐在塑膠籃上寫筆記，看著擠在角落的母雞的人"
+    - "坐在會議桌邊舉手投票，桌上放著一根羽毛的人"
   situations:
     - "你在超市買雞蛋，盒子上寫著友善飼養，你想知道雞舍裡真的長什麼樣子。"
     - "農場換成機器餵食、機器撿蛋以後，一整天沒有人走進雞舍看動物。"
@@ -50,6 +55,11 @@ en:
   day: "He stays a full week at an automated egg farm, crouching in the aisle of the hen house every day before dawn. In his notebook, he writes down when the hens crowd together and which area they refuse to cross. Back at the company's board meeting, he votes against the new feeding schedule."
   why: "Animals can't fill in a survey. Someone has to answer for how they live."
   illustration: "A person walking with a big hen held in both arms"
+  sceneIllustration: "An automated hen house at dawn: the delegate sits on an upturned plastic crate with a notebook on his knee and a big wall fan blowing right at him, while an egg-collecting robot rolls past the feed track and the hens all crowd together at the other end"
+  dayIllustrations:
+    - "A person crouching in the aisle of a hen house before dawn, hens on both sides"
+    - "A person sitting on a plastic crate writing notes, watching hens huddled in a corner"
+    - "A person at a meeting table raising a hand to vote, a feather on the table"
   situations:
     - "The egg box at the supermarket says welfare-friendly, and you want to know what the hen house really looks like."
     - "Since machines took over feeding and egg collection, nobody walks into the hen house all day to look at the animals."

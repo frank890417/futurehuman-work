@@ -12,6 +12,11 @@ zh-TW:
   day: "上午，她攤開一件社福補助被系統自動刪除的案子，一頁一頁審。下午，她約談承辦單位，要求他們公開系統的判斷規則。晚上，她把這件事寫進一份給議會的季報。"
   why: "規模越大的系統，出錯時傷到的人越多。需要一個不屬於系統本身、能說「停」的人。"
   illustration: "抱著一個有大暫停鈕的箱子走路的人"
+  sceneIllustration: "拉上窗簾的會議室：申訴官站在長桌邊，把一張紙推過桌面，穿朱紅開襟衫的承辦員坐在筆電後面攤開雙手，投影幕上是幾個用線連起來的藍色方塊，桌尾放著一個有暫停鈕的黃盒子"
+  dayIllustrations:
+    - "站在檔案櫃旁、拉開抽屜，一頁一頁翻著厚卷宗的人"
+    - "坐在桌邊、指著投影幕上的方塊圖，對面坐著穿朱紅開襟衫的人"
+    - "晚上在檯燈下的桌前、在一本厚報告上寫字的人"
   situations:
     - "家裡每個月的補助突然停了，打電話去問，對方說是系統判斷的，他們也改不了。"
     - "應徵了二十家公司，每一家都在第一關就把你刷掉，你懷疑是同一套篩選系統。"
@@ -51,6 +56,11 @@ en:
   day: "In the morning, she opens the file on a welfare payment that a system cut automatically and reviews it page by page. In the afternoon, she interviews the agency and requires them to disclose the system's rules. In the evening, she writes it up in a quarterly report to parliament."
   why: "The larger the system, the more people one error hurts. Someone outside the system needs the authority to say stop."
   illustration: "A person walking with a box with a big pause button in their arms"
+  sceneIllustration: "A meeting room with the curtains drawn: the ombudsperson stands at the long table and slides a sheet of paper across it, while the caseworker in a vermilion cardigan sits behind a laptop with both hands open; the projector screen shows a few blue boxes joined by lines, and a yellow box with a pause button sits at the end of the table"
+  dayIllustrations:
+    - "A person standing at a filing cabinet with a drawer pulled out, turning the pages of a thick file"
+    - "A person at a table pointing at a diagram of boxes on a projector screen, someone in a vermilion cardigan sitting across the table"
+    - "A person at a desk under a lamp in the evening, writing in a thick report"
   situations:
     - "Your family's monthly benefit suddenly stops, and when you call, they say the system decided and they can't change it."
     - "You apply to twenty companies and every one rejects you at the first round, and you suspect they all use the same screening system."

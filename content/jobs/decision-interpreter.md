@@ -12,6 +12,11 @@ zh-TW:
   day: "下午，他接到一位被拒絕貸款的阿姨，把系統的判斷依據調出來，印成長長的一條。他拿著紅筆，一項一項講給她聽。講到一半，他發現一筆資料登錯了，替她把更正送出去。"
   why: "被機器決定的人有權知道理由。說明需要耐心、同理，也需要站在當事人那一邊。"
   illustration: "舉著一長條拖到地上的列印單、其中一行被圈起來的人"
+  sceneIllustration: "市場旁的小辦公室：說明員站著，兩手舉起一條拖到地上的長列印紙，其中一行用紅筆圈起來，穿黃圍裙的阿姨坐在塑膠椅上，膝上放著紅色條紋塑膠袋，舉起一張小紙條給他看"
+  dayIllustrations:
+    - "站在印表機旁、兩手舉起一長條列印紙的人"
+    - "和穿黃圍裙的人並肩坐著，用紅筆指著攤在兩人腿上的列印紙的人"
+    - "坐在桌前把一張紙放進藍色信封，腳邊捲著一長條列印紙的人"
   situations:
     - "銀行說你的貸款沒過，是電腦決定的。你問櫃台為什麼，沒有人說得出來。"
     - "爸爸住院的理賠被系統退回，通知單上是三頁看不懂的代碼。"
@@ -51,6 +56,11 @@ en:
   day: "In the afternoon, he meets a woman whose loan was refused, pulls up the system's reasons and prints them out on one long strip of paper. Red pen in hand, he walks her through them one by one. Halfway down, he finds a data entry error and files a correction for her."
   why: "People decided upon by machines are entitled to reasons. Explaining takes patience and empathy, and someone on the person's side."
   illustration: "A person holding up a long printout that reaches the floor, one line circled"
+  sceneIllustration: "A small office beside a market: the interpreter stands holding up a long printout that trails to the floor, one line circled in red, while a woman in a yellow apron sits on a plastic chair with a red striped plastic bag on her lap, holding up a small slip of paper for him to see"
+  dayIllustrations:
+    - "A person standing by a printer, holding up a long strip of printout with both hands"
+    - "A person sitting beside someone in a yellow apron, pointing a red pen at a printout spread across both their laps"
+    - "A person at a desk slipping a sheet of paper into a blue envelope, a long printout curled on the floor by their feet"
   situations:
     - "The bank turns down your loan and says the computer decided. Nobody at the counter can tell you why."
     - "Your father's hospital claim comes back rejected, and the letter is three pages of codes."
