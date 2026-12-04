@@ -2,9 +2,35 @@ MIT License
 
 Copyright (c) 2026 Che-Yu Wu (吳哲宇) and Jenny
 
-This license covers the source code of futurehuman.work: everything in this
-repository except the content/ directory, which is licensed separately under
-CC BY 4.0 (see LICENSE-CONTENT.md).
+This MIT license covers only the source code and configuration of
+futurehuman.work:
+
+  src/                    the web application
+  scripts/                build, prerender, checks and tests
+  worker/                 the Cloudflare Worker
+  .github/, .claude/      workflows, issue forms, editor settings
+  visual/illustration/process.py, visual/illustration/shoot.mjs
+                          illustration processing scripts
+  index.html, package.json, package-lock.json, tsconfig.json,
+  vite.config.ts, wrangler.toml, .gitignore, .dev.vars,
+  public/_headers, public/robots.txt
+
+It does not cover the rest of the repository (see LICENSE-CONTENT.md):
+
+  content/                text and data, CC BY 4.0
+  public/illustrations/, visual/illustration/ (except the two scripts above)
+                          illustrations, their source images, prompts and
+                          specification, CC BY 4.0; generated with Google
+                          Gemini from our ideas and prompts, then selected
+                          and edited by us
+  README.md, CONTRIBUTING.md, ROADMAP.md, CLAUDE.md, refs/README.md
+                          documentation, CC BY 4.0
+  public/logos/           company logos, trademarks of their owners,
+                          not licensed by us
+  public/favicon.svg, visual/identity/
+                          the site's name and visual identity, all rights
+                          reserved
+  third-party data and quotations, under their own terms
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal

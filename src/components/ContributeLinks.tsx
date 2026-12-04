@@ -2,10 +2,10 @@ import type { LocaleCode } from '../content'
 import './contribute.css'
 
 /**
- * repo 改成公開的那一步，把這裡改成 true：投稿頁才會出現 GitHub 表單與 CONTRIBUTING.md 的連結。
- * repo 還是私人的時候，訪客點這些連結只會看到 GitHub 的 404，所以先只放寫信。
+ * true＝投稿頁顯示 GitHub 表單與 CONTRIBUTING.md 的連結，寫信一直都在。
+ * repo 在 2026-12-04 改成公開後打開。repo 若又改回私人，這裡要改回 false，訪客點這些連結只會看到 GitHub 的 404。
  */
-export const REPO_PUBLIC = false
+export const REPO_PUBLIC = true
 export const REPO = 'https://github.com/frank890417/futurehuman-work'
 const CONTACT = 'hello@futurehuman.work'
 
