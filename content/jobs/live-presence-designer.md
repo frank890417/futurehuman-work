@@ -33,9 +33,9 @@ zh-TW:
     established: "在場設計變成一份按場收費的工作，婚禮、告別式、小型演出都會找他。他的計畫書上有一欄，寫這一晚不能被錄下來的是什麼。"
     after: "等到錄下來的東西也能讓人身歷其境，他改做更小的聚會。一張桌子、六個人、一盞燈，一頓飯吃了四個小時。"
   roots:
-    musician: "在台上感覺得到台下什麼時候安靜下來，下一個音就等那一刻再出來。"
+    musician: "在小酒館唱過歌，知道台下的人坐得多近，唱的人就敢唱多輕。"
     restaurant-manager: "開店前把每一張桌子走過一遍，知道哪一個位子太靠廚房、哪一個位子看得到窗外。"
-    photographer: "拍團體照的時候喊大家靠近一點，等最後一個人笑出來，才按下快門。"
+    photographer: "在現場跟人說說笑笑，讓一群不認識的人在鏡頭前慢慢靠近彼此。"
   start:
     - "下次跟朋友吃飯，大家把手機疊在桌子中間，看能撐多久。"
     - "去看一場小型演出，記下你什麼時候聽見了旁邊的人。"
@@ -68,9 +68,9 @@ en:
     established: "Presence design becomes paid work, charged by the event: weddings, funerals and small shows all call him. His plans have a column for what this evening must not let anyone record."
     after: "Once recordings can put you right inside the moment, he turns to smaller gatherings. One table, six people, one lamp, and a dinner that lasts four hours."
   roots:
-    musician: "Feeling from the stage when the room has gone quiet, and holding the next note until that moment."
+    musician: "Having sung in small bars, and knowing that the closer the audience sits, the more softly a singer dares to sing."
     restaurant-manager: "Walking every table before opening, knowing which seat is too close to the kitchen and which one looks out of the window."
-    photographer: "Telling a group to squeeze in for a photo, then waiting for the last person to laugh before pressing the shutter."
+    photographer: "Joking with people on the spot until a group of strangers drift closer together in front of the lens."
   start:
     - "Next time you eat with friends, stack everyone's phones in the middle of the table and see how long you last."
     - "Go to a small show and note the moment you could hear the person next to you."

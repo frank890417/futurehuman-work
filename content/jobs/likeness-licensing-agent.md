@@ -29,7 +29,7 @@ zh-TW:
   worries:
     - "遊戲公司說，不簽永久授權就找別人。他替配音員刪掉那一條，也可能讓她丟了這份工作。"
     - "他查得到的，只有剛好被人聽見的那幾支廣告。用她聲音的東西，可能比他找到的還多。"
-    - "有些配音員缺錢，什麼都想簽。他知道這一份過幾年會後悔，可是她這個月要付房租。"
+    - "有些配音員缺錢，什麼都想簽。他知道簽了這一份，她過幾年會後悔，可是她這個月要付房租。"
     - "他靠權利金抽成過日子。勸她推掉一份大合約，也是推掉自己的收入。"
   timeline:
     now: "今天，國際勞工組織的研究評估律師曝露度很低，把業務代表列為中度曝露，沒有把音樂人列為曝露職業。上法庭為當事人辯護、實際把產品賣給企業客戶、上台演奏演唱，評分最低。也已經有配音員錄製並授權自己的聲音做成 AI 語音模型，每次被付費使用就分潤，並透過合約保有同意與退出的權利。"
@@ -67,7 +67,7 @@ en:
   worries:
     - "The game studio says that if she won't sign a perpetual licence, they'll find someone else. Striking that clause for her might cost her the job."
     - "He can only find the ads someone happens to hear. There may be far more out there using her voice than he has found."
-    - "Some voice actors need the money and will sign anything. He knows this one will be regretted in a few years, but she has rent to pay this month."
+    - "Some voice actors need the money and will sign anything. He knows she will regret signing this one in a few years, but she has rent to pay this month."
     - "He lives on a cut of the royalties. Talking her out of a big contract means talking himself out of an income."
   timeline:
     now: "Today, the International Labour Organization's research rates lawyers as minimally exposed and commercial sales representatives as moderately exposed, and does not class musicians as exposed. Pleading clients' cases in court, actually selling to business clients and performing live score lowest. Some voice actors already record and license their own voices as AI voice models, earning each time one is used and keeping consent and opt-out rights by contract."

@@ -61,7 +61,7 @@ en:
     - { who: "Tacit knowledge recorder", line: "Right. Tomorrow I'll bring a kettle." }
   worries:
     - "What he can't put into words, she can't always catch on camera. The lens sees his hand stop, but not why."
-    - "The factory wants to use what she records to train a robot arm. The toolmaker asks her whether, once the machine has learned it, his apprentice will still need to."
+    - "The factory wants to use what she records to train a robot arm. The toolmaker asks her whether, once the machine has learned it, his apprentice will still need to learn it."
     - "His hands are slowing down. She came too late, and some of the judgements he made when he was young, he can no longer remember."
     - "The factory pays her. He gives forty years of his body. Whose the record is, the contract doesn't say."
   timeline:

@@ -35,8 +35,8 @@ zh-TW:
     established: "保留師的名字印在專輯內頁，跟混音師排在一起。攝影集出版、紀錄片上片之前，也會請他看一遍。"
     after: "等到機器也學會留下好聽的瑕疵，他的工作變成聽出哪些破音是學來的。真的破掉和故意破掉，只差一點點。"
   roots:
-    musician: "自己在台上也唱破過，記得哪一次破音，讓全場突然安靜下來。"
-    photographer: "拍肖像的時候，等對方笑到眼睛瞇起來才按快門，不等他擺好姿勢。"
+    musician: "自己在台上也唱破過，記得那一次破掉以後，台下反而跟著唱起來。"
+    photographer: "知道一張肖像照裡，被風吹亂頭髮的那一張，有時候比梳好的那張更像本人。"
     graphic-designer: "跟客戶來回商量，說服他留下一個不完美的地方。"
   start:
     - "找一首你喜歡的現場錄音，記下哪一秒有人唱錯，想想為什麼你還是喜歡。"
@@ -72,8 +72,8 @@ en:
     established: "The flaw keeper's name is printed in the album notes, next to the mixer's. Before a photo book is published or a documentary is released, he is asked to look it over too."
     after: "Once machines learn to leave in flaws that sound good, his job becomes hearing which cracks were learned. A real crack and a deliberate one are only a hair apart."
   roots:
-    musician: "Having cracked a note on stage himself, and remembering the time it made the whole room go quiet."
-    photographer: "Waiting, in a portrait session, until the person laughs so hard their eyes crinkle, instead of until they've posed."
+    musician: "Having cracked a note on stage himself, and remembering how the audience started singing along afterwards."
+    photographer: "Knowing that in a portrait session, the shot where the wind messed up someone's hair can look more like them than the combed one."
     graphic-designer: "Going back and forth with a client to persuade them to keep one imperfect thing."
   start:
     - "Find a live recording you love, note the second where someone gets it wrong, and think about why you still love it."

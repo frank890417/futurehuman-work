@@ -33,7 +33,7 @@ zh-TW:
     now: "今天，國際勞工組織的研究把作家與文字工作者、記者、廣告行銷人員都列為高曝露，編輯校稿、核對稿件、寫廣告文案最容易交給 AI。也已經有人專門修改 AI 產出的文章，查證事實、改寫語氣，讓成品可以對外使用，這類工作的酬勞通常比從頭創作低。"
     emerging: "有地方報和小出版社開始在文章最後多寫一行，寫這篇是誰改過的。改稿的人不再照字數收費，照她刪掉幾句、補上什麼來算。"
     established: "人味編輯接的是一個人的聲音。小店、作家、要上台致詞的人會長期找同一位，她記得每個人怎麼說話。"
-    after: "等到機器也學得會一個人的口氣，她的工作變成去找那個人本人。她拿著錄音機坐在店裡，聽老闆再說一次。"
+    after: "等到機器也學得會一個人的口氣，她改去找那個人本人。她拿著錄音機坐在店裡，聽老闆再說一次。"
   roots:
     writer: "寫自己的故事寫久了，知道哪一句是自己的，哪一句是借來的。"
     journalist: "拿起電話追問一句「那時候你在哪裡」，一直問到對方說出一個地方。"
@@ -69,7 +69,7 @@ en:
     now: "Today, the International Labour Organization's research rates authors and writers, journalists and advertising and marketing professionals as highly exposed, with editing and proofing, checking copy and copywriting the most exposed tasks. Some people already fix AI-made articles for a living, fact-checking and rewriting until the work is usable, though such fix-up work usually pays less than original writing."
     emerging: "Local papers and small publishers start adding a line at the end of a piece to say who edited it. Editors stop charging by the word and charge for what they cut and what they added."
     established: "A human touch editor takes on a person's voice. Small shops, writers and people who have to give speeches keep the same editor for years, and she remembers how each of them talks."
-    after: "Once machines can mimic a person's voice on the page, her job becomes finding the person. She sits in the shop with a recorder and listens to the owner tell it again."
+    after: "Once machines can mimic a person's voice on the page, she goes looking for the person instead. She sits in the shop with a recorder and listens to the owner tell it again."
   roots:
     writer: "Years of writing her own stories, and knowing which lines are hers and which are borrowed."
     journalist: "Picking up the phone to ask 'where were you then' and keeping at it until the other person names a place."
