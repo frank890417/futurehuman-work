@@ -11,6 +11,11 @@ zh-TW:
   day: "上午，他跟一位工作被取代的印刷師傅坐下來，商量怎麼替他辦一場小小的告別會。下午，他一個一個打電話，請老同事每人來印一張最後的海報。晚上，他和大家把海報一張一張貼上去，貼滿整面牆。"
   why: "改變來得越快，人越需要好好開始、好好結束。儀式讓人在變動裡站得穩。"
   illustration: "抱著一大捲海報、有幾張滑出來的人"
+  sceneIllustration: "巷子裡的印刷廠，鐵捲門拉下一半，牆上貼滿一張張彩色海報。儀式設計師把最後一張白紙放上老印刷機，穿藍色圍裙的印刷師傅站在機器旁邊，手上拿著一塊抹布"
+  dayIllustrations:
+    - "跟端著茶杯的老師傅面對面坐在小桌邊的人"
+    - "一手拿著手機講電話、一手拿著一張打了勾的紙的人"
+    - "站在小板凳上、把一張黃色海報按上牆的人"
   situations:
     - "爸爸退休那天，公司只給了一束花和一張卡片，他回家在客廳坐了一整晚。"
     - "你要搬離住了二十年的老公寓，交出鑰匙之前，想跟每個房間說一聲。"
@@ -49,6 +54,11 @@ en:
   day: "In the morning, he sits down with a printer whose job has been automated to work out how to hold a small farewell for him. In the afternoon, he phones the old colleagues one by one and asks each of them to come and print one last poster. In the evening, he and everyone else put the posters up one at a time until the whole wall is covered."
   why: "The faster change comes, the more people need to begin and end things well. Rituals keep people steady through change."
   illustration: "A person hugging a big roll of posters, a few sheets slipping out"
+  sceneIllustration: "A print shop down a lane, its rolling shutter half down and one wall covered in coloured posters: the ritual designer lays a last blank sheet on the old press while the printer, in a blue work apron, stands beside the machine with a rag in his hand"
+  dayIllustrations:
+    - "A person sitting across a small table from an old printer holding a cup of tea"
+    - "A person on the phone, holding a sheet of paper with a column of ticks"
+    - "A person standing on a low stool, pressing a yellow poster onto a wall of posters"
   situations:
     - "On the day your father retired, the company gave him a bunch of flowers and a card, and he sat in the living room all night."
     - "You're moving out of the old flat you've lived in for twenty years, and before you hand over the keys you want to say goodbye to every room."

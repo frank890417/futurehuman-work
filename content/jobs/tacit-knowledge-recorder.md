@@ -11,6 +11,11 @@ zh-TW:
   day: "這一整週，她每天扛著攝影機，跟拍一位做了四十年模具的師傅。他的手一停，她就問他「你怎麼知道這裡要停」。晚上，她把他的答案拆成動作、聲音和溫度的線索，一條一條寫在卡片上。"
   why: "最珍貴的技術藏在身體裡。要有人懂得怎麼問、怎麼看，才拿得出來。"
   illustration: "抱著一隻木頭手模的人"
+  sceneIllustration: "鐵皮屋頂的工廠，架上一台收音機，研磨機停著。手感記錄師蹲在工作台旁，拿攝影機對著老師傅的手，另一隻手伸向工作台，穿綠色工作服的老師傅兩手按在鋼模上"
+  dayIllustrations:
+    - "早上舉著攝影機、走進工廠門口的人"
+    - "蹲在工作台旁、舉著攝影機，伸出一隻手像在發問的人"
+    - "傍晚在檯燈下、把小卡片排成三排的人"
   situations:
     - "工廠裡最會修機器的老師傅下個月就要退休，他的徒弟只學了一半。"
     - "家裡的麵店要交給你，可是阿嬤揉麵的力道，沒有人說得出來。"
@@ -47,6 +52,11 @@ en:
   day: "All week, she carries a camera and shadows a toolmaker who has made moulds for forty years. Whenever his hands stop, she asks him how he knows to stop there. In the evening, she breaks his answers into cues of movement, sound and heat and writes them on cards one by one."
   why: "The most valuable skills live in the body. It takes someone who knows how to ask and how to watch to draw them out."
   illustration: "A person holding a large wooden hand model"
+  sceneIllustration: "A tin-roofed workshop with a radio on a shelf and a grinder standing still: the recorder crouches by the workbench with a video camera aimed at the old toolmaker's hands, her other hand reaching towards the bench, while he, in a green work jacket, rests both hands on the steel mould"
+  dayIllustrations:
+    - "A person walking through a workshop doorway in the morning, a video camera raised"
+    - "A person crouching by a workbench with a camera raised, one hand open as if asking a question"
+    - "A person at a table under a lamp in the evening, laying small cards out in three rows"
   situations:
     - "The best machine fixer in the factory retires next month, and his apprentice has only learned half of it."
     - "The family noodle shop is being handed to you, but nobody can describe how hard Grandma kneads the dough."

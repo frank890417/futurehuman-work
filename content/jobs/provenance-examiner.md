@@ -11,6 +11,11 @@ zh-TW:
   day: "早上，她替新聞台確認一段災區影片的拍攝地點與時間。下午，她替法院出具一份錄音的來源報告，在最後一頁簽名。晚上，她整理這週新出現的偽造手法，一張一張釘在軟木板上。"
   why: "偽造的成本降到接近零，信任就需要有人簽名負責。工具能給機率，判斷和出庭說明要由人承擔。"
   illustration: "拿大放大鏡對著一張照片看的人"
+  sceneIllustration: "新聞台的小會議室，桌上三杯咖啡和一台筆電。鑑定師站在大螢幕旁，指著山坡上那棵畫了紅圈的樹，螢幕上泥水沖過山路，主編站在桌子另一頭，戴著眼鏡看手錶"
+  dayIllustrations:
+    - "湊近大螢幕、指著畫面上電線桿的人"
+    - "坐在桌前、在一份厚報告的最後一頁簽名的人"
+    - "晚上在檯燈旁、把小卡片一張張釘上軟木板的人"
   situations:
     - "家族群組傳來一段災區的影片，大家都在轉，你不知道是不是今天拍的。"
     - "阿嬤接到一通電話，是孫子的聲音，哭著說要借錢。"
@@ -47,6 +52,11 @@ en:
   day: "In the morning, she confirms where and when a disaster video was shot for a newsroom. In the afternoon, she writes a source report on a recording for a court and signs the last page. At night, she catalogues the week's new forgery techniques, pinning them one by one to a corkboard."
   why: "When forgery costs almost nothing, trust needs someone who signs their name to it. Tools give probabilities. Judgement, and standing up in court to explain it, stay with a person."
   illustration: "A person examining a photograph through a giant magnifying glass"
+  sceneIllustration: "A small newsroom meeting room with three coffee cups and a laptop on the table: the examiner stands at the big screen pointing at a tree on the hillside, circled in red above a road with muddy water rushing across it, while the editor in glasses checks his watch at the other end of the table"
+  dayIllustrations:
+    - "A person leaning in to a big screen, pointing at a utility pole in the picture"
+    - "A person at a desk signing the last page of a thick report"
+    - "A person by a desk lamp at night, pinning small cards one by one onto a cork board"
   situations:
     - "A video from a disaster zone is going round the family group chat, everyone is forwarding it, and you can't tell whether it was filmed today."
     - "Grandma gets a phone call in her grandson's voice, crying and asking to borrow money."

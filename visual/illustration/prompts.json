@@ -396,6 +396,246 @@
         "scene": "recycling yard",
         "look": "wearing a white cap (left uncolored, just black brush lines), a vermilion jacket and cobalt blue trousers",
         "action": "standing with a phone held to his ear, talking, his other hand resting on a crate of deep green circuit boards"
+      },
+      "adaptive-soundscape-composer": {
+        "done": "2026-12-04",
+        "note": "分鏡：（見 storyboards）",
+        "setting": "Setting: the platform of a small-town railway station at night, suggested with only a few things: a long roof canopy with one small speaker hanging under its eaves, a few soft cobalt blue sound strokes drifting from the speaker, a bench with three waiting passengers (left uncolored, just black brush lines), and far down the line a curve where a train's headlight throws a warm yellow crayon beam. On the left, a woman with her hair in a short ponytail and black headphones around her neck, wearing a vermilion coat and cobalt blue trousers walks towards the end of the platform, holding one cup of her headphones up to one ear, a small notebook and a pencil in her other hand. On the right, a night station attendant, a man with short hair wearing a deep green uniform jacket and cap, stands with a small flashlight and looks towards the coming train. No letters, numbers or signs anywhere."
+      },
+      "adaptive-soundscape-composer.day1": {
+        "done": "2026-12-04",
+        "person": "woman",
+        "scene": "small-town railway station",
+        "look": "with her hair in a short ponytail and black headphones around her neck, wearing a vermilion coat and cobalt blue trousers",
+        "action": "crouching beside a big station pillar and holding a small recorder out towards a blur of passing legs and feet"
+      },
+      "adaptive-soundscape-composer.day2": {
+        "done": "2026-12-04",
+        "person": "woman",
+        "scene": "small-town railway station",
+        "look": "with her hair in a short ponytail and black headphones around her neck, wearing a vermilion coat and cobalt blue trousers",
+        "action": "sitting on a bench with a notebook on her knees, drawing a long wavy line that stretches out slowly and then rises into a few small bright dots"
+      },
+      "adaptive-soundscape-composer.day3": {
+        "done": "2026-12-04",
+        "person": "woman",
+        "scene": "small-town railway station",
+        "look": "with her hair in a short ponytail and black headphones around her neck, wearing a vermilion coat and cobalt blue trousers",
+        "action": "standing well back from the platform edge with one headphone cup pressed to her ear, as the warm yellow headlight beam of a small train reaches towards her, the whole small train drawn fully inside the picture",
+        "note": "第一次（12/04 16:5x）火車從右邊進來被畫面切掉：火車整台畫在框內；拿掉 eyes half closed（會引出五官）"
+      },
+      "flaw-keeper": {
+        "done": "2026-12-04",
+        "note": "分鏡：（見 storyboards）",
+        "setting": "Setting: a small basement recording studio in the late afternoon, suggested with only a few things: a mixing desk with rows of small knobs, a wide computer screen showing one long black sound wave with a row of small vermilion dots along it, a low sofa, and a closed heavy door with a few cobalt blue rain strokes drawn faintly beyond it. On the left, a young man with messy hair, wearing a warm yellow coat and cobalt blue trousers sits at the mixing desk with big headphones around his neck, one finger touching a single vermilion dot on the screen. On the right, a folk singer, a woman with a short bob wearing a deep green sweater, sits on the sofa hugging an acoustic guitar and looks down as she turns a tuning peg. No letters or numbers anywhere."
+      },
+      "flaw-keeper.day1": {
+        "done": "2026-12-04",
+        "person": "man",
+        "scene": "basement recording studio",
+        "look": "with messy hair, wearing a warm yellow coat and cobalt blue trousers",
+        "action": "wearing big headphones and sitting with his eyes closed, listening, his hands resting on the mixing desk"
+      },
+      "flaw-keeper.day2": {
+        "done": "2026-12-04",
+        "person": "man",
+        "scene": "basement recording studio",
+        "look": "with messy hair, wearing a warm yellow coat and cobalt blue trousers",
+        "action": "leaning towards a computer screen showing a long sound wave with many small vermilion dots, pointing at one dot after another with a pencil"
+      },
+      "flaw-keeper.day3": {
+        "done": "2026-12-04",
+        "person": "man",
+        "scene": "basement recording studio",
+        "look": "with messy hair, wearing a warm yellow coat and cobalt blue trousers",
+        "action": "standing beside the monitor on its tall stand, reaching up to press one small blank sticky note onto the edge of the screen next to one vermilion dot, the note left completely blank",
+        "note": "第一次（12/04 16:2x）構圖照抄 day2（坐在桌前指螢幕）還畫了笑：改成站著、從零構圖，拿掉 smiling（lessons ㉛）；第二次（12/04 16:5x）還是畫了笑，便條上的波浪線像手寫字：便條留白，加「臉完全空白」硬限制"
+      },
+      "generative-world-director": {
+        "done": "2026-12-04",
+        "note": "分鏡：（見 storyboards）；第一次（12/04 16:5x）工程師畫了眼睛與張開的嘴，螢幕上的小店招牌寫出「SHOP」：改成手遮哈欠、臉留白，螢幕只放色塊（原尺寸裁切才看出來，lessons ⑫）",
+        "setting": "Setting: a small rooftop studio on top of an apartment building in the morning, suggested with only a few things: a corrugated tin roof with a few warm yellow sunlight strokes on it, a desk with a computer screen, a bowl of rice porridge with a spoon, and a big hand-drawn town map pinned to the wall showing a seaside town as simple houses, a curving road and deep green sea waves. On the left, a woman with long hair, wearing a vermilion coat and cobalt blue trousers stands by the wall and clips one printed page beside the map with a paper clip, her bowl of porridge set down on the desk. On the right, at a second small desk, a young engineer with a short ponytail, wearing a deep green hoodie, sits with one hand raised to cover a yawn, his face left completely blank, the other hand still on his keyboard. The computer screen shows only a few loose crayon blocks, with no words, signs or pictures of shops. No letters or numbers anywhere."
+      },
+      "generative-world-director.day1": {
+        "done": "2026-12-04",
+        "person": "woman",
+        "scene": "rooftop studio",
+        "look": "with long hair, wearing a vermilion coat and cobalt blue trousers",
+        "action": "sitting at a desk with a bowl of rice porridge, scrolling down a long computer screen filled with many small blank text blocks, reading one by one"
+      },
+      "generative-world-director.day2": {
+        "done": "2026-12-04",
+        "person": "woman",
+        "scene": "rooftop studio",
+        "look": "with long hair, wearing a vermilion coat and cobalt blue trousers",
+        "action": "holding up one printed page in both hands and looking at it carefully, a small pile of other pages set aside on the desk"
+      },
+      "generative-world-director.day3": {
+        "done": "2026-12-04",
+        "person": "woman",
+        "scene": "rooftop studio",
+        "look": "with long hair, wearing a vermilion coat and cobalt blue trousers",
+        "action": "leaning over the desk in the evening and crossing out one line in a thick open rulebook with a pencil, a desk lamp glowing as a small warm yellow crayon block"
+      },
+      "human-touch-editor": {
+        "done": "2026-12-04",
+        "note": "分鏡：（見 storyboards）",
+        "setting": "Setting: a small study in an old apartment in the afternoon, suggested with only a few things: a wooden desk under a window with an iron window grille, a printed manuscript whose top paragraph is crossed out with three big vermilion strokes, a small phone lying on the desk with a few loose black sound strokes rising from it. On the left, an older woman with her hair in a small bun, wearing a cobalt blue coat and deep green trousers, sits at the desk with reading glasses pushed up on her head, writing in the page margin with a short pencil, not looking up, listening. On the right, drawn inside a soft rounded cloud shape as if it is the story coming out of the phone, a small tofu pudding pushcart at a school gate, three small children (left uncolored, just black brush lines) crowding round it, the pushcart in warm yellow crayon. No letters or words anywhere on the pages."
+      },
+      "human-touch-editor.day1": {
+        "done": "2026-12-04",
+        "person": "woman",
+        "scene": "small study",
+        "look": "with her hair in a small bun, wearing a cobalt blue coat and deep green trousers",
+        "action": "sitting at a wooden desk and pushing a stack of printed pages back across the desk away from her with one hand, three big vermilion crosses on the top page"
+      },
+      "human-touch-editor.day2": {
+        "done": "2026-12-04",
+        "person": "woman",
+        "scene": "small study",
+        "look": "with her hair in a small bun, wearing a cobalt blue coat and deep green trousers",
+        "action": "standing by the window with the iron window grille, holding a phone to her ear and tilting her head to listen, a small open notepad and a short pencil in her other hand",
+        "note": "第一次（12/04 16:3x）跟 day1、day3 同一張桌子、同一個坐姿，三張排在一起分不出來：改成站在鐵窗邊講電話、從零構圖（lessons ㉛）"
+      },
+      "human-touch-editor.day3": {
+        "done": "2026-12-04",
+        "person": "woman",
+        "scene": "small study",
+        "look": "with her hair in a small bun, wearing a cobalt blue coat and deep green trousers",
+        "action": "bending close over a sheet of paper under a desk lamp in the evening, writing with a short pencil, the lamp glow a small warm yellow crayon block, the paper showing only a few loose black scribble lines"
+      },
+      "likeness-licensing-agent": {
+        "done": "2026-12-04",
+        "note": "分鏡：（見 storyboards）",
+        "setting": "Setting: a small office in an old building in the afternoon, suggested with only a few things: a window air conditioner set into the wall, one wooden desk between two chairs, an open notebook, a smartphone lying flat on the desk with a few loose black sound strokes rising from it. On the left, a man with slicked-back black hair, wearing a vermilion coat and deep green trousers, sits at the desk and slides the phone across towards the other person with two fingers, his notebook open beside him. On the right, a woman voice actor with short hair, wearing a cobalt blue sweater, sits holding a tall cup of bubble tea with a straw, the cup warm yellow crayon with small black dots of tapioca at the bottom, she has just taken the straw out of her mouth and stares at the phone. No letters or numbers anywhere."
+      },
+      "likeness-licensing-agent.day1": {
+        "done": "2026-12-04",
+        "person": "man",
+        "scene": "small office",
+        "look": "with slicked-back black hair, wearing a vermilion coat and deep green trousers",
+        "action": "standing beside the window air conditioner set into the wall, reading a thick stapled contract held up in both hands, the pages showing only a few loose black lines",
+        "note": "第一次（12/04 16:4x）跟 day2、day3 同一張桌子、同一個坐姿：改成站在牆上的窗型冷氣旁讀合約、從零構圖（lessons ㉞）"
+      },
+      "likeness-licensing-agent.day2": {
+        "done": "2026-12-04",
+        "person": "man",
+        "scene": "small office",
+        "look": "with slicked-back black hair, wearing a vermilion coat and deep green trousers",
+        "action": "leaning over a contract page on the desk and drawing one long firm vermilion line through a whole paragraph with a vermilion pencil"
+      },
+      "likeness-licensing-agent.day3": {
+        "done": "2026-12-04",
+        "person": "man",
+        "scene": "small office",
+        "look": "with slicked-back black hair, wearing a vermilion coat and deep green trousers",
+        "action": "wearing big black headphones, leaning towards a laptop whose screen shows a row of small blank cobalt blue rectangles, one finger pointing at one of them as if he has just heard something"
+      },
+      "live-presence-designer": {
+        "done": "2026-12-04",
+        "note": "分鏡：（見 storyboards）",
+        "setting": "Setting: the upstairs room of an old clinic at night, used as a tiny venue, suggested with only a few things: a small old registration window still set into the wall, a ring of wooden chairs with a few seated audience members (left uncolored, just black brush lines) seen from behind, and one hanging lamp whose glow is a small warm yellow crayon block. On the left, a man with short hair, wearing a deep green coat and cobalt blue trousers crouches behind the back row of chairs with one hand raised in the air, about to lower it. On the right, in the middle of the ring, a cellist, a woman with long hair wearing a cobalt blue dress, plays a cello drawn in black brush, her bow almost still, eyes closed. No letters or numbers anywhere."
+      },
+      "live-presence-designer.day1": {
+        "done": "2026-12-04",
+        "person": "man",
+        "scene": "old clinic upstairs room",
+        "look": "with short hair, wearing a deep green coat and cobalt blue trousers",
+        "action": "sitting alone on one chair in an empty room, one hand raised, looking up at a hanging lamp"
+      },
+      "live-presence-designer.day2": {
+        "done": "2026-12-04",
+        "person": "man",
+        "scene": "old clinic upstairs room",
+        "look": "with short hair, wearing a deep green coat and cobalt blue trousers",
+        "action": "carrying a folding wooden chair towards a small ring of four chairs, every chair drawn fully inside the picture, head tilted as if listening",
+        "note": "第一次（12/04 16:5x）右邊那圈椅子被畫面切掉：只畫四張、全部在框內"
+      },
+      "live-presence-designer.day3": {
+        "done": "2026-12-04",
+        "person": "man",
+        "scene": "old clinic upstairs room",
+        "look": "with short hair, wearing a deep green coat and cobalt blue trousers",
+        "action": "standing by a doorway at night with a small open notebook, leaning towards a departing audience member (left uncolored) who is saying something to him"
+      },
+      "provenance-examiner": {
+        "done": "2026-12-04",
+        "note": "分鏡：（見 storyboards）",
+        "setting": "Setting: a small meeting room at a TV newsroom in the early morning, suggested with only a few things: a long table with three paper coffee cups, a laptop, and a big wall screen showing a simple drawing of a mountain road with muddy water drawn as loose black wavy strokes rushing across it, one utility pole on the right with a small blank plate on it, and one big tree on the hillside. On the left, a woman with long straight hair, wearing a deep green coat and black trousers stands by the screen, one hand pointing at the tree, the other holding a marker, a vermilion circle drawn round the tree on the screen. On the right, a news editor, a man with short hair and round glasses wearing a cobalt blue shirt, stands holding up his wrist and tapping his watch, mouth open mid-question. No letters or numbers anywhere."
+      },
+      "provenance-examiner.day1": {
+        "done": "2026-12-04",
+        "person": "woman",
+        "scene": "newsroom meeting room",
+        "look": "with long straight hair, wearing a deep green coat and black trousers",
+        "action": "standing in front of a big screen that shows a simple mountain road with muddy water and one utility pole, pointing at the pole and leaning in to look closely"
+      },
+      "provenance-examiner.day2": {
+        "done": "2026-12-04",
+        "person": "woman",
+        "scene": "newsroom meeting room",
+        "look": "with long straight hair, wearing a deep green coat and black trousers",
+        "action": "sitting at a table and signing the last page of a thick report with a pen, the signature only a loose black scribble"
+      },
+      "provenance-examiner.day3": {
+        "done": "2026-12-04",
+        "person": "woman",
+        "scene": "newsroom meeting room",
+        "look": "with long straight hair, wearing a deep green coat and black trousers",
+        "action": "pinning small blank cards one by one onto a cork board on the wall at night, a desk lamp beside her glowing as a small warm yellow crayon block"
+      },
+      "ritual-designer": {
+        "done": "2026-12-04",
+        "note": "分鏡：（見 storyboards）",
+        "setting": "Setting: a small print shop down a lane in the early evening, suggested with only a few things: a rolling shutter pulled halfway down, one wall covered edge to edge with posters drawn as plain blocks of warm yellow, cobalt blue and vermilion crayon, and an old printing press with a big black roller. On the left, a young man with his hair tied up in a small bun, wearing a vermilion coat and deep green trousers lays one last blank sheet of paper (left uncolored) onto the feed board of the press and takes a small step back. On the right, an old printer, a man with short hair (left uncolored, just black brush lines) wearing a cobalt blue work apron, stands beside the press with a rag in one hand, wiping the same spot on the machine. No letters or numbers anywhere on the posters."
+      },
+      "ritual-designer.day1": {
+        "done": "2026-12-04",
+        "person": "man",
+        "scene": "print shop",
+        "look": "with his hair tied up in a small bun, wearing a vermilion coat and deep green trousers",
+        "action": "sitting at a small table across from an old printer (left uncolored) who holds a cup of tea, leaning forward and listening"
+      },
+      "ritual-designer.day2": {
+        "done": "2026-12-04",
+        "person": "man",
+        "scene": "print shop",
+        "look": "with his hair tied up in a small bun, wearing a vermilion coat and deep green trousers",
+        "action": "holding a phone to his ear, a sheet of paper in his other hand with a column of small black ticks"
+      },
+      "ritual-designer.day3": {
+        "done": "2026-12-04",
+        "person": "man",
+        "scene": "print shop",
+        "look": "with his hair tied up in a small bun, wearing a vermilion coat and deep green trousers",
+        "action": "standing on a low stool and pressing one more warm yellow poster onto a wall already covered with posters"
+      },
+      "tacit-knowledge-recorder": {
+        "done": "2026-12-04",
+        "note": "分鏡：（見 storyboards）",
+        "setting": "Setting: a tin-roofed workshop in the afternoon, suggested with only a few things: a grinding machine standing still, a small radio on a shelf with a few loose black sound strokes, and a heavy workbench with a steel mould block on it (left uncolored, just black brush lines). On the left, a woman with long hair, wearing a vermilion coat and cobalt blue trousers crouches beside the bench with a small video camera aimed at the old man's hands, and reaches out her own free hand towards the mould. On the right, an old toolmaker, a man with short hair (left uncolored, just black brush lines) wearing a deep green work jacket, holds a small whetstone in one hand and rests the pad of his thumb on the edge of the mould. No letters or numbers anywhere."
+      },
+      "tacit-knowledge-recorder.day1": {
+        "done": "2026-12-04",
+        "person": "woman",
+        "scene": "tin-roofed workshop",
+        "look": "with long hair, wearing a vermilion coat and cobalt blue trousers",
+        "action": "walking into a workshop in the morning with a video camera on her shoulder"
+      },
+      "tacit-knowledge-recorder.day2": {
+        "done": "2026-12-04",
+        "person": "woman",
+        "scene": "tin-roofed workshop",
+        "look": "with long hair, wearing a vermilion coat and cobalt blue trousers",
+        "action": "crouching beside a small workbench drawn fully inside the picture, with the camera raised, turning her head to ask something, her free hand open in a small questioning gesture",
+        "note": "第一次（12/04 16:5x）工作台碰到右邊：改成小工作台、整張在框內"
+      },
+      "tacit-knowledge-recorder.day3": {
+        "done": "2026-12-04",
+        "person": "woman",
+        "scene": "tin-roofed workshop",
+        "look": "with long hair, wearing a vermilion coat and cobalt blue trousers",
+        "action": "sitting at a table in the evening and laying small blank cards out in three neat rows, a desk lamp glowing as a small warm yellow crayon block"
       }
     }
   }

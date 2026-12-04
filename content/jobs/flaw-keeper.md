@@ -11,6 +11,11 @@ zh-TW:
   day: "上午，他戴上耳機，聽一張民謠專輯的原始錄音。下午，他把修音系統標出的四十個錯誤，一個一個聽過。傍晚，他留下第三首副歌破掉的高音，在旁邊寫上「不要修」。"
   why: "機器找得到錯誤，但分不出哪個錯誤會讓人起雞皮疙瘩。"
   illustration: "抱著一張缺了一角的黑膠唱片走路的人"
+  sceneIllustration: "地下室的錄音室：保留師坐在混音台前，指著螢幕上一條標滿紅點的聲波，歌手坐在後面的沙發上抱著吉他，手放在弦鈕上，門外下著雨"
+  dayIllustrations:
+    - "戴著耳機、坐在桌前按著控制台的人"
+    - "坐在螢幕前、拿筆指著一條帶紅點的聲波的人"
+    - "站在螢幕旁、把一張空白小便條貼上去的人"
   situations:
     - "樂團錄了一場現場演出，混音師把每個音都修準了，聽起來卻不像那天晚上。"
     - "婚禮照片交件了，修圖系統把爸爸臉上的眼淚，當成反光擦掉。"
@@ -48,6 +53,11 @@ en:
   day: "In the morning, he puts on his headphones and listens to the raw recordings of a folk album. In the afternoon, he goes through all forty errors the tuning software flagged, one at a time. Towards evening, he keeps the cracked high note in the third chorus and writes beside it: do not fix."
   why: "Machines can find the mistakes. They can't tell which mistake gives you goosebumps."
   illustration: "A person walking with a chipped vinyl record in their arms"
+  sceneIllustration: "A basement studio: the keeper sits at the mixing desk, pointing at a sound wave dotted with red marks on the screen, while the singer sits on the sofa behind him with a guitar, one hand on the tuning pegs, rain falling outside the door"
+  dayIllustrations:
+    - "A person in headphones at a desk, hands on a control surface"
+    - "A person at a screen, pointing a pen at a sound wave with red dots"
+    - "A person standing at a screen, pressing a small blank note onto it"
   situations:
     - "A band recorded a live show, and the mixer tuned every note. Now it doesn't sound like that night."
     - "The wedding photos arrive, and the retouching software has wiped the tears off your father's face as if they were glare."

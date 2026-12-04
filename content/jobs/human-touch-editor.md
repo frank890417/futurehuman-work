@@ -12,6 +12,11 @@ zh-TW:
   day: "上午，她把一份 AI 寫的品牌故事退回去，這是第三次。下午，她打電話給老闆，問他當初為什麼開店。傍晚，她用他的原話，重寫第一段。"
   why: "文字變得無限便宜以後，讀者記得的是有人真的在說話的那幾句。分辨與修改需要品味和經驗。"
   illustration: "肩扛一支大紅鉛筆走路的人"
+  sceneIllustration: "老公寓的書房，窗上裝著鐵窗。老花眼鏡推在頭上的編輯坐在桌前，在印出來的稿子上寫字，桌上的手機開著擴音，冒出來的泡泡裡，一台豆花攤車被下課的小孩圍住"
+  dayIllustrations:
+    - "坐在桌前、一手按著一疊畫了紅叉的稿子的人"
+    - "站在鐵窗邊、拿著手機聽電話，手上拿著小筆記本的人"
+    - "傍晚在檯燈下、彎著腰用鉛筆寫字的人"
   situations:
     - "巷口開了三十年的麵店想要一份店家介紹，AI 寫出來的，跟隔壁那家幾乎一樣。"
     - "你寫了一封求職信，每一句都很順，讀起來卻不像你。"
@@ -48,6 +53,11 @@ en:
   day: "In the morning, she sends an AI-written brand story back for the third time. In the afternoon, she phones the owner and asks why he opened the shop in the first place. In the evening, she rewrites the first paragraph in his own words."
   why: "When text is infinitely cheap, readers remember the lines where someone was really speaking. Telling the difference and fixing it takes taste and experience."
   illustration: "A person walking with a giant red pencil on one shoulder"
+  sceneIllustration: "A study in an old flat with an iron window grille: the editor, reading glasses pushed up on her head, writes on a printed draft while the phone on the desk is on speaker, and in a bubble rising from it, schoolchildren crowd round a tofu pudding cart"
+  dayIllustrations:
+    - "A person at a desk, one hand on a stack of pages marked with red crosses"
+    - "A person standing by an iron window grille, listening on the phone, a small notepad in hand"
+    - "A person bent over a page under a desk lamp in the evening, writing in pencil"
   situations:
     - "A noodle shop on the corner has been open for thirty years and wants a write-up. The AI version reads almost exactly like the one for the shop next door."
     - "You wrote a cover letter. Every sentence flows, and none of it sounds like you."

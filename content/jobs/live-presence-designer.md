@@ -11,6 +11,11 @@ zh-TW:
   day: "下午，他坐在台下，替一場五十人的小型演出決定燈要在哪一刻全暗。傍晚，他一張一張挪椅子，找出觀眾要坐在哪裡，才聽得到彼此的呼吸。散場後，他站在門口，向每一位觀眾收一句話。"
   why: "人越活在螢幕裡，越珍惜和別人在同一個空間的時刻。安排這種時刻是手藝。"
   illustration: "肩扛舞台聚光燈、燈光落在前方地上的人"
+  sceneIllustration: "舊診所的二樓，牆上留著一扇小窗，天花板垂下一盞燈。椅子圍成一圈，大提琴手坐在中間拉琴，設計師蹲在最後一排後面，一隻手舉在半空"
+  dayIllustrations:
+    - "獨自坐在椅子上、舉起一隻手，抬頭看吊燈的人"
+    - "搬著一張折疊椅、要把它放進一圈椅子裡的人"
+    - "站在門口、拿著小筆記本，聽散場的觀眾說話的人"
   situations:
     - "社區想在廟埕辦一場中秋聚會，去年大家都低頭看手機。"
     - "婚禮只請三十位客人，新人想讓每個人都記得那一晚。"
@@ -46,6 +51,11 @@ en:
   day: "In the afternoon, he sits in the audience and decides, for a fifty-person show, the exact moment the lights go fully dark. Towards evening, he moves the chairs one at a time to find where the audience must sit to hear each other breathe. After the show, he stands by the door and collects one sentence from everyone."
   why: "The more life happens on screens, the more people treasure being in the same room. Arranging those moments is a craft."
   illustration: "A person carrying a stage spotlight whose beam falls ahead of them"
+  sceneIllustration: "Upstairs in an old clinic, a small window left in the wall and one lamp hanging from the ceiling: chairs stand in a ring round a cellist, and the designer crouches behind the back row with one hand raised in the air"
+  dayIllustrations:
+    - "A person sitting alone on a chair, one hand raised, looking up at a hanging lamp"
+    - "A person carrying a folding chair to set it into a ring of chairs"
+    - "A person at a doorway with a small notebook, listening to a departing audience member"
   situations:
     - "Your neighbourhood wants a Mid-Autumn gathering in the temple square, and last year everyone just looked at their phones."
     - "A couple has invited only thirty guests to their wedding and wants every one of them to remember the night."
