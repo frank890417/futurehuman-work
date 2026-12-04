@@ -15,7 +15,7 @@ zh-TW:
     - "家族群組傳來一段災區的影片，大家都在轉，你不知道是不是今天拍的。"
     - "阿嬤接到一通電話，是孫子的聲音，哭著說要借錢。"
     - "離婚官司裡，對方拿出一段錄音，你不記得自己說過那些話。"
-  scene: "早上七點，新聞台的小會議室，桌上有三杯冷掉的咖啡。螢幕上是一段颱風夜的影片，泥水沖過一條山路，群組裡已經傳了一整晚。鑑定師把影片停在第十二秒，放大右邊的電線桿，上面釘著一塊編號牌。她打開地圖，找到同一根電線桿，再對照那一晚的雨量。地點對得上。可是影片裡的山坡上，站著一棵上個月就倒掉的大樹。她把那一格截下來，在樹上畫一個紅圈。"
+  scene: "早上七點，新聞台的小會議室，桌上有三杯冷掉的咖啡，主編站在門口看手錶。螢幕上是一段颱風夜的影片，泥水沖過一條山路，群組裡已經傳了一整晚。鑑定師把影片停在第十二秒，放大右邊的電線桿，上面釘著一塊編號牌。她打開地圖，找到同一根電線桿，再對照那一晚的雨量。地點對得上。可是影片裡的山坡上，站著一棵上個月就倒掉的大樹。她把那一格截下來，在樹上畫一個紅圈。"
   dialogue:
     - { who: "新聞台主編", line: "十分鐘後要播。一句話，真的還是假的？" }
     - { who: "真實性鑑定師", line: "地點是真的，時間不是昨天晚上。" }
@@ -51,7 +51,7 @@ en:
     - "A video from a disaster zone is going round the family group chat, everyone is forwarding it, and you can't tell whether it was filmed today."
     - "Grandma gets a phone call in her grandson's voice, crying and asking to borrow money."
     - "In a divorce case, the other side produces a recording, and you don't remember saying any of it."
-  scene: "Seven in the morning, a small meeting room at a TV newsroom, three cups of cold coffee on the table. On the screen, a video from a typhoon night shows muddy water rushing over a mountain road. It has been passed round group chats all night. The examiner stops it at the twelfth second and zooms in on the utility pole on the right, which has a number plate nailed to it. She opens a map, finds the same pole, then checks that night's rainfall. The place matches. But on the hillside in the video stands a big tree that fell last month. She captures that frame and draws a red circle round the tree."
+  scene: "Seven in the morning, a small meeting room at a TV newsroom, three cups of cold coffee on the table, the news editor in the doorway checking his watch. On the screen, a video from a typhoon night shows muddy water rushing over a mountain road. It has been passed round group chats all night. The examiner stops it at the twelfth second and zooms in on the utility pole on the right, which has a number plate nailed to it. She opens a map, finds the same pole, then checks that night's rainfall. The place matches. But on the hillside in the video stands a big tree that fell last month. She captures that frame and draws a red circle round the tree."
   dialogue:
     - { who: "News editor", line: "It goes out in ten minutes. One word. Real or fake?" }
     - { who: "Provenance examiner", line: "The place is real. The time isn't last night." }

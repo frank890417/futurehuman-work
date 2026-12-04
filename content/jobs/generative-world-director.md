@@ -16,7 +16,7 @@ zh-TW:
     - "孩子每晚聽的睡前故事都不一樣，可是主角越來越愛說教，你不知道該找誰。"
     - "博物館想做一座會自己長故事的老城模型，讓每天來的人遇到不一樣的街坊。"
     - "你連載了好幾年的小說，想讓 AI 幫忙寫支線，又怕讀者認不出原來的角色。"
-  scene: "早上七點，頂樓加蓋的工作室，鐵皮屋頂曬到太陽，發出劈啪的聲音。導演端著一碗稀飯，看螢幕上昨晚長出來的劇情，一段一段往下拉。海邊小鎮的雜貨店女兒，這一夜答應了三十一次別人的請求。第三十二段，她第一次說不要，把店門關上。導演放下碗，把這一段印出來，用迴紋針夾在牆上那張手畫的小鎮地圖旁邊。"
+  scene: "早上七點，頂樓加蓋的工作室，鐵皮屋頂曬到太陽，發出劈啪的聲音。隔壁桌的程式工程師還在打哈欠。導演端著一碗稀飯，看螢幕上昨晚長出來的劇情，一段一段往下拉。海邊小鎮的雜貨店女兒，這一夜答應了三十一次別人的請求。第三十二段，她第一次說不要，把店門關上。導演放下碗，把這一段印出來，用迴紋針夾在牆上那張手畫的小鎮地圖旁邊。"
   dialogue:
     - { who: "程式工程師", line: "昨晚每一段，鎮上的人都在互相幫忙。讀者很喜歡啊。" }
     - { who: "生成世界導演", line: "雜貨店的女兒答應了三十一次。第三十二次，她說不要。" }
@@ -55,7 +55,7 @@ en:
     - "Your child's bedtime story is different every night, but the hero keeps getting preachier, and you don't know who to ask."
     - "A museum wants a model of the old town that grows its own stories, so visitors meet different neighbours every day."
     - "You've been serialising a novel for years and want AI to help with side stories, but you're afraid readers won't recognise the characters."
-  scene: "Seven in the morning, a rooftop studio whose tin roof crackles as the sun warms it. The director holds a bowl of rice porridge and scrolls down through the storylines that grew overnight. In a seaside town, the grocer's daughter said yes to other people's requests thirty-one times last night. In the thirty-second, she says no for the first time and shuts the shop door. The director puts down her bowl, prints that storyline and clips it beside the hand-drawn map of the town on her wall."
+  scene: "Seven in the morning, a rooftop studio whose tin roof crackles as the sun warms it. At the next desk, the engineer is still yawning. The director holds a bowl of rice porridge and scrolls down through the storylines that grew overnight. In a seaside town, the grocer's daughter said yes to other people's requests thirty-one times last night. In the thirty-second, she says no for the first time and shuts the shop door. The director puts down her bowl, prints that storyline and clips it beside the hand-drawn map of the town on her wall."
   dialogue:
     - { who: "Engineer", line: "In every storyline last night, the townspeople were helping each other. Readers love it." }
     - { who: "Generative world director", line: "The grocer's daughter said yes thirty-one times. The thirty-second time, she said no." }

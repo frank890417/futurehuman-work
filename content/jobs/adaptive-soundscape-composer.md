@@ -15,7 +15,7 @@ zh-TW:
     - "車站的廣播和背景音樂混在一起，旅客常常聽漏月台變更。"
     - "社區公園想在晚上放一點聲音，讓散步的人安心，又不吵到旁邊的住戶。"
     - "醫院大廳的音樂一整天重複，播到第三輪，櫃台的人都想把喇叭關掉。"
-  scene: "晚上十一點，小鎮車站的月台只剩三個人在等車。屋簷下的喇叭放著很輕的和聲，一個音一個音往上走，像有人把燈慢慢轉亮。遠處平交道的噹噹聲響起來。作曲家把一邊耳機拿下來，往月台的盡頭走。列車的燈從彎道那邊照過來，喇叭裡的和聲退到很後面，讓出位置給進站廣播。她看一眼手機上的波形，在筆記本上畫了一個小勾。"
+  scene: "晚上十一點，小鎮車站的月台只剩三個人在等車。屋簷下的喇叭放著很輕的和聲，一個音一個音往上走，像有人把燈慢慢轉亮。夜班站務員拿著手電筒站在月台中間。遠處平交道的噹噹聲響起來。作曲家把一邊耳機拿下來，往月台的盡頭走。列車的燈從彎道那邊照過來，喇叭裡的和聲退到很後面，讓出位置給進站廣播。她看一眼手機上的波形，在筆記本上畫了一個小勾。"
   dialogue:
     - { who: "夜班站務員", line: "末班車要進站了，你的音樂要不要先關掉？" }
     - { who: "聲景作曲家", line: "不用關，車一進站，它會自己退到後面。" }
@@ -49,7 +49,7 @@ en:
     - "The station announcements and the background music blur together, and passengers keep missing platform changes."
     - "A neighbourhood park wants a little sound at night so walkers feel safe, without disturbing the people living next to it."
     - "The music in a hospital lobby loops all day, and by the third time round the staff at the front desk want to pull the plug."
-  scene: "Eleven at night, and only three people are waiting on the platform of a small-town station. A speaker under the eaves plays soft harmonies that rise one note at a time, like someone slowly turning up a light. In the distance, the level crossing starts to clang. The composer takes off one earphone and walks to the end of the platform. The train's headlight swings round the bend, and the harmonies drop far back to make room for the arrival announcement. She glances at the waveform on her phone and draws a small tick in her notebook."
+  scene: "Eleven at night, and only three people are waiting on the platform of a small-town station. A speaker under the eaves plays soft harmonies that rise one note at a time, like someone slowly turning up a light. The night attendant stands mid-platform with a torch. In the distance, the level crossing starts to clang. The composer takes off one earphone and walks to the end of the platform. The train's headlight swings round the bend, and the harmonies drop far back to make room for the arrival announcement. She glances at the waveform on her phone and draws a small tick in her notebook."
   dialogue:
     - { who: "Night station attendant", line: "The last train's coming in. Shouldn't you switch your music off?" }
     - { who: "Adaptive soundscape composer", line: "No need. When the train comes in, it steps back on its own." }
