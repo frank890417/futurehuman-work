@@ -989,7 +989,6 @@ a.evo-node:hover { border-color: var(--accent); color: var(--accent); }
 .hb-scene.is-open h3 { font-size: clamp(26px, 3vw, 34px); margin: 0 0 18px; }
 .hb-scene-text { font-size: 19px; line-height: 2.05; margin: 0; }
 [lang="en"] .hb-scene-text { font-size: 18px; line-height: 1.8; }
-.hb-scene-note { font-family: var(--sans); font-size: 13px; line-height: 1.7; color: var(--muted); margin: 18px 0 0; }
 
 /* 繼續往下看：數字＋蠟筆行李牌＋一句說明，整塊可點 */
 .hb-explore { max-width: 1320px; margin: 0 auto 40px; padding-top: 72px; }

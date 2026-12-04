@@ -13,7 +13,7 @@ import { GuideCards } from './GuidePage'
 // 「一個場景」是場景圖加場景文字的跨頁（圖只放在自己的職業旁邊並連過去），「繼續往下看」是蠟筆行李牌。
 // 樣式在 styles.css 的「首頁的繪本版面」那一段，只在 main.home-book 底下生效，別頁不受影響。
 
-// 「一個場景」：已經寫完、有場景圖的職業。對談長出來的排前面，其餘照編號；第一個攤開成跨頁，後面六個排成一列小圖
+// 「一個場景」：已經寫完、有場景圖的職業。場景都是想像，段落開頭就標明（蓋住每一張，不只攤開的那張）。對談長出來的排前面，其餘照編號；第一個攤開成跨頁，後面六個排成一列小圖
 function Scenes({ l }: { l: LocaleCode }) {
   const u = ui(l)
   const jobs = JOBS.filter(j => j.sceneIl && !j.sectionsPending && j.i18n[l].scene)
@@ -22,7 +22,7 @@ function Scenes({ l }: { l: LocaleCode }) {
   if (!jobs.length) return null
   return (
     <section className="hb-scenes" aria-labelledby="scene-title">
-      <h2 id="scene-title">{u.pages.future.scene}</h2>
+      <SectionHead id="scene-title" title={u.pages.future.scene} lede={u.homeSceneNote} />
       <CardGrid className="hb-shelf">
         {jobs.map((j, i) => {
           const t = j.i18n[l]
@@ -32,10 +32,7 @@ function Scenes({ l }: { l: LocaleCode }) {
                 sizes={i === 0 ? '(max-width: 900px) 100vw, 760px' : '(max-width: 600px) 50vw, (max-width: 1000px) 33vw, 400px'} />
               <div className="hb-scene-page">
                 <h3><CardLink href={localePath(l, `/jobs/${j.slug}/`)}>{t.name}</CardLink></h3>
-                {i === 0 && <>
-                  <p className="hb-scene-text">{t.scene}</p>
-                  <p className="hb-scene-note">{u.homeSceneNote}</p>
-                </>}
+                {i === 0 && <p className="hb-scene-text">{t.scene}</p>}
               </div>
             </Card>
           )
