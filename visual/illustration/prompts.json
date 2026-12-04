@@ -636,6 +636,578 @@
         "scene": "tin-roofed workshop",
         "look": "with long hair, wearing a vermilion coat and cobalt blue trousers",
         "action": "sitting at a table in the evening and laying small blank cards out in three neat rows, a desk lamp glowing as a small warm yellow crayon block"
+      },
+      "ai-hardware-implanter": {
+        "note": "分鏡：封面：年輕女性、馬尾、暖黃外套、鈷藍長褲；頁面用「她」。圖裡不出現字：平板螢幕只畫成一塊空白的亮面。（總管修正：三張 day 的 scene 是碾米廠、番茄溫室兩處；範本是 the same woman as in the {scene} scene，要指回剛畫的場景圖（碾米機寫在 day2 的 action 裡，保留））",
+        "setting": "Setting: inside a tomato greenhouse just before dawn, suggested with only a few things: the curved plastic roof drawn in a few loose black brush lines, one row of tomato plants with a few small vermilion tomatoes, an old water valve on a pipe near the ground, a small black control box on a post. On the left, a young woman with a ponytail, wearing a warm yellow jacket and cobalt blue trousers, kneels beside the old valve; a small black motor is strapped to the valve handle, and a vermilion cable runs from it back to the control box; she tips a tiny oil can toward the valve stem. On the right, a farmer in a deep green jacket stands holding a tablet whose screen is a blank pale glow, one finger about to press it. A few loose black strokes show the plastic sheeting billowing in the wind."
+      },
+      "ai-hardware-implanter.day1": {
+        "person": "woman",
+        "scene": "tomato greenhouse",
+        "look": "with a ponytail, wearing a warm yellow jacket and cobalt blue trousers",
+        "action": "opening a small black control box on a wall and holding the two probes of a multimeter to the wires inside, a few vermilion wires showing"
+      },
+      "ai-hardware-implanter.day2": {
+        "person": "woman",
+        "scene": "tomato greenhouse",
+        "look": "with a ponytail, wearing a warm yellow jacket and cobalt blue trousers",
+        "action": "standing back with her arms folded beside an old rice milling machine, a small black motor wired to its switch with a vermilion cable, a few short black motion strokes showing the machine starting to turn by itself"
+      },
+      "ai-hardware-implanter.day3": {
+        "person": "woman",
+        "scene": "tomato greenhouse",
+        "look": "with a ponytail, wearing a warm yellow jacket and cobalt blue trousers",
+        "action": "kneeling beside an old water valve among a few tomato plants with small vermilion tomatoes, strapping a small black motor onto the valve handle, a vermilion cable trailing from it"
+      },
+      "algorithm-ombudsperson": {
+        "note": "分鏡：（見 storyboards）（總管修正：三張都坐在桌前，day1 改站在檔案櫃旁（lessons ㉞））",
+        "setting": "Setting: a government agency meeting room in the afternoon with the curtains drawn, suggested with only a few things: a long table, a projector screen showing a few blank cobalt blue boxes joined by lines (no text), an open laptop, a warm yellow box with one big round vermilion pause button on top sitting at the end of the table. On the left, a woman with her black hair in a low bun, wearing a deep green coat and trousers left uncolored (just black brush lines), stands and slides one sheet of paper across the table with her fingertips. On the right, a young caseworker in a vermilion cardigan sits behind the laptop, both hands raised a little, palms open."
+      },
+      "algorithm-ombudsperson.day1": {
+        "person": "woman",
+        "scene": "agency meeting room",
+        "look": "with her black hair in a low bun, wearing a deep green coat and trousers left uncolored (just black brush lines)",
+        "action": "standing beside a tall filing cabinet with one drawer pulled out, turning the pages of a thick open case file held on her arm, one page at a time"
+      },
+      "algorithm-ombudsperson.day2": {
+        "person": "woman",
+        "scene": "agency meeting room",
+        "look": "with her black hair in a low bun, wearing a deep green coat and trousers left uncolored (just black brush lines)",
+        "action": "sitting across a table from an official in a vermilion cardigan and pointing at a projector screen that shows a few blank cobalt blue boxes joined by lines"
+      },
+      "algorithm-ombudsperson.day3": {
+        "person": "woman",
+        "scene": "agency meeting room",
+        "look": "with her black hair in a low bun, wearing a deep green coat and trousers left uncolored (just black brush lines)",
+        "action": "writing in a thick report at a desk at night under a small warm yellow lamp, a stack of case files beside her"
+      },
+      "animal-seat-delegate": {
+        "note": "分鏡：（見 storyboards）",
+        "setting": "Setting: inside a large automated hen house at dawn, suggested with only a few things: a row of ceiling lamps as small warm yellow crayon glows, a long feed track along the floor, a small boxy egg-collecting robot on wheels, a big round wall fan at the left edge with a few loose cobalt blue wind strokes blowing from it. On the left, right in front of the fan in an empty patch of floor, a man with short black hair, wearing a cobalt blue coat and trousers left uncolored (just black brush lines), sits alone on an upturned plastic crate with a notebook open on his knee, shoulders hunched against the wind, head turned toward the hens. On the right, many warm yellow hens with vermilion combs crowd together in one tight bunch."
+      },
+      "animal-seat-delegate.day1": {
+        "person": "man",
+        "scene": "automated hen house",
+        "look": "with short black hair, wearing a cobalt blue coat and trousers left uncolored (just black brush lines)",
+        "action": "crouching in a long aisle between warm yellow hens before dawn, one small warm yellow lamp glowing above him"
+      },
+      "animal-seat-delegate.day2": {
+        "person": "man",
+        "scene": "automated hen house",
+        "look": "with short black hair, wearing a cobalt blue coat and trousers left uncolored (just black brush lines)",
+        "action": "sitting on an upturned plastic crate and writing in a notebook on his knee, a tight bunch of warm yellow hens huddled in a corner in front of him"
+      },
+      "animal-seat-delegate.day3": {
+        "person": "man",
+        "scene": "automated hen house",
+        "look": "with short black hair, wearing a cobalt blue coat and trousers left uncolored (just black brush lines)",
+        "action": "sitting at a long boardroom table and raising one hand to vote, a few other seated people drawn only in black brush lines, one warm yellow feather on the table in front of him"
+      },
+      "attention-coach": {
+        "note": "分鏡：封面：年輕男性、戴黑色鴨舌帽、鈷藍外套、黑長褲；頁面用「他」，高中生是女生。手機一律螢幕朝下或只畫成黑色長方形，螢幕紀錄只畫成幾根長短不一的直條，不要出現字。（總管修正：day 的 scene 寫自習室、校門口，改指回場景圖；white 不在色票，改不上色）",
+        "setting": "Setting: a small tofu pudding shop after school, suggested with only a few things: a small square table, two simple bowls with spoons, a humming chest freezer drawn in black lines in the background, a doorway on the right with the edge of a bus going past. On the left, a young man in a black cap, wearing a cobalt blue coat and black trousers, sits at the table and lifts a spoonful of pudding, eyes on his bowl; a small hourglass with warm yellow sand stands between the two bowls. On the right, a teenage girl in a school shirt left uncolored and a deep green skirt sits across from him, one hand stopped in mid-air above a black phone lying face down on the table. A few short black buzz strokes come from the phone."
+      },
+      "attention-coach.day1": {
+        "person": "man",
+        "scene": "tofu pudding shop",
+        "look": "in a black cap, wearing a cobalt blue coat and black trousers",
+        "action": "sitting side by side with a teenage girl at a table, both looking at a phone between them that shows only a few warm yellow bars of different heights"
+      },
+      "attention-coach.day2": {
+        "person": "man",
+        "scene": "tofu pudding shop",
+        "look": "in a black cap, wearing a cobalt blue coat and black trousers",
+        "action": "leaning over an open notebook and drawing a small hourglass on the page with a pencil, a black phone pushed to the far edge of the table"
+      },
+      "attention-coach.day3": {
+        "person": "man",
+        "scene": "tofu pudding shop",
+        "look": "in a black cap, wearing a cobalt blue coat and black trousers",
+        "action": "standing at a school gate a week later, head tilted, asking a teenage girl a question; she answers with an easy relaxed stretch, looking rested, a small warm yellow morning sun low in the corner"
+      },
+      "care-robot-coordinator": {
+        "note": "分鏡：封面：年長、光頭的男性，朱紅長外套、黑長褲；小機器人是深綠的圓身，背上一個暖黃藥盒。頁面用「他」。房號、藥盒格子上不要有字或數字。（總管修正：day 的 look 跟 setting 不是一字不差（setting 寫 older bald man in）；day 的 scene 寫護理站、病房，改指回場景圖）",
+        "setting": "Setting: a nursing home corridor in the morning, suggested with only a few things: a plain corridor wall, one half-open door on the right, a small wall handrail, a faint warm yellow light from the doorway. On the left, an older man, bald, wearing a long vermilion coat and black trousers, walks beside a small round deep green robot on wheels, one hand resting gently on its round head to stop it outside the door; in his other hand he holds a small paper cup. The robot carries a warm yellow pill box on its back with its lid open. On the right, through the half-open door, an old woman in a cobalt blue cardigan sits up in bed, one hand on her pillow, looking toward the doorway."
+      },
+      "care-robot-coordinator.day1": {
+        "person": "man",
+        "scene": "nursing home corridor",
+        "look": "bald, wearing a long vermilion coat and black trousers",
+        "action": "standing at a whiteboard by a nurses' station and drawing three simple robot shapes along a few black route lines with a marker, no words"
+      },
+      "care-robot-coordinator.day2": {
+        "person": "man",
+        "scene": "nursing home corridor",
+        "look": "bald, wearing a long vermilion coat and black trousers",
+        "action": "crouching beside a bed and holding out his forearm for an old woman in a cobalt blue cardigan to lean on as she sits up, a small deep green round robot waiting back by the wall"
+      },
+      "care-robot-coordinator.day3": {
+        "person": "man",
+        "scene": "nursing home corridor",
+        "look": "bald, wearing a long vermilion coat and black trousers",
+        "action": "standing at the end of a bed and pointing at a corner of a warm yellow bedsheet, as a young aide in a deep green uniform and a small round robot arm lift the other corner together"
+      },
+      "career-transition-navigator": {
+        "note": "分鏡：（見 storyboards）（總管修正：三張都在餐桌前，day2 改站在牆邊排便利貼（lessons ㉞））",
+        "setting": "Setting: a small apartment dining corner on a Saturday morning, suggested with only a few things: a square dining table with two cups of tea and a small pad of warm yellow sticky notes, a fridge on the left, a balcony doorway at the back with a washing machine beyond it, a few black wobble strokes beside the machine to show it is spinning loudly. On the left, a woman with short hair, wearing a warm yellow coat and deep green trousers, has just stood up from the table and presses one blank warm yellow sticky note onto the fridge door. On the right, a middle-aged bookkeeping assistant with her hair tied back, wearing a cobalt blue cardigan, sits at the table holding a pen and looks up at her, a loose row of blank warm yellow sticky notes in front of her."
+      },
+      "career-transition-navigator.day1": {
+        "person": "woman",
+        "scene": "dining table at home",
+        "look": "with short hair, wearing a warm yellow coat and deep green trousers",
+        "action": "sitting at a table across from another woman, writing on a small blank sticky note, several blank warm yellow sticky notes already stuck in a grid on the table between them"
+      },
+      "career-transition-navigator.day2": {
+        "person": "woman",
+        "scene": "dining table at home",
+        "look": "with short hair, wearing a warm yellow coat and deep green trousers",
+        "action": "standing at a wall and lining up a few blank warm yellow sticky notes on it in one straight row, one finger pointing at the row"
+      },
+      "career-transition-navigator.day3": {
+        "person": "woman",
+        "scene": "dining table at home",
+        "look": "with short hair, wearing a warm yellow coat and deep green trousers",
+        "action": "sitting beside an open laptop with a blank screen, holding an open diary and drawing a circle on one of its blank pages with a pen"
+      },
+      "civic-jury-member": {
+        "note": "分鏡：（見 storyboards）（總管修正：三張都寫到坐或桌，day2 寫明站著（lessons ㉞））",
+        "setting": "Setting: a primary school audio-visual room on a Saturday morning, suggested with only a few things: long tables pushed into a circle, a few folding chairs, an air conditioner high on the wall with a few loose cobalt blue cool-air strokes, a cobalt blue ballot box on a side table. On the left, an older man with short white hair left uncolored (just black brush lines), wearing a deep green coat and cobalt blue trousers, sits at the table in small reading glasses, holding up one sheet of essay paper covered in a child's scribble lines (not letters) and raising his other hand. On the right, a high-school girl in a warm yellow hoodie sits laughing, one hand on her stomach. Behind them, two or three other seated people drawn only in black brush lines."
+      },
+      "civic-jury-member.day1": {
+        "person": "man",
+        "scene": "primary school audio-visual room",
+        "look": "with short white hair left uncolored (just black brush lines), wearing a deep green coat and cobalt blue trousers",
+        "action": "sitting on a folding chair in a row of people drawn only in black lines, listening, while three standing figures at the front take turns speaking with their hands raised"
+      },
+      "civic-jury-member.day2": {
+        "person": "man",
+        "scene": "primary school audio-visual room",
+        "look": "with short white hair left uncolored (just black brush lines), wearing a deep green coat and cobalt blue trousers",
+        "action": "standing and leaning over a long table with a few other people around it, pointing at two sheets of essay paper laid side by side"
+      },
+      "civic-jury-member.day3": {
+        "person": "man",
+        "scene": "primary school audio-visual room",
+        "look": "with short white hair left uncolored (just black brush lines), wearing a deep green coat and cobalt blue trousers",
+        "action": "sitting at a long table in small reading glasses, writing on one sheet of paper, a cobalt blue ballot box on the table beside him"
+      },
+      "community-energy-steward": {
+        "note": "分鏡：（見 storyboards）",
+        "setting": "Setting: the corner of a neighbourhood car park at ten at night, suggested with only a few things: a tall metal battery cabinet with a row of small deep green lights, its door swung open, a patch of grass with a few short black strokes for insect sounds, one parked scooter, a dark sky with no stars drawn in loose black crayon. On the left, a woman with short hair, wearing a warm yellow coat and deep green trousers stands at the open cabinet, one hand still on the switch she has just pushed all the way up, and points the other hand up at the starless sky. On the right, an older man in a vermilion helmet sits on his scooter with one foot down, looking at her."
+      },
+      "community-energy-steward.day1": {
+        "person": "woman",
+        "scene": "neighbourhood car park",
+        "look": "with short hair, wearing a warm yellow coat and deep green trousers",
+        "action": "standing in front of a tall metal battery cabinet with a row of small deep green lights, looking at a phone in one hand that shows a small drawing of a rain cloud"
+      },
+      "community-energy-steward.day2": {
+        "person": "woman",
+        "scene": "neighbourhood car park",
+        "look": "with short hair, wearing a warm yellow coat and deep green trousers",
+        "action": "sitting at a desk across from a factory owner, pointing at one simple hand-drawn curve on a sheet of paper"
+      },
+      "community-energy-steward.day3": {
+        "person": "woman",
+        "scene": "neighbourhood car park",
+        "look": "with short hair, wearing a warm yellow coat and deep green trousers",
+        "action": "standing in front of a primary school class, holding up a light bulb, a few children sitting on the floor looking up at it"
+      },
+      "cross-field-connector": {
+        "note": "分鏡：封面：女性、鮑伯頭、衣服不上色（只有黑色筆觸）；頁面用「她」。戲偶照布袋戲的拿法：食指撐頭、拇指和另外三指撐兩隻手。白板上只畫線和小記號，不要出現字。（總管修正：三張 day 的 scene 是三個地點，改指回場景圖（布袋戲工作室、夜裡的工作室寫在 action 裡））",
+        "setting": "Setting: a big exercise room in a hospital rehabilitation unit, suggested with only a few things: a low shelf along the wall with a few small grip balls and a shallow tray of beans, one wheelchair, a plain wall. On the left, a woman with a black bob, wearing a long coat left uncolored (just black brush lines), stands quietly and leans down to set a small glove puppet onto the knee of an old man in the wheelchair. In the middle, a glove puppeteer in a cobalt blue jacket holds his right hand up inside a glove puppet: his index finger lifts the puppet's head, his thumb and other three fingers spread its two arms, the puppet's robe a warm yellow crayon block, bowing with its hands together. On the right, the old man in a deep green cardigan slowly lifts his right hand toward the puppet. Behind them, an occupational therapist in a vermilion top stands with arms folded, head tilted, watching."
+      },
+      "cross-field-connector.day1": {
+        "person": "woman",
+        "scene": "hospital rehabilitation room",
+        "look": "with a black bob, wearing a long coat left uncolored (just black brush lines)",
+        "action": "sitting on a low stool beside a workbench hung with a few glove puppets in warm yellow and vermilion robes, leaning forward to watch a hand raise a puppet one finger at a time"
+      },
+      "cross-field-connector.day2": {
+        "person": "woman",
+        "scene": "hospital rehabilitation room",
+        "look": "with a black bob, wearing a long coat left uncolored (just black brush lines)",
+        "action": "standing and holding up a sketchbook that shows a few simple drawings of a hand with spread fingers, pointing at one drawing with a pencil"
+      },
+      "cross-field-connector.day3": {
+        "person": "woman",
+        "scene": "hospital rehabilitation room",
+        "look": "with a black bob, wearing a long coat left uncolored (just black brush lines)",
+        "action": "standing at a whiteboard covered with two clusters of small scribbled marks, one cluster in cobalt blue and one in vermilion, drawing one long black line that joins them, a marker in her hand"
+      },
+      "curiosity-coach": {
+        "note": "分鏡：封面：女性、捲髮、朱紅外套、深綠長褲；頁面用「她」。實驗是水裡滴幾滴牛奶，從側邊照是淡藍、從對面迎著光看是橘色。黑板上三個答案畫成三塊塗鴉，不要出現字。（總管修正：day 的 scene 寫教室，改指回場景圖；白粉筆字改成不上色）",
+        "setting": "Setting: the shady edge of a school playground in the afternoon, suggested with only a few things: the broad dark canopy and hanging aerial roots of one banyan tree, a small low table, a glass of water on it. On the left, a woman with curly hair, wearing a vermilion coat and deep green trousers, stands with one hand open toward the next child in line. In the middle, a small boy in glasses shines a torch into the side of the glass, a warm yellow beam, and the water glows a faint cobalt blue. On the right, a small girl in a cobalt blue T-shirt crouches on the far side of the glass, peering back toward the light, a small warm yellow and vermilion glow on her side of the glass. A few more children stand round in a loose circle, drawn as simple black outlines."
+      },
+      "curiosity-coach.day1": {
+        "person": "woman",
+        "scene": "school playground",
+        "look": "with curly hair, wearing a vermilion coat and deep green trousers",
+        "action": "standing beside a group of children gathered round one tablet with a blank pale screen, her finger raised as if asking a question"
+      },
+      "curiosity-coach.day2": {
+        "person": "woman",
+        "scene": "school playground",
+        "look": "with curly hair, wearing a vermilion coat and deep green trousers",
+        "action": "writing on a deep green blackboard with chalk, three separate clusters of scribble marks left uncolored side by side, no readable words"
+      },
+      "curiosity-coach.day3": {
+        "person": "woman",
+        "scene": "school playground",
+        "look": "with curly hair, wearing a vermilion coat and deep green trousers",
+        "action": "walking outside at the head of a short line of small children, carrying a glass of water in one hand and a torch in the other"
+      },
+      "decision-interpreter": {
+        "note": "分鏡：（見 storyboards）（總管修正：white 不在色票：條紋袋只留朱紅）",
+        "setting": "Setting: a small office beside a market in the afternoon, suggested with only a few things: a standing electric fan, a plain desk with a small printer on it, a plastic chair, a half-raised rolling shutter at the right edge. On the left, a man with short curly hair, wearing a cobalt blue coat and trousers left uncolored (just black brush lines), stands holding up with both hands a very long paper printout that unrolls all the way down to the floor and curls on itself; the printout has rows of thin black scribble lines (not letters) and one row is circled in vermilion crayon, a vermilion pen in one hand. On the right, a middle-aged woman in a warm yellow apron sits on the plastic chair with a vermilion striped plastic bag on her lap, holding up one small slip of paper toward him."
+      },
+      "decision-interpreter.day1": {
+        "person": "man",
+        "scene": "small office beside a market",
+        "look": "with short curly hair, wearing a cobalt blue coat and trousers left uncolored (just black brush lines)",
+        "action": "holding up a very long paper printout as it comes out of a small desk printer and unrolls down to the floor"
+      },
+      "decision-interpreter.day2": {
+        "person": "man",
+        "scene": "small office beside a market",
+        "look": "with short curly hair, wearing a cobalt blue coat and trousers left uncolored (just black brush lines)",
+        "action": "sitting beside a woman in a warm yellow apron and pointing with a vermilion pen at one row of a long paper printout spread across both their laps"
+      },
+      "decision-interpreter.day3": {
+        "person": "man",
+        "scene": "small office beside a market",
+        "look": "with short curly hair, wearing a cobalt blue coat and trousers left uncolored (just black brush lines)",
+        "action": "sitting at a plain desk and slipping one sheet of paper into a cobalt blue envelope, a long printout curled on the floor beside him with one row circled in vermilion"
+      },
+      "digital-legacy-steward": {
+        "note": "分鏡：（見 storyboards）（總管修正：grey 不在色票，改白髮不上色；三張都坐著（沙發、桌前、矮桌），day2 改站著（lessons ㉞））",
+        "setting": "Setting: a family living room at night, suggested with only a few things: a rice cooker on a side cabinet with a small warm yellow light glowing, a low table with one old phone lying screen up in the middle of it, a ceiling lamp drawn as a warm yellow crayon glow, a sofa. On the left, an older man with white hair left uncolored (just black brush lines), wearing a deep green coat and black trousers, sits at the table leaning forward a little, one hand just letting go of the phone he has placed in the middle. On the right, a family of three sit close together: a mother in a cobalt blue cardigan rising from her seat, a grown daughter with her head lowered, a grown son in a vermilion sweater with one hand over his mouth. A few small warm yellow sound strokes rise from the phone."
+      },
+      "digital-legacy-steward.day1": {
+        "person": "man",
+        "scene": "family living room at night",
+        "look": "with white hair left uncolored (just black brush lines), wearing a deep green coat and black trousers",
+        "action": "sitting on a sofa between two grown children and swiping through photos on a tablet held on his knee, all three heads leaning in toward the screen"
+      },
+      "digital-legacy-steward.day2": {
+        "person": "man",
+        "scene": "family living room at night",
+        "look": "with white hair left uncolored (just black brush lines), wearing a deep green coat and black trousers",
+        "action": "standing and bending over an open laptop on a side cabinet, clicking with one finger, a big iron ring of old warm yellow keys lying beside the laptop"
+      },
+      "digital-legacy-steward.day3": {
+        "person": "man",
+        "scene": "family living room at night",
+        "look": "with white hair left uncolored (just black brush lines), wearing a deep green coat and black trousers",
+        "action": "sitting at a low table with a family of three, one old phone lying screen up in the middle of the table, everyone looking at it in silence"
+      },
+      "field-ai-auditor": {
+        "note": "分鏡：（見 storyboards）",
+        "setting": "Setting: a care home lounge in the afternoon, suggested with only a few things: a TV on a low cabinet with a few loose vermilion strokes on its screen, a small round camera on the ceiling with a few short vermilion flash strokes around it, a plastic slipper on the floor, a long corridor opening at the back. On the left, a young woman with her hair in a ponytail, wearing a warm yellow jacket and cobalt blue trousers, sits on a low stool holding a tablet, beside a tall tripod with a small deep green sensor box with one round lens mounted on top, the tripod legs as black brush lines. On the right, an old woman in a cardigan left uncolored sits in a wheelchair and bends far forward, reaching down for the slipper."
+      },
+      "field-ai-auditor.day1": {
+        "person": "woman",
+        "scene": "care home lounge",
+        "look": "with her hair in a ponytail, wearing a warm yellow jacket and cobalt blue trousers",
+        "action": "setting up a tall tripod with a small deep green sensor box mounted on top, an empty wheelchair standing nearby"
+      },
+      "field-ai-auditor.day2": {
+        "person": "woman",
+        "scene": "care home lounge",
+        "look": "with her hair in a ponytail, wearing a warm yellow jacket and cobalt blue trousers",
+        "action": "hurrying across a room with a small notebook in one hand toward an old woman in a wheelchair who is bending forward, a few short vermilion alarm strokes in the air above her"
+      },
+      "field-ai-auditor.day3": {
+        "person": "woman",
+        "scene": "care home lounge",
+        "look": "with her hair in a ponytail, wearing a warm yellow jacket and cobalt blue trousers",
+        "action": "sitting at a table beside a young engineer in a cobalt blue shirt, both leaning over one sheet of paper while she crosses out a line with a pencil"
+      },
+      "future-jobs-scout": {
+        "note": "分鏡：（見 storyboards）",
+        "setting": "Setting: a small rooftop office at night, suggested with only a few things: an electric fan turning its head with a few black wind strokes, a desk with a small voice recorder on it, a large wall map made of many small blank paper notes joined by solid and dotted black lines, their corners lifting in the breeze, a dark window. On the left, a young woman with short hair, wearing a vermilion coat and cobalt blue trousers stands at the wall map and draws a new solid line with a pencil between one old note and one new blank note. On the right, on the desk, the small voice recorder with a few black wavy sound strokes coming from it."
+      },
+      "future-jobs-scout.day1": {
+        "person": "woman",
+        "scene": "rooftop office",
+        "look": "with short hair, wearing a vermilion coat and cobalt blue trousers",
+        "action": "sitting at a desk behind a tall stack of papers, reading one page, a small open notebook and a pencil beside her"
+      },
+      "future-jobs-scout.day2": {
+        "person": "woman",
+        "scene": "rooftop office",
+        "look": "with short hair, wearing a vermilion coat and cobalt blue trousers",
+        "action": "sitting on a plastic stool across from a robot technician in deep green overalls, holding out a small voice recorder toward him, a small walking robot standing behind him"
+      },
+      "future-jobs-scout.day3": {
+        "person": "woman",
+        "scene": "rooftop office",
+        "look": "with short hair, wearing a vermilion coat and cobalt blue trousers",
+        "action": "standing at a wall map of small blank paper notes joined by lines, pinning one new blank note onto it and drawing a small pencil mark beside it"
+      },
+      "growth-blueprint-teacher": {
+        "note": "分鏡：封面：男性、短髮、暖黃外套、深綠長褲；頁面用「他」。藍圖是鈷藍方格紙配白線；平板螢幕只畫成空白亮面。圖裡不出現字和數字。（總管修正：day 的 scene 三種寫法，改指回場景圖；藍圖上的白線、白筆改成不上色（white 不在色票））",
+        "setting": "Setting: an empty primary school classroom after school, suggested with only a few things: a window with the top of a tree outside, a few small desks pushed aside, a tablet lying face up on the floor with a blank pale screen. On the left, a man with short black hair, wearing a warm yellow coat and deep green trousers, lies on his stomach on the floor and draws one uncolored line out from a small drawing of a snail on a big sheet of cobalt blue grid paper, a pencil in his hand. On the right, a ten-year-old boy in a vermilion T-shirt lies on his stomach on the other side of the paper, propped on his elbows, watching the line. The grid paper is a large cobalt blue crayon block with thin grid lines left uncolored; the snail is left uncolored."
+      },
+      "growth-blueprint-teacher.day1": {
+        "person": "man",
+        "scene": "empty classroom after school",
+        "look": "with short black hair, wearing a warm yellow coat and deep green trousers",
+        "action": "sitting on a small chair at the very back of a classroom, watching a child at the front who has turned round to look out of a window where two small black birds sit on a branch"
+      },
+      "growth-blueprint-teacher.day2": {
+        "person": "man",
+        "scene": "empty classroom after school",
+        "look": "with short black hair, wearing a warm yellow coat and deep green trousers",
+        "action": "sitting beside a child at a desk with three small tablets with blank pale screens fanned out in front of them, copying a line onto a rolled-out cobalt blue blueprint with a pencil"
+      },
+      "growth-blueprint-teacher.day3": {
+        "person": "man",
+        "scene": "empty classroom after school",
+        "look": "with short black hair, wearing a warm yellow coat and deep green trousers",
+        "action": "standing on tiptoe and pinning a cobalt blue blueprint to a wall beside a row of other cobalt blue blueprints, each with a few different lines left uncolored on it"
+      },
+      "hands-on-lab-host": {
+        "note": "分鏡：封面：女性、頭髮盤成髻、深綠長外套、鈷藍長褲；頁面用「她」。烙鐵、電線照實畫；小樂器是小木盒做的。圖裡不出現字。",
+        "setting": "Setting: a community workshop on a Saturday afternoon, suggested with only a few things: a long wooden table with a row of small open wooden boxes on it, a coil of vermilion wire, a soldering iron stand, a rolling shutter half up at the back. On the left, a woman with her hair in a bun, wearing a long deep green coat and cobalt blue trousers, stands behind a small boy and gently pushes a man's reaching hand back with her palm, nodding to the boy. In the middle, the small boy in a warm yellow T-shirt holds a soldering iron in his right hand and presses a vermilion wire down with his left; a tiny warm yellow bright dot where the solder melts. On the right, the boy's father in a cobalt blue shirt sits on a stool, his hand halfway out, pulled back."
+      },
+      "hands-on-lab-host.day1": {
+        "person": "woman",
+        "scene": "community workshop",
+        "look": "with her hair in a bun, wearing a long deep green coat and cobalt blue trousers",
+        "action": "standing at the head of a long table where several parents and children sit building small wooden box instruments, holding up one small wooden box to show them"
+      },
+      "hands-on-lab-host.day2": {
+        "person": "woman",
+        "scene": "community workshop",
+        "look": "with her hair in a bun, wearing a long deep green coat and cobalt blue trousers",
+        "action": "standing behind a small child at the table, leaning in to watch closely as the child holds a soldering iron to a vermilion wire, her hands kept behind her back"
+      },
+      "hands-on-lab-host.day3": {
+        "person": "woman",
+        "scene": "community workshop",
+        "look": "with her hair in a bun, wearing a long deep green coat and cobalt blue trousers",
+        "action": "standing with one hand raised high, three fingers up, as a crowd of parents and children in front of her lift small wooden box instruments, a few loose wavy black sound strokes in the air"
+      },
+      "idea-miner": {
+        "note": "分鏡：封面 prompt 只寫 one adult，原圖是短黑髮的男性，所以頁面用「他」、分鏡寫 man。朱紅短工作夾克、鈷藍寬褲。紙箱上的訂單只畫成一排短短的黑色直槓，筆記本上的字畫成一條線加一顆小星星。（總管修正：day 的 scene 寫市場、工作室、辦公室，改指回場景圖；red 改朱紅）",
+        "setting": "Setting: a traditional morning market aisle, suggested with only a few things: a wet floor drawn with a few loose black strokes, a vegetable stall with bundles of deep green leafy greens on a low table, a flattened cardboard box leaning against the table marked with a long row of short black tally strokes, a small radio hanging from a pole. On the left, a man with short black hair, wearing a short vermilion work jacket and wide cobalt blue trousers, sits on a low vermilion plastic stool and writes in a small notebook on his knee, a small warm yellow star mark on the page. On the right, a stallholder in a deep green apron sorts greens with one hand and holds a phone in the other, about to draw another stroke on the cardboard."
+      },
+      "idea-miner.day1": {
+        "person": "man",
+        "scene": "morning market",
+        "look": "with short black hair, wearing a short vermilion work jacket and wide cobalt blue trousers",
+        "action": "sitting on a low plastic stool beside a vegetable stall with bundles of deep green greens, writing in a small notebook on his knee"
+      },
+      "idea-miner.day2": {
+        "person": "man",
+        "scene": "morning market",
+        "look": "with short black hair, wearing a short vermilion work jacket and wide cobalt blue trousers",
+        "action": "sitting at a table with a laptop open, its screen a blank pale glow, holding up one of three small boxy handheld samples, each with one big round button, the buttons warm yellow"
+      },
+      "idea-miner.day3": {
+        "person": "man",
+        "scene": "morning market",
+        "look": "with short black hair, wearing a short vermilion work jacket and wide cobalt blue trousers",
+        "action": "standing at the end of a long table and setting down the last of three small boxy samples in a row, while a few simple figures lean in from the other side of the table to look"
+      },
+      "in-person-witness": {
+        "note": "分鏡：（見 storyboards）（總管修正：grey 不在色票，改白髮不上色；三張都坐在桌前，day3 改站著蓋章（lessons ㉞））",
+        "setting": "Setting: an outdoor wedding banquet in a narrow lane in the afternoon, suggested with only a few things: a big vermilion marquee roof, two round tables with plastic stools, a low stage at the back with a microphone stand, a few loose black smoke strokes drifting from a big wok at the far edge. On the left, an older woman with a short white bob left uncolored (just black brush lines), wearing a cobalt blue coat and black trousers, sits at the table nearest the stage with no phone, writing in a small notebook on her knee, a big seal stamp with a warm yellow handle on the table beside her. On the right, on the low stage, a father in a deep green suit holds a microphone and speaks to a young couple, while three guests at the other table hold up their phones toward the stage."
+      },
+      "in-person-witness.day1": {
+        "person": "woman",
+        "scene": "wedding banquet in a lane",
+        "look": "with a short white bob left uncolored (just black brush lines), wearing a cobalt blue coat and black trousers",
+        "action": "sitting at the end of a long meeting table and watching two people in suits sign one sheet of paper each, her hands folded on the table"
+      },
+      "in-person-witness.day2": {
+        "person": "woman",
+        "scene": "wedding banquet in a lane",
+        "look": "with a short white bob left uncolored (just black brush lines), wearing a cobalt blue coat and black trousers",
+        "action": "sitting at a round banquet table under a vermilion marquee, writing in a small notebook while the people around her hold up phones"
+      },
+      "in-person-witness.day3": {
+        "person": "woman",
+        "scene": "wedding banquet in a lane",
+        "look": "with a short white bob left uncolored (just black brush lines), wearing a cobalt blue coat and black trousers",
+        "action": "standing at a desk at night and leaning on one hand to press a big seal stamp with a warm yellow handle onto a sheet of paper, one square vermilion seal mark beside a signature line (no characters inside the mark)"
+      },
+      "language-steward": {
+        "note": "分鏡：（見 storyboards）（總管修正：grey 不在色票，改白髮不上色；小黑板上的白粉筆改不上色）",
+        "setting": "Setting: a small stir-fry restaurant at the corner of a lane in the evening, suggested with only a few things: a round vermilion table with plastic stools, two big standing fans, a wok on a flame at the back with a few loose warm yellow flame strokes, a rolling shutter pushed all the way up. On the left, an older woman with white hair left uncolored (just black brush lines), wearing a warm yellow coat and cobalt blue trousers, sits at the round table and holds up a small handheld deep green chalkboard with a few loose chalk strokes left uncolored on it that are not letters, a stub of chalk in her other hand. Around the table sit four young office workers in shirts left uncolored (just black brush lines). On the right, the restaurant owner in a deep green apron stands holding a small order pad, laughing, mouth open mid-sentence."
+      },
+      "language-steward.day1": {
+        "person": "woman",
+        "scene": "stir-fry restaurant at the corner of a lane",
+        "look": "with white hair left uncolored (just black brush lines), wearing a warm yellow coat and cobalt blue trousers",
+        "action": "sitting on a low stool in front of an elder wrapped in a deep green woven shawl, setting a small black recorder down on a low table between them"
+      },
+      "language-steward.day2": {
+        "person": "woman",
+        "scene": "stir-fry restaurant at the corner of a lane",
+        "look": "with white hair left uncolored (just black brush lines), wearing a warm yellow coat and cobalt blue trousers",
+        "action": "sitting at a desk wearing big headphones and pointing at a line on a laptop screen of loose wavy cobalt blue sound lines (no text)"
+      },
+      "language-steward.day3": {
+        "person": "woman",
+        "scene": "stir-fry restaurant at the corner of a lane",
+        "look": "with white hair left uncolored (just black brush lines), wearing a warm yellow coat and cobalt blue trousers",
+        "action": "standing in front of a small group of seated adults in a community room and holding up a small handheld deep green chalkboard with a few loose chalk strokes left uncolored that are not letters"
+      },
+      "machine-apology-officer": {
+        "note": "分鏡：（見 storyboards）（總管修正：阿嬤的白髮沒寫不上色）",
+        "setting": "Setting: an elderly woman's living room in the morning, suggested with only a few things: a small family altar table against the back wall with one little vermilion lamp glowing on it, a standing electric fan, a low coffee table with a vermilion gift box tied with a warm yellow ribbon on it, a plastic chair. On the left, a man with short black hair, wearing a cobalt blue coat and trousers left uncolored (just black brush lines), sits on the plastic chair leaning slightly forward, hands resting on his knees, a small notebook open on one knee. On the right, an elderly woman with short white hair left uncolored, in a deep green cardigan, sits on a low wooden sofa and holds her phone out toward him with one hand, the other hand raised mid-sentence."
+      },
+      "machine-apology-officer.day1": {
+        "person": "man",
+        "scene": "elderly woman's living room",
+        "look": "with short black hair, wearing a cobalt blue coat and trousers left uncolored (just black brush lines)",
+        "action": "sitting on a plastic chair leaning forward to listen, hands resting on his knees, a vermilion gift box tied with a warm yellow ribbon on a low table beside him"
+      },
+      "machine-apology-officer.day2": {
+        "person": "man",
+        "scene": "elderly woman's living room",
+        "look": "with short black hair, wearing a cobalt blue coat and trousers left uncolored (just black brush lines)",
+        "action": "sitting at an office desk and running one finger down a tall stack of papers, a telephone receiver pressed between his ear and shoulder"
+      },
+      "machine-apology-officer.day3": {
+        "person": "man",
+        "scene": "elderly woman's living room",
+        "look": "with short black hair, wearing a cobalt blue coat and trousers left uncolored (just black brush lines)",
+        "action": "standing by a window with a phone to his ear, a small notebook open in his other hand with one line ticked in vermilion"
+      },
+      "meaningful-work-designer": {
+        "note": "分鏡：（見 storyboards）（總管修正：white 不在色票，紙本來就留白）",
+        "setting": "Setting: a community college classroom on a weekday evening, suggested with only a few things: one long fluorescent tube in the ceiling with a few short black flicker strokes beside it, a simple lectern, a few rows of school chairs, a dark window. On the left, in the back row, a man with short hair, wearing a warm yellow coat and cobalt blue trousers sits with a sheet of paper resting on his knee and raises one hand, fingers pinched as if turning a dial. On the right, behind the lectern, an older retired engineer with short hair, wearing a deep green cardigan, looks down at an old radio with its back off in his hands and turns its round knob toward a woman sitting in the front row."
+      },
+      "meaningful-work-designer.day1": {
+        "person": "man",
+        "scene": "community college classroom",
+        "look": "with short hair, wearing a warm yellow coat and cobalt blue trousers",
+        "action": "sitting at a table beside an older man, spreading out a sheet of blank paper between them, a pencil in his hand"
+      },
+      "meaningful-work-designer.day2": {
+        "person": "man",
+        "scene": "community college classroom",
+        "look": "with short hair, wearing a warm yellow coat and cobalt blue trousers",
+        "action": "holding a vermilion pen and drawing circles around short blank lines on a sheet of paper, one circle after another"
+      },
+      "meaningful-work-designer.day3": {
+        "person": "man",
+        "scene": "community college classroom",
+        "look": "with short hair, wearing a warm yellow coat and cobalt blue trousers",
+        "action": "walking side by side with an older man through the doorway of a school building at dusk, a sheet of paper in his hand"
+      },
+      "neighbourhood-weaver": {
+        "note": "分鏡：（見 storyboards）（總管修正：white 不在色票，塑膠椅改不上色）",
+        "setting": "Setting: a park at Saturday noon, suggested with only a few things: a big banyan tree, a long folding table with a few plates of food and one steaming pot, plastic chairs left uncolored, a small slide in the background with a child running past. On the left, an older woman with her hair in a small bun, wearing a cobalt blue coat and deep green trousers pulls out a plastic chair left uncolored at the end of the table. Beside that chair, a university student in a vermilion hoodie sits looking down at his phone. On the right, an older man in a deep green shirt stands behind the student holding a bowl of soup with a few warm yellow wavy strokes of steam, unsure where to sit."
+      },
+      "neighbourhood-weaver.day1": {
+        "person": "woman",
+        "scene": "park under a banyan tree",
+        "look": "with her hair in a small bun, wearing a cobalt blue coat and deep green trousers",
+        "action": "setting a long folding table under a big tree in a park, placing the first dish on it"
+      },
+      "neighbourhood-weaver.day2": {
+        "person": "woman",
+        "scene": "park under a banyan tree",
+        "look": "with her hair in a small bun, wearing a cobalt blue coat and deep green trousers",
+        "action": "sitting between a young student with an open laptop and an older man, one hand on each of their shoulders, bringing them together"
+      },
+      "neighbourhood-weaver.day3": {
+        "person": "woman",
+        "scene": "park under a banyan tree",
+        "look": "with her hair in a small bun, wearing a cobalt blue coat and deep green trousers",
+        "action": "sitting at a small table under a lamp at night, writing in a small notebook of blank pages with a pencil"
+      },
+      "remote-skills-proxy": {
+        "note": "分鏡：（見 storyboards）",
+        "setting": "Setting: a small room in an apartment in the morning, suggested with only a few things: a folding table, a window with morning light, a few short black sizzle strokes drifting up from below the window. On the left, a man with short hair, wearing a deep green coat and cobalt blue trousers, a black VR headset over his eyes, stands at the folding table holding a vermilion remote controller with a tall antenna in both hands, giving it a small twist. On the right, drawn inside a soft round window floating in the air as if far away, a dim basement corner: one pipe with a single drop of water at a joint, one dim lamp as a small warm yellow crayon block, and a slim cobalt blue robot arm touching the joint with its fingers."
+      },
+      "remote-skills-proxy.day1": {
+        "person": "man",
+        "scene": "small apartment room",
+        "look": "with short hair, wearing a deep green coat and cobalt blue trousers",
+        "action": "standing at a folding table with a black VR headset over his eyes, holding a vermilion remote controller in both hands; in a soft round window floating in the air, a slim cobalt blue robot arm touches a pipe"
+      },
+      "remote-skills-proxy.day2": {
+        "person": "man",
+        "scene": "small apartment room",
+        "look": "with short hair, wearing a deep green coat and cobalt blue trousers",
+        "action": "standing with a black VR headset over his eyes, twisting a vermilion remote controller; in a soft round window floating in the air, a slim cobalt blue robot arm holds a welding torch with a few warm yellow sparks"
+      },
+      "remote-skills-proxy.day3": {
+        "person": "man",
+        "scene": "small apartment room",
+        "look": "with short hair, wearing a deep green coat and cobalt blue trousers",
+        "action": "walking in the evening, holding a black VR headset by its strap in one hand and a small child's hand in the other"
+      },
+      "robot-fleet-mechanic": {
+        "note": "分鏡：封面：女性、馬尾、暖黃吊帶工作褲配深綠長袖、後口袋插一支扳手；頁面用「她」。報紙只用幾道淡淡的黑線帶過，不要出現字。（總管修正：day 的 look 多了後口袋的扳手，跟 setting 不是一字不差（setting 的扳手在手上）；day 的 scene 寫便利商店、住家，改指回場景圖）",
+        "setting": "Setting: a small robot repair shop at night, suggested with only a few things: a rolling shutter pulled halfway down along the top edge, one bare hanging lamp with a small warm yellow crayon glow, a low wooden stool, two small round robot vacuums waiting by the wall. On the left, a woman with a ponytail, wearing warm yellow work overalls over a deep green long-sleeved shirt, sits on the low stool and holds a small black robot wheel up toward the lamp, looking closely at its axle, a wrench in her other hand. In front of her a boxy delivery robot lies on its back with its other wheels in the air. On the right, a delivery depot manager in a cobalt blue jacket squats and waits, elbows on his knees. A thin loose black line is wound round the wheel's axle like fishing line."
+      },
+      "robot-fleet-mechanic.day1": {
+        "person": "woman",
+        "scene": "robot repair shop",
+        "look": "with a ponytail, wearing warm yellow work overalls over a deep green long-sleeved shirt",
+        "action": "crouching between two tall shelves stocked with simple bottle shapes, fitting a new black wheel onto a small boxy restocking robot"
+      },
+      "robot-fleet-mechanic.day2": {
+        "person": "woman",
+        "scene": "robot repair shop",
+        "look": "with a ponytail, wearing warm yellow work overalls over a deep green long-sleeved shirt",
+        "action": "kneeling beside a washing machine and reaching up with both hands to free a jointed robot arm that is bent awkwardly over the lid"
+      },
+      "robot-fleet-mechanic.day3": {
+        "person": "woman",
+        "scene": "robot repair shop",
+        "look": "with a ponytail, wearing warm yellow work overalls over a deep green long-sleeved shirt",
+        "action": "sitting at a workbench beside an opened-up boxy delivery robot, laying small black parts out one by one in a neat row on a large sheet of newspaper suggested by a few faint black horizontal strokes"
+      },
+      "urban-sensor-gardener": {
+        "note": "分鏡：（見 storyboards）",
+        "setting": "Setting: a city pavement at one in the afternoon, suggested with only a few things: a street tree with a thick root pushing up out of the ground, a few paving slabs lifted and stacked to one side, a black cable curving in a shallow trench, a small sensor box on a pole with one small light, the rolling shutter of a breakfast shop, a few short black strokes for cicada sounds in the tree. On the left, an older man in a sun hat, wearing a cobalt blue coat and deep green trousers kneels on the pavement and digs a new channel beside the root with a small trowel, easing the black cable round it. On the right, the breakfast shop owner, a woman in a vermilion apron, stands in her doorway holding a broom, watching him."
+      },
+      "urban-sensor-gardener.day1": {
+        "person": "man",
+        "scene": "city pavement",
+        "look": "in a sun hat, wearing a cobalt blue coat and deep green trousers",
+        "action": "carrying an aluminium ladder on one shoulder along a street, reaching up with his free hand to open a small sensor box on a pole"
+      },
+      "urban-sensor-gardener.day2": {
+        "person": "man",
+        "scene": "city pavement",
+        "look": "in a sun hat, wearing a cobalt blue coat and deep green trousers",
+        "action": "kneeling on a pavement, laying a black cable into a shallow trench beside a thick tree root, a few paving slabs stacked beside him"
+      },
+      "urban-sensor-gardener.day3": {
+        "person": "man",
+        "scene": "city pavement",
+        "look": "in a sun hat, wearing a cobalt blue coat and deep green trousers",
+        "action": "standing under a street tree, cutting a branch with long-handled pruning shears, a small pile of cut leafy branches at his feet"
+      },
+      "work-redesigner": {
+        "note": "分鏡：（見 storyboards）",
+        "setting": "Setting: a customer support office in the afternoon, suggested with only a few things: a wide whiteboard covered with rows of small blank warm yellow cards held by round black magnets, two desks with desk phones and headsets, a window on the right. On the left, a woman with a bob haircut, wearing a cobalt blue coat and deep green trousers stands at the whiteboard holding a small stack of blank warm yellow cards in her left hand and, with her right hand, presses one blank card into the very middle of the board with a round black magnet. On the right, a senior support agent, a middle-aged man in a vermilion sweater, sits at the desk by the window with his headset pulled down around his neck, pointing at the card in the middle. A few short black wavy strokes rise from a ringing phone on the desk."
+      },
+      "work-redesigner.day1": {
+        "person": "woman",
+        "scene": "customer support office",
+        "look": "with a bob haircut, wearing a cobalt blue coat and deep green trousers",
+        "action": "standing at a whiteboard with a few office workers around her, writing on a small blank card and sticking it onto a board already covered with rows of blank warm yellow cards"
+      },
+      "work-redesigner.day2": {
+        "person": "woman",
+        "scene": "customer support office",
+        "look": "with a bob haircut, wearing a cobalt blue coat and deep green trousers",
+        "action": "leaning over a long table and sorting blank warm yellow cards into three neat columns, a separate small stack of cards pushed to one side next to a closed laptop"
+      },
+      "work-redesigner.day3": {
+        "person": "woman",
+        "scene": "customer support office",
+        "look": "with a bob haircut, wearing a cobalt blue coat and deep green trousers",
+        "action": "standing at a desk and running a pen down a clipboard of blank lines, ticking them one by one"
       }
     }
   }
