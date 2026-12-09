@@ -1,7 +1,7 @@
 import { useCallback, useEffect, useRef, useState } from 'react'
 import { EMERGING, JOBS, OCCUPATIONS, localePath, occName, type LocaleCode } from '../content'
 
-// 演化圖譜：每個舊職業頁與未來職業頁都有一張。欄位由左到右是時間方向，線是「可能長成」。
+// 演化圖譜：每個舊職業頁與未來職業頁都有一張。欄位由左到右是時間方向（600px 以下由上往下），線是「可能長成」。
 // 虛線＝間接關係（同主題的未來職業、同源的其他新職業），頁面上會寫明，不暗示沒有資料支持的直接連結。
 // 舊職業沒有收錄去向時只畫它自己，寫「還沒有資料」，不借同大類親戚的未來（藥師不會接到 AI 工程師）。
 // 曲線要量 DOM 位置，只在瀏覽器畫；預渲染的 HTML 先有完整的欄位與連結，內容一樣讀得到。
@@ -22,7 +22,13 @@ function Graph({ cols, edges, note }: { cols: GCol[]; edges: GEdge[]; note?: str
     setPaths(edges.flatMap(e => {
       const a = at(e.from), b = at(e.to)
       if (!a || !b) return []
-      const x1 = a.right - r0.left + 4, y1 = a.top + a.height / 2 - r0.top, x2 = b.left - r0.left - 4, y2 = b.top + b.height / 2 - r0.top, m = (x1 + x2) / 2
+      const y1 = a.top + a.height / 2 - r0.top, y2 = b.top + b.height / 2 - r0.top
+      // 窄螢幕欄位改成由上往下疊（CSS），兩端不再左右排開：線改從左緣繞出去再接回下一個框，不穿過框
+      if (b.left < a.right - 1) {
+        const x1 = a.left - r0.left - 2, x2 = b.left - r0.left - 2, k = Math.min(16, 4 + Math.abs(y2 - y1) / 12)
+        return [{ key: `${e.from}>${e.to}`, dashed: e.dashed, d: `M${x1},${y1} C${x1 - k},${y1} ${x2 - k},${y2} ${x2},${y2}` }]
+      }
+      const x1 = a.right - r0.left + 4, x2 = b.left - r0.left - 4, m = (x1 + x2) / 2
       return [{ key: `${e.from}>${e.to}`, dashed: e.dashed, d: `M${x1},${y1} C${m},${y1} ${m},${y2} ${x2},${y2}` }]
     }))
   }, [edges])
