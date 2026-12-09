@@ -17,7 +17,7 @@
   "domain": "anthropic.com",
   "status": "open",
   "firstSeen": "2026-11-23",
-  "lastChecked": "2026-12-03",
+  "lastChecked": "2026-12-10",
   "region": "asia",
   "logo": "/logos/anthropic.com.png",
   "checkFailures": 0
@@ -64,7 +64,7 @@
   "domain": "anthropic.com",
   "status": "open",
   "firstSeen": "2026-11-23",
-  "lastChecked": "2026-12-03",
+  "lastChecked": "2026-12-10",
   "region": "us",
   "logo": "/logos/anthropic.com.png",
   "checkFailures": 0
@@ -87,7 +87,7 @@
   "domain": "anthropic.com",
   "status": "open",
   "firstSeen": "2026-11-23",
-  "lastChecked": "2026-12-03",
+  "lastChecked": "2026-12-10",
   "region": "us",
   "logo": "/logos/anthropic.com.png",
   "checkFailures": 0
@@ -110,7 +110,7 @@
   "domain": "anthropic.com",
   "status": "open",
   "firstSeen": "2026-11-23",
-  "lastChecked": "2026-12-03",
+  "lastChecked": "2026-12-10",
   "region": "us",
   "logo": "/logos/anthropic.com.png",
   "checkFailures": 0
@@ -157,7 +157,7 @@
   "domain": "openai.com",
   "status": "open",
   "firstSeen": "2026-11-23",
-  "lastChecked": "2026-12-03",
+  "lastChecked": "2026-12-10",
   "region": "us",
   "logo": "/logos/openai.com.svg",
   "checkFailures": 0
@@ -180,7 +180,7 @@
   "domain": "openai.com",
   "status": "open",
   "firstSeen": "2026-11-23",
-  "lastChecked": "2026-12-03",
+  "lastChecked": "2026-12-10",
   "region": "us",
   "logo": "/logos/openai.com.svg",
   "checkFailures": 0
@@ -203,7 +203,7 @@
   "domain": "openai.com",
   "status": "open",
   "firstSeen": "2026-11-23",
-  "lastChecked": "2026-12-03",
+  "lastChecked": "2026-12-10",
   "region": "asia",
   "logo": "/logos/openai.com.svg",
   "checkFailures": 0
@@ -226,7 +226,7 @@
   "domain": "openai.com",
   "status": "open",
   "firstSeen": "2026-11-23",
-  "lastChecked": "2026-12-03",
+  "lastChecked": "2026-12-10",
   "region": "us",
   "logo": "/logos/openai.com.svg",
   "checkFailures": 0
@@ -249,7 +249,7 @@
   "domain": "cohere.com",
   "status": "open",
   "firstSeen": "2026-11-23",
-  "lastChecked": "2026-12-03",
+  "lastChecked": "2026-12-10",
   "region": "us",
   "logo": "/logos/cohere.com.png",
   "checkFailures": 0
@@ -272,7 +272,7 @@
   "domain": "cohere.com",
   "status": "open",
   "firstSeen": "2026-11-23",
-  "lastChecked": "2026-12-03",
+  "lastChecked": "2026-12-10",
   "region": "asia",
   "logo": "/logos/cohere.com.png",
   "checkFailures": 0
@@ -370,7 +370,7 @@
   "domain": "scale.com",
   "status": "open",
   "firstSeen": "2026-11-23",
-  "lastChecked": "2026-12-03",
+  "lastChecked": "2026-12-10",
   "region": "us",
   "logo": "/logos/scale.com.svg",
   "checkFailures": 0
@@ -417,7 +417,7 @@
   "domain": "perplexity.ai",
   "status": "open",
   "firstSeen": "2026-11-23",
-  "lastChecked": "2026-12-03",
+  "lastChecked": "2026-12-10",
   "region": "us",
   "logo": "/logos/perplexity.ai.png",
   "checkFailures": 0
@@ -440,7 +440,7 @@
   "domain": "figure.ai",
   "status": "open",
   "firstSeen": "2026-11-23",
-  "lastChecked": "2026-12-03",
+  "lastChecked": "2026-12-10",
   "region": "us",
   "logo": "/logos/figure.ai.png",
   "checkFailures": 0
@@ -463,7 +463,7 @@
   "domain": "1x.tech",
   "status": "open",
   "firstSeen": "2026-11-23",
-  "lastChecked": "2026-12-03",
+  "lastChecked": "2026-12-10",
   "region": "us",
   "logo": null,
   "checkFailures": 0
@@ -486,7 +486,7 @@
   "domain": "physicalintelligence.company",
   "status": "open",
   "firstSeen": "2026-11-23",
-  "lastChecked": "2026-12-03",
+  "lastChecked": "2026-12-10",
   "region": "us",
   "logo": null,
   "checkFailures": 0
@@ -509,7 +509,7 @@
   "domain": "heygen.com",
   "status": "open",
   "firstSeen": "2026-11-23",
-  "lastChecked": "2026-12-03",
+  "lastChecked": "2026-12-10",
   "region": "us",
   "logo": "/logos/heygen.com.ico",
   "checkFailures": 0
@@ -532,7 +532,7 @@
   "domain": "udio.com",
   "status": "open",
   "firstSeen": "2026-11-23",
-  "lastChecked": "2026-12-03",
+  "lastChecked": "2026-12-10",
   "region": "us",
   "logo": null,
   "checkFailures": 0
@@ -555,7 +555,7 @@
   "domain": "suno.com",
   "status": "open",
   "firstSeen": "2026-11-23",
-  "lastChecked": "2026-12-03",
+  "lastChecked": "2026-12-10",
   "region": "us",
   "logo": "/logos/suno.com.png",
   "checkFailures": 0
@@ -578,7 +578,7 @@
   "domain": "elevenlabs.io",
   "status": "open",
   "firstSeen": "2026-11-23",
-  "lastChecked": "2026-12-03",
+  "lastChecked": "2026-12-10",
   "region": "uk",
   "logo": "/logos/elevenlabs.io.svg",
   "checkFailures": 0
@@ -601,7 +601,7 @@
   "domain": "cartesia.ai",
   "status": "open",
   "firstSeen": "2026-11-23",
-  "lastChecked": "2026-12-03",
+  "lastChecked": "2026-12-10",
   "region": "us",
   "logo": "/logos/cartesia.ai.svg",
   "checkFailures": 0
@@ -624,7 +624,7 @@
   "domain": "harvey.ai",
   "status": "open",
   "firstSeen": "2026-11-23",
-  "lastChecked": "2026-12-03",
+  "lastChecked": "2026-12-10",
   "region": "asia",
   "logo": "/logos/harvey.ai.png",
   "checkFailures": 0
@@ -647,7 +647,7 @@
   "domain": "aisi.gov.uk",
   "status": "open",
   "firstSeen": "2026-11-23",
-  "lastChecked": "2026-12-03",
+  "lastChecked": "2026-12-10",
   "region": "uk",
   "logo": "/logos/aisi.gov.uk.png",
   "checkFailures": 0
@@ -670,7 +670,7 @@
   "domain": "aisi.gov.uk",
   "status": "open",
   "firstSeen": "2026-11-23",
-  "lastChecked": "2026-12-03",
+  "lastChecked": "2026-12-10",
   "region": "uk",
   "logo": "/logos/aisi.gov.uk.png",
   "checkFailures": 0
@@ -718,7 +718,7 @@
   "domain": "appier.com",
   "status": "open",
   "firstSeen": "2026-11-23",
-  "lastChecked": "2026-12-03",
+  "lastChecked": "2026-12-10",
   "region": "tw",
   "logo": "/logos/appier.com.ico",
   "checkFailures": 0
@@ -741,7 +741,7 @@
   "domain": "appier.com",
   "status": "open",
   "firstSeen": "2026-11-23",
-  "lastChecked": "2026-12-03",
+  "lastChecked": "2026-12-10",
   "region": "tw",
   "logo": "/logos/appier.com.ico",
   "checkFailures": 0
@@ -764,7 +764,7 @@
   "domain": "dcard.tw",
   "status": "open",
   "firstSeen": "2026-11-23",
-  "lastChecked": "2026-12-03",
+  "lastChecked": "2026-12-10",
   "region": "tw",
   "logo": "/logos/dcard.tw.ico",
   "checkFailures": 0
@@ -787,7 +787,7 @@
   "domain": "gogolook.com",
   "status": "open",
   "firstSeen": "2026-11-23",
-  "lastChecked": "2026-12-03",
+  "lastChecked": "2026-12-10",
   "region": "tw",
   "logo": "/logos/gogolook.com.png",
   "checkFailures": 0
@@ -810,7 +810,7 @@
   "domain": "kkcompany.com",
   "status": "open",
   "firstSeen": "2026-11-23",
-  "lastChecked": "2026-12-03",
+  "lastChecked": "2026-12-10",
   "region": "tw",
   "logo": "/logos/kkcompany.com.jpg",
   "checkFailures": 0
@@ -833,7 +833,7 @@
   "domain": "nvidia.com",
   "status": "open",
   "firstSeen": "2026-11-23",
-  "lastChecked": "2026-12-03",
+  "lastChecked": "2026-12-10",
   "region": "tw",
   "logo": "/logos/nvidia.com.ico",
   "checkFailures": 0
@@ -856,7 +856,7 @@
   "domain": "nvidia.com",
   "status": "open",
   "firstSeen": "2026-11-23",
-  "lastChecked": "2026-12-03",
+  "lastChecked": "2026-12-10",
   "region": "tw",
   "logo": "/logos/nvidia.com.ico",
   "checkFailures": 0
@@ -879,7 +879,7 @@
   "domain": "micron.com",
   "status": "open",
   "firstSeen": "2026-11-23",
-  "lastChecked": "2026-12-03",
+  "lastChecked": "2026-12-10",
   "region": "tw",
   "logo": "/logos/micron.com.png",
   "checkFailures": 0
@@ -902,7 +902,7 @@
   "domain": "krafton.com",
   "status": "open",
   "firstSeen": "2026-11-23",
-  "lastChecked": "2026-12-03",
+  "lastChecked": "2026-12-10",
   "region": "asia",
   "logo": null,
   "checkFailures": 0
@@ -925,7 +925,7 @@
   "domain": "nytimes.com",
   "status": "open",
   "firstSeen": "2026-11-23",
-  "lastChecked": "2026-12-03",
+  "lastChecked": "2026-12-10",
   "region": "us",
   "logo": "/logos/nytimes.com.ico",
   "checkFailures": 0
@@ -948,7 +948,7 @@
   "domain": "nytimes.com",
   "status": "open",
   "firstSeen": "2026-11-23",
-  "lastChecked": "2026-12-03",
+  "lastChecked": "2026-12-10",
   "region": "us",
   "logo": "/logos/nytimes.com.ico",
   "checkFailures": 0
@@ -971,7 +971,7 @@
   "domain": "axios.com",
   "status": "open",
   "firstSeen": "2026-11-23",
-  "lastChecked": "2026-12-03",
+  "lastChecked": "2026-12-10",
   "region": "us",
   "logo": "/logos/axios.com.png",
   "checkFailures": 0
@@ -994,7 +994,7 @@
   "domain": "nubank.com.br",
   "status": "open",
   "firstSeen": "2026-11-23",
-  "lastChecked": "2026-12-03",
+  "lastChecked": "2026-12-10",
   "region": "us",
   "logo": "/logos/nubank.com.br.jpg",
   "checkFailures": 0
@@ -1017,7 +1017,7 @@
   "domain": "ambiencehealthcare.com",
   "status": "open",
   "firstSeen": "2026-11-23",
-  "lastChecked": "2026-12-03",
+  "lastChecked": "2026-12-10",
   "region": "us",
   "logo": "/logos/ambiencehealthcare.com.png",
   "checkFailures": 0
@@ -1054,7 +1054,7 @@
   "related_emerging": "robot-training-data-collector",
   "status": "open",
   "firstSeen": "2026-11-26",
-  "lastChecked": "2026-12-03",
+  "lastChecked": "2026-12-10",
   "id": "humanoid-ai-data-collector-london",
   "company": "Humanoid",
   "company_zh": "Humanoid",
@@ -1077,7 +1077,7 @@
   "related_emerging": null,
   "status": "open",
   "firstSeen": "2026-11-26",
-  "lastChecked": "2026-12-03",
+  "lastChecked": "2026-12-10",
   "id": "wayve-vehicle-safety-operator-tokyo",
   "company": "Wayve",
   "company_zh": "Wayve",
@@ -1100,7 +1100,7 @@
   "related_emerging": null,
   "status": "open",
   "firstSeen": "2026-11-26",
-  "lastChecked": "2026-12-03",
+  "lastChecked": "2026-12-10",
   "id": "stability-creative-technologist-audio",
   "company": "Stability AI",
   "company_zh": "Stability AI",
@@ -1123,7 +1123,7 @@
   "related_emerging": null,
   "status": "open",
   "firstSeen": "2026-11-26",
-  "lastChecked": "2026-12-03",
+  "lastChecked": "2026-12-10",
   "id": "apptronik-senior-pm-human-robot-interaction",
   "company": "Apptronik",
   "company_zh": "Apptronik",
@@ -1146,7 +1146,7 @@
   "related_emerging": "ai-governance-specialist",
   "status": "open",
   "firstSeen": "2026-11-26",
-  "lastChecked": "2026-12-03",
+  "lastChecked": "2026-12-10",
   "id": "decagon-senior-counsel-ai-governance",
   "company": "Decagon",
   "company_zh": "Decagon",
@@ -1180,9 +1180,10 @@
   "domain": "aift.io",
   "status": "open",
   "firstSeen": "2026-12-03",
-  "lastChecked": "2026-12-03",
+  "lastChecked": "2026-12-10",
   "region": "tw",
-  "logo": "/logos/aift.io.png"
+  "logo": "/logos/aift.io.png",
+  "checkFailures": 0
  },
  {
   "id": "surge-human-data-architect",
@@ -1202,9 +1203,10 @@
   "domain": "surgehq.ai",
   "status": "open",
   "firstSeen": "2026-12-03",
-  "lastChecked": "2026-12-03",
+  "lastChecked": "2026-12-10",
   "region": "us",
-  "logo": "/logos/surgehq.ai.png"
+  "logo": "/logos/surgehq.ai.png",
+  "checkFailures": 0
  },
  {
   "id": "bfl-creative-technologist",
@@ -1224,9 +1226,10 @@
   "domain": "bfl.ai",
   "status": "open",
   "firstSeen": "2026-12-03",
-  "lastChecked": "2026-12-03",
+  "lastChecked": "2026-12-10",
   "region": "eu",
-  "logo": "/logos/bfl.ai.svg"
+  "logo": "/logos/bfl.ai.svg",
+  "checkFailures": 0
  },
  {
   "id": "handshake-ai-red-teamer-cbrne",
@@ -1246,8 +1249,93 @@
   "domain": "joinhandshake.com",
   "status": "open",
   "firstSeen": "2026-12-03",
-  "lastChecked": "2026-12-03",
+  "lastChecked": "2026-12-10",
   "region": "us",
-  "logo": "/logos/joinhandshake.com.svg"
+  "logo": "/logos/joinhandshake.com.svg",
+  "checkFailures": 0
+ },
+ {
+  "id": "airoa-ai-robot-teleoperator-leader-tokyo",
+  "company": "AI Robot Association (AIRoA)",
+  "company_zh": "AI 機器人協會（AIRoA）",
+  "title": "STR-004 Manager or Leader, AI Robot Tele-Operator l AIロボットテレオペレーター, マネージャー/リーダー",
+  "title_zh": "AI 機器人遠端操作員組長",
+  "location": "Heiwajima, Japan",
+  "category": "physical",
+  "url": "https://jobs.workable.com/jobs/73e35153-182b-476d-8d7d-41b04a03eb36",
+  "salary": "Negotiable, based on experience and skills.",
+  "why_zh": "日本 NEDO 總額 205 億日圓的機器人基礎模型計畫，請人用專用控制器、VR 或觸覺裝置遙控機器手臂，在模擬家裡、商店、工廠的場地反覆拿取、搬運、組裝，留下教機器人怎麼動的示範資料。組長先受訓當操作員，再排班帶工讀團隊。",
+  "why_en": "Part of a 20.5 billion yen NEDO project to build robot foundation models. Operators steer robot arms with special controllers, VR or haptic devices through tasks in mock homes, shops and factories, producing the demonstrations robots learn to move from. The leader trains as an operator first, then runs the part-time crew.",
+  "quote": "Why not breathe life into AI with your own hands?",
+  "related_emerging": "robot-training-data-collector",
+  "domain": "airoa.org",
+  "region": "asia",
+  "status": "open",
+  "firstSeen": "2026-12-10",
+  "lastChecked": "2026-12-10",
+  "logo": "/logos/airoa.org.ico"
+ },
+ {
+  "id": "rws-legal-annotator-chinese-traditional",
+  "company": "RWS",
+  "company_zh": "RWS",
+  "title": "Legal Annotators - Chinese (Traditional)",
+  "title_zh": "法律資料標註員（繁體中文）",
+  "location": "Taipei / Taichung / Kaohsiung / New Taipei City / Taoyuan / Tainan (Work from home)",
+  "category": "human-loop",
+  "url": "https://jobs.lever.co/rws/4b815ca7-80d3-4c27-87af-53e29ad8a164",
+  "salary": "20.25 USD/hour",
+  "why_zh": "翻譯公司 RWS 的 AI 訓練部門找懂合約的法律人在家兼差，讀國際商業合約，替合約管理用的 AI 收集、標註、評估中文資料，看模型有沒有讀對條款與義務。一週 25 小時以上，時間自己排。",
+  "why_en": "The AI training arm of language company RWS wants legal professionals to work from home reading international business contracts, collecting, annotating and evaluating Traditional Chinese data so contract-management AI reads clauses and obligations correctly. 25+ flexible hours a week.",
+  "quote": "Help Shape the Future of Legal AI",
+  "related_emerging": "domain-expert-ai-trainer",
+  "domain": "rws.com",
+  "region": "tw",
+  "status": "open",
+  "firstSeen": "2026-12-10",
+  "lastChecked": "2026-12-10",
+  "logo": null
+ },
+ {
+  "id": "abridge-member-clinical-staff-life-sciences",
+  "company": "Abridge",
+  "company_zh": "Abridge",
+  "title": "Member of Clinical Staff, Life Sciences",
+  "title_zh": "臨床科學家（生命科學）",
+  "location": "San Francisco or New York City (hybrid)",
+  "category": "human-loop",
+  "url": "https://jobs.ashbyhq.com/Abridge/89db9a1b-a590-4f17-be65-ac21507945c0",
+  "salary": null,
+  "why_zh": "Abridge 的 AI 在診間聽醫病對話、整理成病歷。這個職位找有三年以上臨床經驗的醫師，判斷這些資料能支撐哪些藥物研究、哪些結論撐不住，再和機器學習團隊一起設計評估模型的標準。",
+  "why_en": "Abridge's AI listens to patient visits and drafts the clinical notes. This role wants a physician with 3+ years of practice to decide which research claims that data can support and which it cannot, and to build the evaluations the models are judged by.",
+  "quote": "where the data cannot support a claim",
+  "related_emerging": "domain-expert-ai-trainer",
+  "domain": "abridge.com",
+  "region": "us",
+  "status": "open",
+  "firstSeen": "2026-12-10",
+  "lastChecked": "2026-12-10",
+  "logo": "/logos/abridge.com.svg"
+ },
+ {
+  "id": "elicit-model-behavior-engineer-reasoning",
+  "company": "Elicit",
+  "company_zh": "Elicit",
+  "title": "Model Behavior Engineer, Reasoning and Decision Making",
+  "title_zh": "模型行為工程師（推理與決策）",
+  "location": "Oakland, CA (or remote within US timezones)",
+  "category": "build",
+  "url": "https://jobs.ashbyhq.com/elicit/55f74344-9dc8-437d-97d0-99c8f14661e7",
+  "salary": "Career (L3): $185-220K + equity / Senior (L4): $220-260K + equity / Expert/Staff (L5): $250-320K + significant equity",
+  "why_zh": "研究團隊開始用 AI 幫忙決定要不要投入上億美元的臨床試驗，但模型常漏掉關鍵考量，或一看到新證據就太快改口。這個工程師要和使用者、領域專家一起看真實案例，定義什麼叫好的推理，做出評估，再改進代理的行為。",
+  "why_en": "Research teams now ask AI to help with decisions like whether to commit to a $100 million trial, yet models miss key considerations or reverse too readily on new evidence. This engineer works through real cases with users and domain experts, defines what good reasoning looks like, builds evaluations and improves the agents.",
+  "quote": "so that increasingly capable AI also makes us more wise",
+  "related_emerging": "model-behavior-designer",
+  "domain": "elicit.com",
+  "region": "us",
+  "status": "open",
+  "firstSeen": "2026-12-10",
+  "lastChecked": "2026-12-10",
+  "logo": "/logos/elicit.com.png"
  }
 ]
