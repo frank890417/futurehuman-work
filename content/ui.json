@@ -132,7 +132,7 @@
         "timeline": "這份工作怎麼長出來",
         "stages": { "now": "今天", "emerging": "開始有人做", "established": "變成一份工作", "after": "再往後" },
         "signals": "今天已經在出現的相關職業",
-        "roots": "從舊職業帶走什麼",
+        "roots": "能從舊職業中汲取的技能",
         "start": "想往這裡走，現在可以先練的"
       },
       "report": {
@@ -347,7 +347,7 @@
         "timeline": "How this job could take shape",
         "stages": { "now": "Today", "emerging": "First people doing it", "established": "A job of its own", "after": "Later on" },
         "signals": "Related roles already emerging",
-        "roots": "What it takes from older jobs",
+        "roots": "Skills it draws from older jobs",
         "start": "Where to start if you want this path"
       },
       "report": {
