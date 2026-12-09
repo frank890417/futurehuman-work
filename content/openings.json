@@ -1337,5 +1337,28 @@
   "firstSeen": "2026-12-10",
   "lastChecked": "2026-12-10",
   "logo": "/logos/elicit.com.png"
+ },
+ {
+  "id": "circuscompany-ai-orchestrator-remote",
+  "company": "circuscompany",
+  "company_zh": "circuscompany",
+  "title": "AI Orchestrator (AI Product Builder)",
+  "title_zh": "AI 統籌師（AI 產品打造者）",
+  "location": "Remote (HQ: Seoul, South Korea)",
+  "category": "build",
+  "url": "https://www.circuscompany.com/en/careers/ai-orchestrator/",
+  "posted": "2026-11-25",
+  "salary": null,
+  "why_zh": "一個人帶一組 AI 代理，把兒童教育 App 和親子思考遊戲從企劃、設計、開發一路做到上架、行銷與營運。應徵第一關是 90 天內替他們的 App 拉進 3,000 名使用者，達標付 10 萬韓元並進面試，接著是一年的接案合作，徵才頁寫明這段期間的任務可能無酬。",
+  "why_en": "One person leads a team of AI agents to take children's education apps and family thinking games from planning and design through development, launch, marketing and operations. The first hiring task is to bring 3,000 users to their apps within 90 days, paid KRW 100,000 if the target is met, followed by a one-year freelance period in which, the posting notes, tasks may be unpaid.",
+  "quote": "It means leading a team of AI agents across all four disciplines, checking their work, and taking responsibility for what they deliver.",
+  "related_emerging": "genai-system-application-specialist",
+  "domain": "circuscompany.com",
+  "status": "open",
+  "firstSeen": "2026-12-09",
+  "lastChecked": "2026-12-09",
+  "region": "global",
+  "logo": "/logos/circuscompany.com.png",
+  "checkFailures": 0
  }
 ]
