@@ -1156,8 +1156,8 @@
   "status": "growing",
   "what_zh": "在行銷團隊裡寫程式、做 AI 代理，讓找客戶、寫開發信、測廣告和更新網站這些事自己跑起來，行銷人員不必等工程師。2026 年 11 月，一家 AI 公司開出這個職缺，美國遠端，底薪 16 萬到 28 萬美元。據《華爾街日報》引用的資料，到 2026 年 8 月的一年裡有 173 人換成這個職稱，前一年是 98 人。",
   "what_en": "Writes code and builds AI agents inside a marketing team so that finding prospects, drafting outreach, testing ads and updating the website run on their own, without marketers waiting for engineers. In November 2026 one AI company posted the role, remote in the US, with a base salary of $160,000 to $280,000. Data cited by The Wall Street Journal counted 173 people moving into the title in the year to August 2026, up from 98 the year before.",
-  "from_zh": "已知的職缺要的是軟體、網頁或成長工程的經驗。這個職稱是一家行銷軟體公司在 2026 年 4 月推出的，也有人認為只是行銷技術人員換了名字。有創業者說頂尖的人年薪可到百萬美元，目前沒有公司或數字佐證。",
-  "from_en": "Known postings ask for experience in software, web or growth engineering. A marketing software company introduced the title in April 2026, and critics say it renames existing marketing technology work. One entrepreneur says the best will earn a million dollars a year, but no company or figures back that up yet.",
+  "from_zh": "來的人有兩種。一種是工程師，已知的職缺要的是軟體、網頁或成長工程的經驗。另一種是學會自己做工具的行銷人，介紹這個職位的文章說，不少人原本就在行銷部門管系統和自動化流程。這個職稱是一家行銷軟體公司在 2026 年 4 月推出的，也有人認為只是行銷技術人員換了名字。有創業者說頂尖的人年薪可到百萬美元，目前沒有公司或數字佐證。",
+  "from_en": "People arrive from two directions. Some are engineers, and known postings ask for experience in software, web or growth engineering. Others are marketers who learned to build their own tools, and guides to the role say many come from marketing operations. A marketing software company introduced the title in April 2026, and critics say it renames existing marketing technology work. One entrepreneur says the best will earn a million dollars a year, but no company or figures back that up yet.",
   "evidence": [
    {
     "title": "Marketing Engineer (AI Agents) at Cresta",
@@ -1192,7 +1192,8 @@
   ],
   "fromOccupations": [
    "software-developer",
-   "web-developer"
+   "web-developer",
+   "marketing-specialist"
   ]
  }
 ]
