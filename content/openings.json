@@ -17,7 +17,7 @@
   "domain": "anthropic.com",
   "status": "open",
   "firstSeen": "2026-11-23",
-  "lastChecked": "2026-12-10",
+  "lastChecked": "2026-12-17",
   "region": "asia",
   "logo": "/logos/anthropic.com.png",
   "checkFailures": 0
@@ -64,7 +64,7 @@
   "domain": "anthropic.com",
   "status": "open",
   "firstSeen": "2026-11-23",
-  "lastChecked": "2026-12-10",
+  "lastChecked": "2026-12-17",
   "region": "us",
   "logo": "/logos/anthropic.com.png",
   "checkFailures": 0
@@ -87,7 +87,7 @@
   "domain": "anthropic.com",
   "status": "open",
   "firstSeen": "2026-11-23",
-  "lastChecked": "2026-12-10",
+  "lastChecked": "2026-12-17",
   "region": "us",
   "logo": "/logos/anthropic.com.png",
   "checkFailures": 0
@@ -110,7 +110,7 @@
   "domain": "anthropic.com",
   "status": "open",
   "firstSeen": "2026-11-23",
-  "lastChecked": "2026-12-10",
+  "lastChecked": "2026-12-17",
   "region": "us",
   "logo": "/logos/anthropic.com.png",
   "checkFailures": 0
@@ -157,7 +157,7 @@
   "domain": "openai.com",
   "status": "open",
   "firstSeen": "2026-11-23",
-  "lastChecked": "2026-12-10",
+  "lastChecked": "2026-12-17",
   "region": "us",
   "logo": "/logos/openai.com.svg",
   "checkFailures": 0
@@ -180,7 +180,7 @@
   "domain": "openai.com",
   "status": "open",
   "firstSeen": "2026-11-23",
-  "lastChecked": "2026-12-10",
+  "lastChecked": "2026-12-17",
   "region": "us",
   "logo": "/logos/openai.com.svg",
   "checkFailures": 0
@@ -203,7 +203,7 @@
   "domain": "openai.com",
   "status": "open",
   "firstSeen": "2026-11-23",
-  "lastChecked": "2026-12-10",
+  "lastChecked": "2026-12-17",
   "region": "asia",
   "logo": "/logos/openai.com.svg",
   "checkFailures": 0
@@ -226,7 +226,7 @@
   "domain": "openai.com",
   "status": "open",
   "firstSeen": "2026-11-23",
-  "lastChecked": "2026-12-10",
+  "lastChecked": "2026-12-17",
   "region": "us",
   "logo": "/logos/openai.com.svg",
   "checkFailures": 0
@@ -249,7 +249,7 @@
   "domain": "cohere.com",
   "status": "open",
   "firstSeen": "2026-11-23",
-  "lastChecked": "2026-12-10",
+  "lastChecked": "2026-12-17",
   "region": "us",
   "logo": "/logos/cohere.com.png",
   "checkFailures": 0
@@ -272,7 +272,7 @@
   "domain": "cohere.com",
   "status": "open",
   "firstSeen": "2026-11-23",
-  "lastChecked": "2026-12-10",
+  "lastChecked": "2026-12-17",
   "region": "asia",
   "logo": "/logos/cohere.com.png",
   "checkFailures": 0
@@ -370,7 +370,7 @@
   "domain": "scale.com",
   "status": "open",
   "firstSeen": "2026-11-23",
-  "lastChecked": "2026-12-10",
+  "lastChecked": "2026-12-17",
   "region": "us",
   "logo": "/logos/scale.com.svg",
   "checkFailures": 0
@@ -417,7 +417,7 @@
   "domain": "perplexity.ai",
   "status": "open",
   "firstSeen": "2026-11-23",
-  "lastChecked": "2026-12-10",
+  "lastChecked": "2026-12-17",
   "region": "us",
   "logo": "/logos/perplexity.ai.png",
   "checkFailures": 0
@@ -440,7 +440,7 @@
   "domain": "figure.ai",
   "status": "open",
   "firstSeen": "2026-11-23",
-  "lastChecked": "2026-12-10",
+  "lastChecked": "2026-12-17",
   "region": "us",
   "logo": "/logos/figure.ai.png",
   "checkFailures": 0
@@ -463,7 +463,7 @@
   "domain": "1x.tech",
   "status": "open",
   "firstSeen": "2026-11-23",
-  "lastChecked": "2026-12-10",
+  "lastChecked": "2026-12-17",
   "region": "us",
   "logo": null,
   "checkFailures": 0
@@ -486,7 +486,7 @@
   "domain": "physicalintelligence.company",
   "status": "open",
   "firstSeen": "2026-11-23",
-  "lastChecked": "2026-12-10",
+  "lastChecked": "2026-12-17",
   "region": "us",
   "logo": null,
   "checkFailures": 0
@@ -509,7 +509,7 @@
   "domain": "heygen.com",
   "status": "open",
   "firstSeen": "2026-11-23",
-  "lastChecked": "2026-12-10",
+  "lastChecked": "2026-12-17",
   "region": "us",
   "logo": "/logos/heygen.com.ico",
   "checkFailures": 0
@@ -532,7 +532,7 @@
   "domain": "udio.com",
   "status": "open",
   "firstSeen": "2026-11-23",
-  "lastChecked": "2026-12-10",
+  "lastChecked": "2026-12-17",
   "region": "us",
   "logo": null,
   "checkFailures": 0
@@ -553,12 +553,14 @@
   "quote": "equally at ease setting editorial vision and personally selecting tracks for a playlist",
   "related_emerging": null,
   "domain": "suno.com",
-  "status": "open",
+  "status": "closed",
   "firstSeen": "2026-11-23",
   "lastChecked": "2026-12-10",
   "region": "us",
   "logo": "/logos/suno.com.png",
-  "checkFailures": 0
+  "checkFailures": 0,
+  "closedOn": "2026-12-17",
+  "closedReason": "HTTP 404"
  },
  {
   "id": "elevenlabs-translator-linguist-freelance",
@@ -578,7 +580,7 @@
   "domain": "elevenlabs.io",
   "status": "open",
   "firstSeen": "2026-11-23",
-  "lastChecked": "2026-12-10",
+  "lastChecked": "2026-12-17",
   "region": "uk",
   "logo": "/logos/elevenlabs.io.svg",
   "checkFailures": 0
@@ -601,7 +603,7 @@
   "domain": "cartesia.ai",
   "status": "open",
   "firstSeen": "2026-11-23",
-  "lastChecked": "2026-12-10",
+  "lastChecked": "2026-12-17",
   "region": "us",
   "logo": "/logos/cartesia.ai.svg",
   "checkFailures": 0
@@ -624,7 +626,7 @@
   "domain": "harvey.ai",
   "status": "open",
   "firstSeen": "2026-11-23",
-  "lastChecked": "2026-12-10",
+  "lastChecked": "2026-12-17",
   "region": "asia",
   "logo": "/logos/harvey.ai.png",
   "checkFailures": 0
@@ -645,12 +647,14 @@
   "quote": "the ways in which AI can influence or have a decisive negative impact on decisions made by humans",
   "related_emerging": "ai-assurance-evaluator",
   "domain": "aisi.gov.uk",
-  "status": "open",
+  "status": "closed",
   "firstSeen": "2026-11-23",
   "lastChecked": "2026-12-10",
   "region": "uk",
   "logo": "/logos/aisi.gov.uk.png",
-  "checkFailures": 0
+  "checkFailures": 0,
+  "closedOn": "2026-12-17",
+  "closedReason": "轉到 error=true（Greenhouse 已關閉）"
  },
  {
   "id": "uk-aisi-research-residency-red-team",
@@ -663,14 +667,14 @@
   "url": "https://job-boards.eu.greenhouse.io/aisi/jobs/5043106101",
   "posted": null,
   "salary": "Most offers land between £65,000 and £145,000",
-  "why_zh": "給正在讀博士或做博士後的研究者，加入英國政府紅隊，壓力測試前沿 AI 的對齊、控制與防濫用機制，結果直接分享給 AI 公司與盟國政府，申請截止 12 月 8 日。",
-  "why_en": "A residency for PhD students and postdocs on the UK government Red Team, stress-testing alignment, control and misuse safeguards of frontier AI, with findings shared with AI companies and allied governments. Applications close 8 December.",
+  "why_zh": "給正在讀博士或做博士後的研究者，加入英國政府紅隊，壓力測試前沿 AI 的對齊、控制與防濫用機制，結果直接分享給 AI 公司與盟國政府，申請截止 12 月 20 日。",
+  "why_en": "A residency for PhD students and postdocs on the UK government Red Team, stress-testing alignment, control and misuse safeguards of frontier AI, with findings shared with AI companies and allied governments. Applications close 20 December.",
   "quote": "evaluate the safety measures of frontier AI systems",
   "related_emerging": "ai-red-teamer",
   "domain": "aisi.gov.uk",
   "status": "open",
   "firstSeen": "2026-11-23",
-  "lastChecked": "2026-12-10",
+  "lastChecked": "2026-12-17",
   "region": "uk",
   "logo": "/logos/aisi.gov.uk.png",
   "checkFailures": 0
@@ -718,7 +722,7 @@
   "domain": "appier.com",
   "status": "open",
   "firstSeen": "2026-11-23",
-  "lastChecked": "2026-12-10",
+  "lastChecked": "2026-12-17",
   "region": "tw",
   "logo": "/logos/appier.com.ico",
   "checkFailures": 0
@@ -741,7 +745,7 @@
   "domain": "appier.com",
   "status": "open",
   "firstSeen": "2026-11-23",
-  "lastChecked": "2026-12-10",
+  "lastChecked": "2026-12-17",
   "region": "tw",
   "logo": "/logos/appier.com.ico",
   "checkFailures": 0
@@ -764,7 +768,7 @@
   "domain": "dcard.tw",
   "status": "open",
   "firstSeen": "2026-11-23",
-  "lastChecked": "2026-12-10",
+  "lastChecked": "2026-12-17",
   "region": "tw",
   "logo": "/logos/dcard.tw.ico",
   "checkFailures": 0
@@ -787,7 +791,7 @@
   "domain": "gogolook.com",
   "status": "open",
   "firstSeen": "2026-11-23",
-  "lastChecked": "2026-12-10",
+  "lastChecked": "2026-12-17",
   "region": "tw",
   "logo": "/logos/gogolook.com.png",
   "checkFailures": 0
@@ -810,7 +814,7 @@
   "domain": "kkcompany.com",
   "status": "open",
   "firstSeen": "2026-11-23",
-  "lastChecked": "2026-12-10",
+  "lastChecked": "2026-12-17",
   "region": "tw",
   "logo": "/logos/kkcompany.com.jpg",
   "checkFailures": 0
@@ -833,7 +837,7 @@
   "domain": "nvidia.com",
   "status": "open",
   "firstSeen": "2026-11-23",
-  "lastChecked": "2026-12-10",
+  "lastChecked": "2026-12-17",
   "region": "tw",
   "logo": "/logos/nvidia.com.ico",
   "checkFailures": 0
@@ -856,7 +860,7 @@
   "domain": "nvidia.com",
   "status": "open",
   "firstSeen": "2026-11-23",
-  "lastChecked": "2026-12-10",
+  "lastChecked": "2026-12-17",
   "region": "tw",
   "logo": "/logos/nvidia.com.ico",
   "checkFailures": 0
@@ -879,7 +883,7 @@
   "domain": "micron.com",
   "status": "open",
   "firstSeen": "2026-11-23",
-  "lastChecked": "2026-12-10",
+  "lastChecked": "2026-12-17",
   "region": "tw",
   "logo": "/logos/micron.com.png",
   "checkFailures": 0
@@ -902,7 +906,7 @@
   "domain": "krafton.com",
   "status": "open",
   "firstSeen": "2026-11-23",
-  "lastChecked": "2026-12-10",
+  "lastChecked": "2026-12-17",
   "region": "asia",
   "logo": null,
   "checkFailures": 0
@@ -923,12 +927,14 @@
   "quote": "Recommend whether AI, process changes, or conventional software are the best approach to each problem.",
   "related_emerging": "ai-transformation-lead",
   "domain": "nytimes.com",
-  "status": "open",
+  "status": "closed",
   "firstSeen": "2026-11-23",
   "lastChecked": "2026-12-10",
   "region": "us",
   "logo": "/logos/nytimes.com.ico",
-  "checkFailures": 0
+  "checkFailures": 0,
+  "closedOn": "2026-12-17",
+  "closedReason": "轉到 error=true（Greenhouse 已關閉）"
  },
  {
   "id": "nyt-commercial-ai-discoverability-aeo-geo",
@@ -948,7 +954,7 @@
   "domain": "nytimes.com",
   "status": "open",
   "firstSeen": "2026-11-23",
-  "lastChecked": "2026-12-10",
+  "lastChecked": "2026-12-17",
   "region": "us",
   "logo": "/logos/nytimes.com.ico",
   "checkFailures": 0
@@ -971,7 +977,7 @@
   "domain": "axios.com",
   "status": "open",
   "firstSeen": "2026-11-23",
-  "lastChecked": "2026-12-10",
+  "lastChecked": "2026-12-17",
   "region": "us",
   "logo": "/logos/axios.com.png",
   "checkFailures": 0
@@ -994,7 +1000,7 @@
   "domain": "nubank.com.br",
   "status": "open",
   "firstSeen": "2026-11-23",
-  "lastChecked": "2026-12-10",
+  "lastChecked": "2026-12-17",
   "region": "us",
   "logo": "/logos/nubank.com.br.jpg",
   "checkFailures": 0
@@ -1017,7 +1023,7 @@
   "domain": "ambiencehealthcare.com",
   "status": "open",
   "firstSeen": "2026-11-23",
-  "lastChecked": "2026-12-10",
+  "lastChecked": "2026-12-17",
   "region": "us",
   "logo": "/logos/ambiencehealthcare.com.png",
   "checkFailures": 0
@@ -1054,7 +1060,7 @@
   "related_emerging": "robot-training-data-collector",
   "status": "open",
   "firstSeen": "2026-11-26",
-  "lastChecked": "2026-12-10",
+  "lastChecked": "2026-12-17",
   "id": "humanoid-ai-data-collector-london",
   "company": "Humanoid",
   "company_zh": "Humanoid",
@@ -1077,7 +1083,7 @@
   "related_emerging": null,
   "status": "open",
   "firstSeen": "2026-11-26",
-  "lastChecked": "2026-12-10",
+  "lastChecked": "2026-12-17",
   "id": "wayve-vehicle-safety-operator-tokyo",
   "company": "Wayve",
   "company_zh": "Wayve",
@@ -1100,7 +1106,7 @@
   "related_emerging": null,
   "status": "open",
   "firstSeen": "2026-11-26",
-  "lastChecked": "2026-12-10",
+  "lastChecked": "2026-12-17",
   "id": "stability-creative-technologist-audio",
   "company": "Stability AI",
   "company_zh": "Stability AI",
@@ -1123,7 +1129,7 @@
   "related_emerging": null,
   "status": "open",
   "firstSeen": "2026-11-26",
-  "lastChecked": "2026-12-10",
+  "lastChecked": "2026-12-17",
   "id": "apptronik-senior-pm-human-robot-interaction",
   "company": "Apptronik",
   "company_zh": "Apptronik",
@@ -1146,7 +1152,7 @@
   "related_emerging": "ai-governance-specialist",
   "status": "open",
   "firstSeen": "2026-11-26",
-  "lastChecked": "2026-12-10",
+  "lastChecked": "2026-12-17",
   "id": "decagon-senior-counsel-ai-governance",
   "company": "Decagon",
   "company_zh": "Decagon",
@@ -1180,7 +1186,7 @@
   "domain": "aift.io",
   "status": "open",
   "firstSeen": "2026-12-03",
-  "lastChecked": "2026-12-10",
+  "lastChecked": "2026-12-17",
   "region": "tw",
   "logo": "/logos/aift.io.png",
   "checkFailures": 0
@@ -1203,7 +1209,7 @@
   "domain": "surgehq.ai",
   "status": "open",
   "firstSeen": "2026-12-03",
-  "lastChecked": "2026-12-10",
+  "lastChecked": "2026-12-17",
   "region": "us",
   "logo": "/logos/surgehq.ai.png",
   "checkFailures": 0
@@ -1226,7 +1232,7 @@
   "domain": "bfl.ai",
   "status": "open",
   "firstSeen": "2026-12-03",
-  "lastChecked": "2026-12-10",
+  "lastChecked": "2026-12-17",
   "region": "eu",
   "logo": "/logos/bfl.ai.svg",
   "checkFailures": 0
@@ -1249,7 +1255,7 @@
   "domain": "joinhandshake.com",
   "status": "open",
   "firstSeen": "2026-12-03",
-  "lastChecked": "2026-12-10",
+  "lastChecked": "2026-12-17",
   "region": "us",
   "logo": "/logos/joinhandshake.com.svg",
   "checkFailures": 0
@@ -1272,8 +1278,9 @@
   "region": "asia",
   "status": "open",
   "firstSeen": "2026-12-10",
-  "lastChecked": "2026-12-10",
-  "logo": "/logos/airoa.org.ico"
+  "lastChecked": "2026-12-17",
+  "logo": "/logos/airoa.org.ico",
+  "checkFailures": 0
  },
  {
   "id": "rws-legal-annotator-chinese-traditional",
@@ -1293,8 +1300,9 @@
   "region": "tw",
   "status": "open",
   "firstSeen": "2026-12-10",
-  "lastChecked": "2026-12-10",
-  "logo": null
+  "lastChecked": "2026-12-17",
+  "logo": null,
+  "checkFailures": 0
  },
  {
   "id": "abridge-member-clinical-staff-life-sciences",
@@ -1314,8 +1322,9 @@
   "region": "us",
   "status": "open",
   "firstSeen": "2026-12-10",
-  "lastChecked": "2026-12-10",
-  "logo": "/logos/abridge.com.svg"
+  "lastChecked": "2026-12-17",
+  "logo": "/logos/abridge.com.svg",
+  "checkFailures": 0
  },
  {
   "id": "elicit-model-behavior-engineer-reasoning",
@@ -1335,7 +1344,118 @@
   "region": "us",
   "status": "open",
   "firstSeen": "2026-12-10",
-  "lastChecked": "2026-12-10",
-  "logo": "/logos/elicit.com.png"
+  "lastChecked": "2026-12-17",
+  "logo": "/logos/elicit.com.png",
+  "checkFailures": 0
+ },
+ {
+  "id": "eleos-research-scientist-ai-welfare",
+  "company": "Eleos AI",
+  "company_zh": "Eleos AI",
+  "title": "Research Scientist",
+  "title_zh": "研究科學家（AI 福祉）",
+  "location": "Berkeley",
+  "category": "governance",
+  "url": "https://jobs.ashbyhq.com/eleos/d9ba4f7e-fb9d-4f62-81bb-d26aac352cf1",
+  "posted": null,
+  "salary": "$201,634 to $428,982",
+  "why_zh": "一個非營利研究機構在問 AI 會不會也有需要被照顧的感受。這個職位用機器學習實驗研究模型的偏好與內省能力，在新模型發布前替它做福祉評估，結果寫給 AI 公司、政策制定者和大眾看。",
+  "why_en": "A nonprofit asking whether AI systems might have well-being worth caring about. This scientist runs ML experiments on model preferences and introspection, evaluates frontier models before release, and writes it up for AI companies, policymakers and the public.",
+  "quote": "potential well-being and moral status of AI systems",
+  "related_emerging": "ai-ml-researcher",
+  "domain": "eleosai.org",
+  "region": "us",
+  "status": "open",
+  "firstSeen": "2026-12-17",
+  "lastChecked": "2026-12-17",
+  "logo": "/logos/eleosai.org.svg"
+ },
+ {
+  "id": "sierra-agent-strategist-korea",
+  "company": "Sierra",
+  "company_zh": "Sierra",
+  "title": "Agent Strategist",
+  "title_zh": "AI 客服代理策略師",
+  "location": "South Korea",
+  "category": "business",
+  "url": "https://jobs.ashbyhq.com/Sierra/575cf637-3a7a-4d9c-883c-8b0265811984",
+  "posted": null,
+  "salary": null,
+  "why_zh": "大品牌把客服交給 AI 代理之後，需要有人坐在客戶旁邊，從試辦開始設計對話、接工具、做評估，一路調到每天接幾千通對話的正式版本。這是 Sierra 在韓國的職位。",
+  "why_en": "When big brands hand customer service to AI agents, someone has to sit with the client and take the agent from pilot to production: conversation design, tools, evaluation, then constant tuning. This is Sierra's role in South Korea.",
+  "quote": "from first pilot to a production agent handling thousands of conversations a day",
+  "related_emerging": "ai-consultant-strategist",
+  "domain": "sierra.ai",
+  "region": "asia",
+  "status": "open",
+  "firstSeen": "2026-12-17",
+  "lastChecked": "2026-12-17",
+  "logo": "/logos/sierra.ai.svg"
+ },
+ {
+  "id": "dyna-robotics-robot-safety-operator-santa-monica",
+  "company": "Dyna Robotics",
+  "company_zh": "Dyna Robotics",
+  "title": "Robot Safety Operator - Santa Monica",
+  "title_zh": "機器人安全操作員（聖塔莫尼卡）",
+  "location": "Customer Site (Santa Monica, CA)",
+  "category": "physical",
+  "url": "https://jobs.ashbyhq.com/dyna-robotics/d889c611-ab2e-4b5f-b6b6-56655e249561",
+  "posted": null,
+  "salary": "$24 – $28 per hour",
+  "why_zh": "通用機器人已經在客戶的現場做事。這個人駐在客戶那裡，看著機器人工作，出狀況就即時按下緊急停止，做開工前的安全檢查，把每次事件記下來交給研究團隊改進機器人的行為。",
+  "why_en": "General-purpose robots already work at customer sites. This operator is stationed there, watches them work, hits the emergency stop when something goes wrong, runs pre-task safety checks and logs every event for the research team.",
+  "quote": "Intervene in real time when unsafe behavior or unexpected events occur",
+  "related_emerging": null,
+  "domain": "dyna.co",
+  "region": "us",
+  "status": "open",
+  "firstSeen": "2026-12-17",
+  "lastChecked": "2026-12-17",
+  "logo": "/logos/dyna.co.svg"
+ },
+ {
+  "id": "welo-data-maps-personalization-rater-taiwan",
+  "company": "Welo Data",
+  "company_zh": "Welo Data",
+  "title": "Maps Personalization Relevance Rater - Chinese (Taiwan)",
+  "title_zh": "地圖個人化推薦評分員（台灣中文）",
+  "location": "Taiwan",
+  "category": "human-loop",
+  "url": "https://jobs.lever.co/weloglobal/a78aee97-c92d-4837-b1da-10c361e4d2de",
+  "posted": null,
+  "salary": "$24 an hour",
+  "why_zh": "地圖會依照你去過的地方推薦餐廳和店家。這份兼職找住在台灣的人，在同意授權後用自己的地圖使用紀錄，判斷系統推薦的地方合不合理、有沒有用，每週約 8 到 10 小時。",
+  "why_en": "Map apps recommend places based on where you have been. This freelance role in Taiwan asks people to consent to using their own Maps history and judge whether the suggested places make sense, about 8 to 10 hours a week.",
+  "quote": "Rate whether the suggested places are relevant and useful",
+  "related_emerging": "data-annotator",
+  "domain": "welodata.ai",
+  "region": "tw",
+  "status": "open",
+  "firstSeen": "2026-12-17",
+  "lastChecked": "2026-12-17",
+  "logo": "/logos/welodata.ai.png"
+ },
+ {
+  "id": "robinhood-director-ai-compliance",
+  "company": "Robinhood",
+  "company_zh": "Robinhood",
+  "title": "Director, AI Compliance",
+  "title_zh": "AI 法遵總監",
+  "location": "Menlo Park, CA; New York, NY",
+  "category": "governance",
+  "url": "https://job-boards.greenhouse.io/robinhood/jobs/8356383",
+  "posted": null,
+  "salary": "$208,000 – $245,000 USD (Zone 1 base)",
+  "why_zh": "券商用 AI 越來越多，法遵部門也要長出管 AI 的人。這個職位清點公司裡每一個 AI 用途、模型和外部工具，依風險分級決定要審多嚴，也追各國新出的 AI 法規。",
+  "why_en": "As a brokerage uses more AI, its compliance team needs someone who governs it. This director keeps an inventory of every AI use case, model and third-party tool, tiers them by risk to set how much review each gets, and tracks new AI rules worldwide.",
+  "quote": "Maintain an enterprise inventory of AI use cases, models, and third-party AI tools",
+  "related_emerging": "ai-governance-specialist",
+  "domain": "robinhood.com",
+  "region": "us",
+  "status": "open",
+  "firstSeen": "2026-12-17",
+  "lastChecked": "2026-12-17",
+  "logo": "/logos/robinhood.com.png"
  }
 ]
