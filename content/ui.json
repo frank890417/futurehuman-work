@@ -72,6 +72,20 @@
       "8": "機械設備操作及組裝人員",
       "9": "基層技術工及勞力工"
     },
+    "paths": {
+      "title": "可以往哪裡走",
+      "lede": "這幾條路給正在想下一步的你參考，沒有一條保證安全。先看哪些能力帶得走，再看還缺什麼。",
+      "carry": "帶得走",
+      "gap": "還缺",
+      "basis": "為什麼畫這條線",
+      "checked": "查閱日",
+      "kind": { "occupation": "現有的職業", "emerging": "竄起職業，已經有人在做", "job": "未來職業，還沒出現，是想像" },
+      "evidence": {
+        "transition": { "name": "有出處的轉職", "note": "統計、研究或官方資料寫到，真的有人這樣轉。" },
+        "similar": { "name": "能力相近", "note": "美國的職業資料庫 O*NET 說兩份工作相近，不代表真的有人這樣轉。" },
+        "inference": { "name": "我們的推想", "note": "我們看兩份工作的內容想到的，目前沒有資料可以證實。" }
+      }
+    },
     "exposure": {
       "high": "高",
       "medium": "中",
@@ -106,7 +120,8 @@
         "sources": "資料來源",
         "exposureSource": "曝露程度出處",
         "count": "{n} 種職業",
-        "iloNotice": "曝露程度改作自國際勞工組織《Generative AI and Jobs: A Refined Global Index of Occupational Exposure》（ILO Working Paper 140，2025，CC BY 4.0），我們把原本的等級換算成四級並另寫了說明。This is an adaptation of a copyrighted work of the International Labour Organization (ILO). This adaptation has not been prepared, reviewed or endorsed by the ILO and should not be considered an official ILO adaptation. The ILO disclaims all responsibility for its content and accuracy. Responsibility rests solely with the author(s) of the adaptation."
+        "iloNotice": "曝露程度改作自國際勞工組織《Generative AI and Jobs: A Refined Global Index of Occupational Exposure》（ILO Working Paper 140，2025，CC BY 4.0），我們把原本的等級換算成四級並另寫了說明。This is an adaptation of a copyrighted work of the International Labour Organization (ILO). This adaptation has not been prepared, reviewed or endorsed by the ILO and should not be considered an official ILO adaptation. The ILO disclaims all responsibility for its content and accuracy. Responsibility rests solely with the author(s) of the adaptation.",
+        "onetNotice": "部分「可以往哪裡走」參考 O*NET OnLine 的相關職業，那是美國資料，說的是工作內容、知識和職稱相近。本站自己對應職業、挑選並改寫了說明。This page includes information from O*NET OnLine by the U.S. Department of Labor, Employment and Training Administration (USDOL/ETA). Used under the CC BY 4.0 license. O*NET® is a trademark of USDOL/ETA. futurehuman.work has modified all or some of this information. USDOL/ETA has not approved, endorsed, or tested these modifications."
       },
       "emerging": {
         "title": "竄起職業",
@@ -287,6 +302,20 @@
       "8": "Plant and machine operators and assemblers",
       "9": "Elementary occupations"
     },
+    "paths": {
+      "title": "Where you could go",
+      "lede": "These paths are for anyone thinking about a next step. None of them is guaranteed to be safe. Start with what you can take with you, then look at what is missing.",
+      "carry": "What you bring",
+      "gap": "What is missing",
+      "basis": "Why this line is here",
+      "checked": "Checked",
+      "kind": { "occupation": "Existing job", "emerging": "Emerging job, people already do it", "job": "Future job, imagined, does not exist yet" },
+      "evidence": {
+        "transition": { "name": "Documented move", "note": "Statistics, research or an official source says people do make this move." },
+        "similar": { "name": "Similar skills", "note": "O*NET, a US job database, says the two jobs are alike. That does not mean people make the move." },
+        "inference": { "name": "Our own idea", "note": "We compared the two jobs and thought of it. No data confirms it yet." }
+      }
+    },
     "exposure": {
       "high": "High",
       "medium": "Medium",
@@ -321,7 +350,8 @@
         "sources": "Sources",
         "exposureSource": "Exposure source",
         "count": "{n} jobs",
-        "iloNotice": "Exposure levels are adapted from the ILO's \"Generative AI and Jobs: A Refined Global Index of Occupational Exposure\" (ILO Working Paper 140, 2025, CC BY 4.0). We converted the original gradients into four levels and wrote our own descriptions. This is an adaptation of a copyrighted work of the International Labour Organization (ILO). This adaptation has not been prepared, reviewed or endorsed by the ILO and should not be considered an official ILO adaptation. The ILO disclaims all responsibility for its content and accuracy. Responsibility rests solely with the author(s) of the adaptation."
+        "iloNotice": "Exposure levels are adapted from the ILO's \"Generative AI and Jobs: A Refined Global Index of Occupational Exposure\" (ILO Working Paper 140, 2025, CC BY 4.0). We converted the original gradients into four levels and wrote our own descriptions. This is an adaptation of a copyrighted work of the International Labour Organization (ILO). This adaptation has not been prepared, reviewed or endorsed by the ILO and should not be considered an official ILO adaptation. The ILO disclaims all responsibility for its content and accuracy. Responsibility rests solely with the author(s) of the adaptation.",
+        "onetNotice": "Some of the paths draw on related occupations in O*NET OnLine. This is US data about similar work, knowledge and titles. We matched the occupations, chose among them and wrote our own descriptions. This page includes information from O*NET OnLine by the U.S. Department of Labor, Employment and Training Administration (USDOL/ETA). Used under the CC BY 4.0 license. O*NET® is a trademark of USDOL/ETA. futurehuman.work has modified all or some of this information. USDOL/ETA has not approved, endorsed, or tested these modifications."
       },
       "emerging": {
         "title": "Jobs already emerging",

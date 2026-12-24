@@ -34,13 +34,22 @@ export interface JobText {
 }
 export type PageName = 'home' | 'job' | 'future' | 'atlas' | 'occupation' | 'emerging' | 'report' | 'openings' | 'emergingJob' | 'tree' | 'guide' | 'search'
 export interface Route { path: string; locale: LocaleCode; page: PageName; slug?: string; alternates: Record<string, string> }
-export interface Evidence { title: string; url: string; year?: number; publisher?: string }
+export interface Evidence { title: string; url: string; year?: number; publisher?: string; locator?: string }
+/** 舊職業可以走的路。transition＝有出處的實際轉職、similar＝能力相近、inference＝我們的推想（檢查在 build-content.mjs 的 pathProblems） */
+export type PathEvidence = 'transition' | 'similar' | 'inference'
+export const PATH_EVIDENCE: PathEvidence[] = ['transition', 'similar', 'inference']
+export interface CareerPath {
+  to: { kind: 'occupation' | 'emerging' | 'job'; id: string }; evidence: PathEvidence
+  basis_zh: string; basis_en: string; carry_zh: string; carry_en: string; gap_zh: string; gap_en: string
+  sources: Evidence[]; checked: string
+}
 export interface Occupation {
   id: string; isco08: string; group: number; zh: string; en: string
   exposure: { source: string | null; level: 'high' | 'medium' | 'low' | 'minimal' | null; detail?: string; url?: string } | null
   employment: { value: number | null; unit: string; year: number; url: string } | null
   changing_zh: string; changing_en: string; staying_zh: string; staying_en: string
   evidence: Evidence[]; growsInto: string[]; emergingInto: string[]
+  paths?: CareerPath[]
 }
 export interface Emerging {
   id: string; zh: string; en: string; category: string; since: number; status: 'growing' | 'established' | 'fading'
