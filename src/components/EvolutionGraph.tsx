@@ -1,5 +1,6 @@
 import { useCallback, useEffect, useRef, useState } from 'react'
-import { EMERGING, JOBS, OCCUPATIONS, localePath, occName, type LocaleCode } from '../content'
+import { EMERGING, JOBS, OCCUPATIONS, localePath, occName, type LocaleCode, type PathEvidence } from '../content'
+import { pathTarget } from './CareerPaths'
 
 // 演化圖譜：每個舊職業頁與未來職業頁都有一張。欄位由左到右是時間方向，線是「可能長成」。
 // 虛線＝間接關係（同主題的未來職業、同源的其他新職業），頁面上會寫明，不暗示沒有資料支持的直接連結。
@@ -7,11 +8,11 @@ import { EMERGING, JOBS, OCCUPATIONS, localePath, occName, type LocaleCode } fro
 // 曲線要量 DOM 位置，只在瀏覽器畫；預渲染的 HTML 先有完整的欄位與連結，內容一樣讀得到。
 export type GNode = { id: string; label: string; href?: string; kind: 'focus' | 'old' | 'emerging' | 'future' | 'kin' }
 export type GCol = { title: string; nodes: GNode[] }
-export type GEdge = { from: string; to: string; dashed?: boolean }
+export type GEdge = { from: string; to: string; dashed?: boolean; evidence?: PathEvidence }
 
-function Graph({ cols, edges, note }: { cols: GCol[]; edges: GEdge[]; note?: string }) {
+export function Graph({ cols, edges, note }: { cols: GCol[]; edges: GEdge[]; note?: string }) {
   const wrap = useRef<HTMLDivElement>(null)
-  const [paths, setPaths] = useState<{ d: string; dashed?: boolean; key: string }[]>([])
+  const [paths, setPaths] = useState<{ d: string; dashed?: boolean; evidence?: PathEvidence; key: string }[]>([])
   const [box, setBox] = useState({ w: 0, h: 0 })
   const measure = useCallback(() => {
     const el = wrap.current
@@ -23,7 +24,7 @@ function Graph({ cols, edges, note }: { cols: GCol[]; edges: GEdge[]; note?: str
       const a = at(e.from), b = at(e.to)
       if (!a || !b) return []
       const x1 = a.right - r0.left + 4, y1 = a.top + a.height / 2 - r0.top, x2 = b.left - r0.left - 4, y2 = b.top + b.height / 2 - r0.top, m = (x1 + x2) / 2
-      return [{ key: `${e.from}>${e.to}`, dashed: e.dashed, d: `M${x1},${y1} C${m},${y1} ${m},${y2} ${x2},${y2}` }]
+      return [{ key: `${e.from}>${e.to}`, dashed: e.dashed, evidence: e.evidence, d: `M${x1},${y1} C${m},${y1} ${m},${y2} ${x2},${y2}` }]
     }))
   }, [edges])
   useEffect(() => {
@@ -35,9 +36,9 @@ function Graph({ cols, edges, note }: { cols: GCol[]; edges: GEdge[]; note?: str
   }, [measure])
   return (
     <>
-      <div className="evo" ref={wrap} style={{ gridTemplateColumns: `repeat(${cols.length}, minmax(0, 1fr))` }}>
+      <div className={`evo${edges.some(e => e.evidence) ? ' has-ev' : ''}`} ref={wrap} style={{ gridTemplateColumns: `repeat(${cols.length}, minmax(0, 1fr))` }}>
         <svg className="evo-lines" width={box.w} height={box.h} aria-hidden="true">
-          {paths.map(p => <path key={p.key} d={p.d} className={p.dashed ? 'dashed' : ''} />)}
+          {paths.map(p => <path key={p.key} d={p.d} className={p.evidence ? `ev-${p.evidence}` : p.dashed ? 'dashed' : ''} />)}
         </svg>
         {cols.map((c, i) => (
           <div className="evo-col" key={i}>
@@ -65,6 +66,7 @@ const T = (l: LocaleCode) => ({
   from: l === 'en' ? 'Grows out of' : '從這些職業長出來',
   emerging: l === 'en' ? 'Already emerging' : '竄起職業',
   future: l === 'en' ? 'Might grow into' : '可能長成',
+  paths: l === 'en' ? 'Where you could go' : '可以往哪裡走',
   siblings: l === 'en' ? 'Siblings from the same roots' : '同源的其他未來職業',
   themeSiblings: l === 'en' ? 'Same theme' : '同主題的未來職業',
   noData: l === 'en' ? 'No data yet' : '還沒有資料',
@@ -83,6 +85,12 @@ export function OccupationEvolution({ l, id }: { l: LocaleCode; id: string }) {
   if (em.length) cols.push({ title: t.emerging, nodes: em.map(e => ({ id: `e:${e.id}`, label: l === 'en' ? e.en : e.zh, href: localePath(l, `/emerging/${e.id}/`), kind: 'emerging' })) })
   if (fut.length) cols.push({ title: t.future, nodes: fut.map(j => ({ id: `j:${j.slug}`, label: j.i18n[l].name, href: localePath(l, `/jobs/${j.slug}/`), kind: 'future' })) })
   const edges: GEdge[] = [...em.map(e => ({ from: `o:${o.id}`, to: `e:${e.id}` })), ...fut.map(j => ({ from: `o:${o.id}`, to: `j:${j.slug}` }))]
+  // 有寫「可以往哪裡走」的職業：線型照證據類型畫，圖例與說明在下面的 CareerPaths
+  const paths = o.paths ?? []
+  if (paths.length) {
+    cols.push({ title: t.paths, nodes: paths.map((p, i) => { const to = pathTarget(p, l); return { id: `p:${i}`, label: `${i + 1}　${to.name}`, href: `#path-${i + 1}`, kind: to.node } }) })
+    paths.forEach((p, i) => edges.push({ from: `o:${o.id}`, to: `p:${i}`, evidence: p.evidence }))
+  }
   return (
     <section className="evo-wrap" aria-label={t.title}>
       <h2 className="h-small">{t.title}</h2>

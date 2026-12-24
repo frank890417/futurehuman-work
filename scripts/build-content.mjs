@@ -83,6 +83,34 @@ export function proseProblems(t) {
   return out
 }
 
+// 舊職業的「可以往哪裡走」（content/atlas/occupations.json 的 paths，2026-12-24）。
+// 每條路要標證據類型：transition＝有出處的實際轉職、similar＝能力相近、inference＝我們的推想。前兩種一定要有出處。
+export const PATH_EVIDENCE = ['transition', 'similar', 'inference']
+export function pathProblems(o, ids) {
+  if (o.paths == null) return []
+  if (!Array.isArray(o.paths) || !o.paths.length) return ['paths 要是有內容的清單，沒有路就整個拿掉']
+  const str = v => typeof v === 'string' && v.trim().length > 0
+  const out = [], seen = new Set()
+  o.paths.forEach((p, i) => {
+    const key = `${p.to?.kind}:${p.to?.id}`, at = `第 ${i + 1} 條（${key}）`
+    if (!Object.hasOwn(ids, p.to?.kind) || !ids[p.to.kind].has(p.to.id)) out.push(`${at} 的目的地不存在`)
+    if (key === `occupation:${o.id}`) out.push(`${at} 指到自己`)
+    if (seen.has(key)) out.push(`${at} 重複`)
+    seen.add(key)
+    if (!PATH_EVIDENCE.includes(p.evidence)) out.push(`${at} 的 evidence 要是 ${PATH_EVIDENCE.join('、')} 其中一種`)
+    for (const k of ['basis', 'carry', 'gap']) for (const l of ['zh', 'en']) if (!str(p[`${k}_${l}`])) out.push(`${at} 缺 ${k}_${l}`)
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(p.checked || '') || Number.isNaN(Date.parse(p.checked))) out.push(`${at} 的 checked 要是查閱日 YYYY-MM-DD`)
+    if (!Array.isArray(p.sources)) out.push(`${at} 的 sources 要是清單`)
+    else {
+      if (p.evidence !== 'inference' && !p.sources.length) out.push(`${at} 標成 ${p.evidence}，一定要有出處`)
+      for (const s of p.sources) if (!str(s?.title) || !str(s?.publisher) || !/^https?:\/\/[^/]+\/.+/.test(s?.url || '')) out.push(`${at} 的出處要有 title、publisher 和指到具體頁面的網址`)
+    }
+    const zh = [p.basis_zh, p.carry_zh, p.gap_zh].filter(str)
+    if (zh.some(x => /[；—！!]|您/.test(x))) out.push(`${at} 的中文不用分號、破折號、驚嘆號、「您」`)
+  })
+  return out
+}
+
 export function buildContent() {
   const ui = JSON.parse(fs.readFileSync(C('ui.json'), 'utf8'))
   const map = JSON.parse(fs.readFileSync(C('engineer-map.json'), 'utf8'))
@@ -183,6 +211,8 @@ export function buildContent() {
   const related = relatedJobs(jobs)
   for (const j of jobs) j.related = related[j.slug]
   for (const em of emerging) for (const g of em.fromOccupations || []) if (!occIds.has(g)) fail(`emerging.json ${em.id} 的 fromOccupations「${g}」不在 atlas/occupations.json`)
+  const pathIds = { occupation: occIds, emerging: emIds, job: new Set(jobs.map(j => j.slug)) }
+  for (const o of occupations) { const probs = pathProblems(o, pathIds); if (probs.length) fail(`atlas/occupations.json ${o.id} 的 paths：\n  - ${probs.join('\n  - ')}`) }
   // 反向連結：每種舊職業可能長成哪些未來職業／正在出現的職業
   for (const o of occupations) {
     o.growsInto = jobs.filter(j => j.growsFrom.includes(o.id)).map(j => j.slug)

@@ -95,6 +95,7 @@ export function TreePage({ l }: { l: LocaleCode }) {
     listNote: l === 'en' ? 'Each past job, then what it grows into: emerging roles in grey, future jobs in green. Jobs with nothing listed have no recorded path yet.' : '每一個過去的職業，後面接著它長出來的工作：灰色字是竄起職業，綠色字是未來職業。後面是空的，表示還沒有收錄去向。',
     show: l === 'en' ? 'Show the circle' : '看圓形圖',
     hide: l === 'en' ? 'Hide the circle' : '收起圓形圖',
+    paths: l === 'en' ? 'see where you could go' : '看可以往哪裡走',
     none: l === 'en' ? 'no path recorded yet' : '還沒有收錄去向',
     count: l === 'en' ? `${OCCUPATIONS.length} jobs · ${EMERGING.length} emerging · ${JOBS.length} future · ${edges.length} lines of descent` : `${OCCUPATIONS.length} 種職業・${EMERGING.length} 個新職業・${JOBS.length} 個未來職業・${edges.length} 條血緣`,
   }
@@ -175,7 +176,9 @@ export function TreePage({ l }: { l: LocaleCode }) {
                       <a href={o.href} className={`tlist-old k-${o.kind}`}>{o.label}</a>
                       {kids.length
                         ? <span className="tlist-kids">{kids.map(k => <a key={k.id} href={k.href} className={`tlist-kid k-${k.kind}`}>{k.label}</a>)}</span>
-                        : <span className="tlist-none">{t.none}</span>}
+                        : OCCUPATIONS.find(x => `o:${x.id}` === o.id)?.paths?.length
+                          ? <span className="tlist-kids"><a href={`${o.href}#paths-h`} className="tlist-kid">{t.paths}</a></span>
+                          : <span className="tlist-none">{t.none}</span>}
                     </li>
                   )
                 })}

@@ -25,7 +25,7 @@ cta: 讀代理說明
 
 1. **先問他現在做什麼**，用他自己的話，再到 `occupations.json` 找最接近的一筆（比對 `zh`、`en` 或 ISCO-08 代碼）。
 2. **讀那個職業的頁面**（`/ai/pages/atlas/<id>.md`）：正在改變的、還需要人的。曝露程度講的是哪些任務最容易被 AI 做到，不是預測這份工作會消失，請不要這樣轉述。
-3. **看這份工作通往哪裡**。`emergingInto` 是已經從它長出來的新職業，`growsInto` 是推想的未來職業。
+3. **看這份工作通往哪裡**。`emergingInto` 是已經從它長出來的新職業，`growsInto` 是推想的未來職業。有些職業另有 `paths`，寫可以轉去哪裡，轉述時請連 `evidence` 一起說：`transition` 有出處寫到這種轉職，`similar` 只是能力相近，`inference` 是我們的推想。
 4. **如果他想應徵**，在 `openings.json` 篩 `status: "open"`、`related_emerging` 對得上的，看一下 `lastChecked`，再請他到公司自己的 `url` 應徵。這個網站不經手應徵。
 5. **附上你讀的那一頁的正式網址**，讓他可以自己去看。
 

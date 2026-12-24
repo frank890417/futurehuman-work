@@ -1927,6 +1927,58 @@
     "url": "https://www.ilo.org/publications/generative-ai-and-jobs-refined-global-index-occupational-exposure",
     "year": 2025
    }
+  ],
+  "paths": [
+   {
+    "to": {
+     "kind": "occupation",
+     "id": "accountant"
+    },
+    "evidence": "transition",
+    "basis_zh": "美國布魯金斯研究院分析美國人口調查（CPS），發現轉進會計與審計的人，原本最多是記帳和會計助理。美國勞工統計局也寫到，有些人累積經驗、再進修後會成為會計師。這兩份都沒有說有多少比例的記帳員轉成。",
+    "basis_en": "A Brookings analysis of the US Current Population Survey found that bookkeeping and accounting clerks are the largest source of people moving into accounting and auditing. The US Bureau of Labor Statistics also says some clerks become accountants after gaining experience and more education. Neither says what share of bookkeepers make the move.",
+    "carry_zh": "看得懂分錄和報表，知道一筆帳對不起來時要回頭翻哪一張憑證。",
+    "carry_en": "You can read entries and statements, and when a figure will not balance you know which voucher to go back to.",
+    "gap_zh": "在美國，會計師通常要有會計或相關的學士學位。查帳、判斷和簽名負責，也要重新學。台灣的考試和資格規定不同，要另外查。",
+    "gap_en": "In the US, accountants typically need a bachelor's degree in accounting or a related field. Auditing, judgement and signing off are new skills too. Rules differ by country, so check your own.",
+    "sources": [
+     {
+      "title": "Moving Up: Promoting workers' economic mobility using network analysis",
+      "publisher": "Brookings Institution",
+      "year": 2021,
+      "url": "https://www.brookings.edu/wp-content/uploads/2021/06/Moving-Up.pdf",
+      "locator": "p. 49"
+     },
+     {
+      "title": "Bookkeeping, Accounting, and Auditing Clerks (Occupational Outlook Handbook)",
+      "publisher": "U.S. Bureau of Labor Statistics",
+      "year": 2026,
+      "url": "https://www.bls.gov/ooh/office-and-administrative-support/bookkeeping-accounting-and-auditing-clerks.htm"
+     },
+     {
+      "title": "Accountants and Auditors (Occupational Outlook Handbook)",
+      "publisher": "U.S. Bureau of Labor Statistics",
+      "year": 2026,
+      "url": "https://www.bls.gov/ooh/business-and-financial/accountants-and-auditors.htm"
+     }
+    ],
+    "checked": "2026-12-24"
+   },
+   {
+    "to": {
+     "kind": "job",
+     "id": "field-ai-auditor"
+    },
+    "evidence": "inference",
+    "basis_zh": "這是我們的推想。記帳工作裡，核對數字和憑證是最難交給 AI 的一段。AI 系統也需要有人到現場一筆一筆核對。",
+    "basis_en": "This is our own idea. In bookkeeping, checking figures against documents is the part AI scores lowest on. AI systems will also need someone on site to check them, one record at a time.",
+    "carry_zh": "把兩份紀錄並排比對的耐心，還有發現不對勁就追到底的習慣。",
+    "carry_en": "The patience to lay two records side by side, and the habit of chasing an odd number to its source.",
+    "gap_zh": "要懂 AI 系統大概怎麼出錯，也要習慣離開座位，到醫院或工廠看人怎麼使用它。",
+    "gap_en": "A working sense of how AI systems go wrong, and getting used to leaving the desk to watch people use them in hospitals and factories.",
+    "sources": [],
+    "checked": "2026-12-24"
+   }
   ]
  },
  {
@@ -2076,6 +2128,68 @@
     "url": "https://www.ilo.org/publications/generative-ai-and-jobs-refined-global-index-occupational-exposure",
     "year": 2025
    }
+  ],
+  "paths": [
+   {
+    "to": {
+     "kind": "occupation",
+     "id": "customer-service-rep"
+    },
+    "evidence": "similar",
+    "basis_zh": "O*NET 把這兩份工作互相列為相關職業。",
+    "basis_en": "O*NET lists each of these two jobs as related to the other.",
+    "carry_zh": "先聽懂對方要什麼，再找到對的人。電話和現場同時來，也排得出先後。",
+    "carry_en": "Working out what someone needs, then finding the right person. Keeping order when the phone and the front desk both want you.",
+    "gap_zh": "要熟悉產品和退換貨規則，也要會用客服系統留下完整紀錄。這份工作同樣受 AI 影響，可以把它當成中途站。",
+    "gap_en": "Product knowledge, refund rules, and keeping full records in a support system. AI is changing this job as well, so treat it as a stop along the way.",
+    "sources": [
+     {
+      "title": "Receptionists and Information Clerks: Related Occupations",
+      "publisher": "O*NET OnLine, USDOL/ETA",
+      "year": 2026,
+      "url": "https://www.onetonline.org/link/summary/43-4171.00",
+      "locator": "43-4171.00"
+     },
+     {
+      "title": "Customer Service Representatives: Related Occupations",
+      "publisher": "O*NET OnLine, USDOL/ETA",
+      "year": 2026,
+      "url": "https://www.onetonline.org/link/summary/43-4051.00",
+      "locator": "43-4051.00"
+     }
+    ],
+    "checked": "2026-12-24"
+   },
+   {
+    "to": {
+     "kind": "emerging",
+     "id": "human-escalation-support-agent"
+    },
+    "evidence": "inference",
+    "basis_zh": "這是我們的推想。AI 先接走簡單的問題，留給真人的是講不清楚、正在生氣或需要破例的那些。櫃檯每天都在面對這樣的人。",
+    "basis_en": "This is our own idea. When AI takes the simple questions, people are left with callers who are confused, angry or need an exception. A front desk meets them every day.",
+    "carry_zh": "看得出一個人是急、是氣，還是不好意思開口，先讓他安定下來。",
+    "carry_en": "Seeing whether someone is rushed, angry or too shy to ask, and settling them first.",
+    "gap_zh": "要學會看 AI 留下的對話紀錄，也要知道自己有權決定到哪裡，什麼時候該往上報。",
+    "gap_en": "Reading the conversation the AI has already had, and knowing how far you may decide and when to pass it up.",
+    "sources": [],
+    "checked": "2026-12-24"
+   },
+   {
+    "to": {
+     "kind": "job",
+     "id": "neighbourhood-weaver"
+    },
+    "evidence": "inference",
+    "basis_zh": "這是我們的推想。迎接訪客、帶人找到對的人，是櫃檯工作裡 AI 最難接手的部分。",
+    "basis_en": "This is our own idea. Welcoming visitors and taking them to the right person is the part of front desk work AI scores lowest on.",
+    "carry_zh": "記得來過的人，記得誰該認識誰。",
+    "carry_en": "Remembering who has been in before, and who ought to meet whom.",
+    "gap_zh": "要會辦小型活動、找經費，也要從等人上門改成自己去敲門。",
+    "gap_en": "Running small events, finding money for them, and knocking on doors instead of waiting for people to walk in.",
+    "sources": [],
+    "checked": "2026-12-24"
+   }
   ]
  },
  {
@@ -2123,6 +2237,81 @@
     "title": "Generative AI and Jobs: A Refined Global Index of Occupational Exposure (ILO Working Paper 140, Gmyrek et al.)",
     "url": "https://www.ilo.org/publications/generative-ai-and-jobs-refined-global-index-occupational-exposure",
     "year": 2025
+   }
+  ],
+  "paths": [
+   {
+    "to": {
+     "kind": "occupation",
+     "id": "loan-officer"
+    },
+    "evidence": "transition",
+    "basis_zh": "美國勞工統計局寫到，有些櫃員會升任其他職務，例如授信專員。它沒有給人數。",
+    "basis_en": "The US Bureau of Labor Statistics says some tellers advance to other occupations, such as loan officer. It gives no numbers.",
+    "carry_zh": "核對身分和文件的仔細，還有當面跟客人談錢的經驗。",
+    "carry_en": "Care with identity checks and paperwork, and experience talking with customers about money face to face.",
+    "gap_zh": "在美國通常要有學士學位，有銀行相關經驗的人有時可以例外。還要學會評估還款能力。AI 對這份工作的影響也很大，其中跟人面談的部分受影響較少。",
+    "gap_en": "In the US this typically takes a bachelor's degree, though related experience such as banking can sometimes stand in. You also need to learn to judge whether someone can repay. AI affects this job heavily too, with applicant interviews less exposed than the rest.",
+    "sources": [
+     {
+      "title": "Tellers (Occupational Outlook Handbook)",
+      "publisher": "U.S. Bureau of Labor Statistics",
+      "year": 2026,
+      "url": "https://www.bls.gov/ooh/office-and-administrative-support/tellers.htm"
+     },
+     {
+      "title": "Loan Officers (Occupational Outlook Handbook)",
+      "publisher": "U.S. Bureau of Labor Statistics",
+      "year": 2026,
+      "url": "https://www.bls.gov/ooh/business-and-financial/loan-officers.htm"
+     }
+    ],
+    "checked": "2026-12-24"
+   },
+   {
+    "to": {
+     "kind": "occupation",
+     "id": "cashier"
+    },
+    "evidence": "similar",
+    "basis_zh": "O*NET 把這兩份工作互相列為相關職業。這條路離得近，不代表待遇或發展比較好。",
+    "basis_en": "O*NET lists each of these two jobs as related to the other. A short step is not always a step up in pay or prospects.",
+    "carry_zh": "點鈔、找零、下班前把帳對平，隊伍很長時手也不亂。",
+    "carry_en": "Counting cash, giving change, balancing at closing time, and staying steady when the queue is long.",
+    "gap_zh": "要適應久站和輪班，也要做補貨、整理貨架這些櫃檯以外的事。",
+    "gap_en": "Getting used to long hours standing, shift work, and jobs away from the till such as restocking shelves.",
+    "sources": [
+     {
+      "title": "Tellers: Related Occupations",
+      "publisher": "O*NET OnLine, USDOL/ETA",
+      "year": 2026,
+      "url": "https://www.onetonline.org/link/summary/43-3071.00",
+      "locator": "43-3071.00"
+     },
+     {
+      "title": "Cashiers: Related Occupations",
+      "publisher": "O*NET OnLine, USDOL/ETA",
+      "year": 2026,
+      "url": "https://www.onetonline.org/link/summary/41-2011.00",
+      "locator": "41-2011.00"
+     }
+    ],
+    "checked": "2026-12-24"
+   },
+   {
+    "to": {
+     "kind": "job",
+     "id": "decision-interpreter"
+    },
+    "evidence": "inference",
+    "basis_zh": "這是我們的推想。貸款或開戶被系統拒絕的人，還是會走到櫃檯問為什麼。",
+    "basis_en": "This is our own idea. People turned down by a system for a loan or an account will still walk up to a counter and ask why.",
+    "carry_zh": "把表格上的字換成客人聽得懂的話，也知道哪些資料最常填錯。",
+    "carry_en": "Turning the words on a form into something a customer can follow, and knowing which boxes people most often get wrong.",
+    "gap_zh": "要看得懂系統列出的理由，也要熟悉申訴的步驟和相關法規。",
+    "gap_en": "Reading the reasons a system gives, and knowing the appeal steps and the rules behind them.",
+    "sources": [],
+    "checked": "2026-12-24"
    }
   ]
  },
@@ -2219,6 +2408,88 @@
     "title": "Generative AI and Jobs: A Refined Global Index of Occupational Exposure (ILO Working Paper 140, Gmyrek et al.)",
     "url": "https://www.ilo.org/publications/generative-ai-and-jobs-refined-global-index-occupational-exposure",
     "year": 2025
+   }
+  ],
+  "paths": [
+   {
+    "to": {
+     "kind": "occupation",
+     "id": "paralegal"
+    },
+    "evidence": "similar",
+    "basis_zh": "O*NET 在法務助理的頁面，把秘書列為相關職業。秘書的頁面沒有反過來列，所以這條線比較弱。",
+    "basis_en": "O*NET lists secretaries as related on its paralegal page. The secretary page does not list paralegals in return, so this link is weaker.",
+    "carry_zh": "文件的版本、期限和格式都顧得住，也知道哪些事不能說出去。",
+    "carry_en": "Keeping versions, deadlines and formats straight, and knowing what must stay confidential.",
+    "gap_zh": "要學法律用語、查資料和法院文件的格式。在美國通常要有法務相關的副學士學位或證書，也有雇主願意從頭帶。起草文件是這份工作裡 AI 最做得來的部分。",
+    "gap_en": "Legal terms, research and court formats. In the US this typically takes an associate's degree or certificate in paralegal studies, though some employers train people from scratch. Drafting documents is the part AI handles best.",
+    "sources": [
+     {
+      "title": "Paralegals and Legal Assistants: Related Occupations",
+      "publisher": "O*NET OnLine, USDOL/ETA",
+      "year": 2026,
+      "url": "https://www.onetonline.org/link/summary/23-2011.00",
+      "locator": "23-2011.00"
+     },
+     {
+      "title": "Paralegals and Legal Assistants (Occupational Outlook Handbook)",
+      "publisher": "U.S. Bureau of Labor Statistics",
+      "year": 2026,
+      "url": "https://www.bls.gov/ooh/legal/paralegals-and-legal-assistants.htm"
+     }
+    ],
+    "checked": "2026-12-24"
+   },
+   {
+    "to": {
+     "kind": "occupation",
+     "id": "hr-assistant"
+    },
+    "evidence": "similar",
+    "basis_zh": "O*NET 把這兩份工作互相列為相關職業。美國勞工統計局也寫到，想做人資專員的人可以先從人資助理累積經驗。",
+    "basis_en": "O*NET lists each of these two jobs as related to the other. The US Bureau of Labor Statistics adds that people can gain experience for human resources specialist jobs as human resources assistants.",
+    "carry_zh": "排時間、管檔案，在主管和同事之間把話傳清楚。",
+    "carry_en": "Scheduling, keeping files, and passing messages clearly between managers and staff.",
+    "gap_zh": "要懂勞動法規、請假和薪資規則。這份工作同樣受 AI 影響，其中回答員工權益問題的部分，目前受影響較少，可以往那裡靠。",
+    "gap_en": "Labour law, leave and pay rules. AI is changing this job as well. Answering staff questions about their rights is less exposed, so lean that way.",
+    "sources": [
+     {
+      "title": "Secretaries and Administrative Assistants: Related Occupations",
+      "publisher": "O*NET OnLine, USDOL/ETA",
+      "year": 2026,
+      "url": "https://www.onetonline.org/link/summary/43-6014.00",
+      "locator": "43-6014.00"
+     },
+     {
+      "title": "Human Resources Assistants: Related Occupations",
+      "publisher": "O*NET OnLine, USDOL/ETA",
+      "year": 2026,
+      "url": "https://www.onetonline.org/link/summary/43-4161.00",
+      "locator": "43-4161.00"
+     },
+     {
+      "title": "Human Resources Specialists (Occupational Outlook Handbook)",
+      "publisher": "U.S. Bureau of Labor Statistics",
+      "year": 2026,
+      "url": "https://www.bls.gov/ooh/business-and-financial/human-resources-specialists.htm"
+     }
+    ],
+    "checked": "2026-12-24"
+   },
+   {
+    "to": {
+     "kind": "job",
+     "id": "work-redesigner"
+    },
+    "evidence": "inference",
+    "basis_zh": "這是我們的推想。秘書常常是辦公室裡最清楚事情實際怎麼跑的人。團隊要重新分工時，這份了解很有用。",
+    "basis_en": "This is our own idea. A secretary is often the person who best knows how things really get done in an office. That helps when a team has to divide its work again.",
+    "carry_zh": "知道誰在等誰、哪一關最常卡住，也知道該先問哪一個人。",
+    "carry_en": "Knowing who is waiting on whom, where things get stuck, and whom to ask first.",
+    "gap_zh": "要學會把工作拆成一項一項來看，也要練習帶著一群人討論，說出不同意見。",
+    "gap_en": "Breaking work down task by task, and practising leading a group discussion, including saying when you disagree.",
+    "sources": [],
+    "checked": "2026-12-24"
    }
   ]
  },
@@ -2891,6 +3162,76 @@
     "title": "Working with AI: Measuring the Applicability of Generative AI to Occupations (Tomlinson et al., Microsoft Research)",
     "url": "https://arxiv.org/abs/2507.07935",
     "year": 2025
+   }
+  ],
+  "paths": [
+   {
+    "to": {
+     "kind": "occupation",
+     "id": "retail-salesperson"
+    },
+    "evidence": "similar",
+    "basis_zh": "O*NET 把這兩份工作互相列為相關職業。",
+    "basis_en": "O*NET lists each of these two jobs as related to the other.",
+    "carry_zh": "幾句話之內聽出對方有沒有興趣，被拒絕之後還能好好接待下一位。",
+    "carry_en": "Hearing within a few sentences whether someone is interested, and greeting the next person well after a no.",
+    "gap_zh": "要從聲音換成面對面，學會看客人的動作，也要陳列商品、久站和輪班。",
+    "gap_en": "Moving from voice to face to face, reading how customers move, and getting used to displays, standing and shifts.",
+    "sources": [
+     {
+      "title": "Telemarketers: Related Occupations",
+      "publisher": "O*NET OnLine, USDOL/ETA",
+      "year": 2026,
+      "url": "https://www.onetonline.org/link/summary/41-9041.00",
+      "locator": "41-9041.00"
+     },
+     {
+      "title": "Retail Salespersons: Related Occupations",
+      "publisher": "O*NET OnLine, USDOL/ETA",
+      "year": 2026,
+      "url": "https://www.onetonline.org/link/summary/41-2031.00",
+      "locator": "41-2031.00"
+     }
+    ],
+    "checked": "2026-12-24"
+   },
+   {
+    "to": {
+     "kind": "emerging",
+     "id": "human-escalation-support-agent"
+    },
+    "evidence": "inference",
+    "basis_zh": "這是我們的推想。O*NET 把電話行銷和一般客服列為相關職業，我們再往前推一步，推到 AI 之後接手的真人客服。",
+    "basis_en": "This is our own idea. O*NET lists telemarketing and ordinary customer service as related. We take one more step, to the people who pick up after the AI.",
+    "carry_zh": "在電話上聽得出語氣變了，也撐得住不客氣的對話。",
+    "carry_en": "Hearing a change of tone over the phone, and holding steady through a rude call.",
+    "gap_zh": "目標從成交換成解決問題。要熟悉產品和補救的做法，也要學會看 AI 留下的對話紀錄。",
+    "gap_en": "The goal changes from closing a sale to fixing a problem. You need product knowledge, ways to put things right, and practice reading the AI's conversation log.",
+    "sources": [
+     {
+      "title": "Customer Service Representatives: Related Occupations",
+      "publisher": "O*NET OnLine, USDOL/ETA",
+      "year": 2026,
+      "url": "https://www.onetonline.org/link/summary/43-4051.00",
+      "locator": "43-4051.00"
+     }
+    ],
+    "checked": "2026-12-24"
+   },
+   {
+    "to": {
+     "kind": "emerging",
+     "id": "ai-related-sales"
+    },
+    "evidence": "inference",
+    "basis_zh": "這是我們的推想。AI 產品也需要有人去談。這份工作目前多半由企業業務轉任，從電話行銷過去要多走幾步。",
+    "basis_en": "This is our own idea. AI products need people to sell them as well. Those jobs are mostly filled from business sales, so the way from telemarketing is longer.",
+    "carry_zh": "敢開口找陌生人，知道怎麼約到第一次見面。",
+    "carry_en": "Being willing to approach strangers, and knowing how to get a first meeting.",
+    "gap_zh": "要懂產品能做什麼、不能做什麼，也要學會跟企業客戶談需求、報價和長期往來。",
+    "gap_en": "Knowing what the product can and cannot do, and learning to handle needs, quotes and long relationships with business customers.",
+    "sources": [],
+    "checked": "2026-12-24"
    }
   ]
  },
