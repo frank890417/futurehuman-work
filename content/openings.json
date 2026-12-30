@@ -17,7 +17,7 @@
   "domain": "anthropic.com",
   "status": "open",
   "firstSeen": "2026-11-23",
-  "lastChecked": "2026-12-24",
+  "lastChecked": "2026-12-31",
   "region": "asia",
   "logo": "/logos/anthropic.com.png",
   "checkFailures": 0
@@ -64,7 +64,7 @@
   "domain": "anthropic.com",
   "status": "open",
   "firstSeen": "2026-11-23",
-  "lastChecked": "2026-12-24",
+  "lastChecked": "2026-12-31",
   "region": "us",
   "logo": "/logos/anthropic.com.png",
   "checkFailures": 0
@@ -87,7 +87,7 @@
   "domain": "anthropic.com",
   "status": "open",
   "firstSeen": "2026-11-23",
-  "lastChecked": "2026-12-24",
+  "lastChecked": "2026-12-31",
   "region": "us",
   "logo": "/logos/anthropic.com.png",
   "checkFailures": 0
@@ -110,7 +110,7 @@
   "domain": "anthropic.com",
   "status": "open",
   "firstSeen": "2026-11-23",
-  "lastChecked": "2026-12-24",
+  "lastChecked": "2026-12-31",
   "region": "us",
   "logo": "/logos/anthropic.com.png",
   "checkFailures": 0
@@ -155,12 +155,14 @@
   "quote": "simulate threat actor methodologies and conduct rigorous application testing to uncover novel abuse vectors",
   "related_emerging": "ai-red-teamer",
   "domain": "openai.com",
-  "status": "open",
+  "status": "closed",
   "firstSeen": "2026-11-23",
   "lastChecked": "2026-12-24",
   "region": "us",
   "logo": "/logos/openai.com.svg",
-  "checkFailures": 0
+  "checkFailures": 0,
+  "closedOn": "2026-12-31",
+  "closedReason": "HTTP 404"
  },
  {
   "id": "openai-human-flourishing-researcher",
@@ -180,7 +182,7 @@
   "domain": "openai.com",
   "status": "open",
   "firstSeen": "2026-11-23",
-  "lastChecked": "2026-12-24",
+  "lastChecked": "2026-12-31",
   "region": "us",
   "logo": "/logos/openai.com.svg",
   "checkFailures": 0
@@ -203,7 +205,7 @@
   "domain": "openai.com",
   "status": "open",
   "firstSeen": "2026-11-23",
-  "lastChecked": "2026-12-24",
+  "lastChecked": "2026-12-31",
   "region": "asia",
   "logo": "/logos/openai.com.svg",
   "checkFailures": 0
@@ -226,7 +228,7 @@
   "domain": "openai.com",
   "status": "open",
   "firstSeen": "2026-11-23",
-  "lastChecked": "2026-12-24",
+  "lastChecked": "2026-12-31",
   "region": "us",
   "logo": "/logos/openai.com.svg",
   "checkFailures": 0
@@ -249,7 +251,7 @@
   "domain": "cohere.com",
   "status": "open",
   "firstSeen": "2026-11-23",
-  "lastChecked": "2026-12-24",
+  "lastChecked": "2026-12-31",
   "region": "us",
   "logo": "/logos/cohere.com.png",
   "checkFailures": 0
@@ -272,7 +274,7 @@
   "domain": "cohere.com",
   "status": "open",
   "firstSeen": "2026-11-23",
-  "lastChecked": "2026-12-24",
+  "lastChecked": "2026-12-31",
   "region": "asia",
   "logo": "/logos/cohere.com.png",
   "checkFailures": 0
@@ -370,7 +372,7 @@
   "domain": "scale.com",
   "status": "open",
   "firstSeen": "2026-11-23",
-  "lastChecked": "2026-12-24",
+  "lastChecked": "2026-12-31",
   "region": "us",
   "logo": "/logos/scale.com.svg",
   "checkFailures": 0
@@ -417,7 +419,7 @@
   "domain": "perplexity.ai",
   "status": "open",
   "firstSeen": "2026-11-23",
-  "lastChecked": "2026-12-24",
+  "lastChecked": "2026-12-31",
   "region": "us",
   "logo": "/logos/perplexity.ai.png",
   "checkFailures": 0
@@ -440,7 +442,7 @@
   "domain": "figure.ai",
   "status": "open",
   "firstSeen": "2026-11-23",
-  "lastChecked": "2026-12-24",
+  "lastChecked": "2026-12-31",
   "region": "us",
   "logo": "/logos/figure.ai.png",
   "checkFailures": 0
@@ -463,7 +465,7 @@
   "domain": "1x.tech",
   "status": "open",
   "firstSeen": "2026-11-23",
-  "lastChecked": "2026-12-24",
+  "lastChecked": "2026-12-31",
   "region": "us",
   "logo": null,
   "checkFailures": 0
@@ -486,7 +488,7 @@
   "domain": "physicalintelligence.company",
   "status": "open",
   "firstSeen": "2026-11-23",
-  "lastChecked": "2026-12-24",
+  "lastChecked": "2026-12-31",
   "region": "us",
   "logo": null,
   "checkFailures": 0
@@ -509,7 +511,7 @@
   "domain": "heygen.com",
   "status": "open",
   "firstSeen": "2026-11-23",
-  "lastChecked": "2026-12-24",
+  "lastChecked": "2026-12-31",
   "region": "us",
   "logo": "/logos/heygen.com.ico",
   "checkFailures": 0
@@ -532,7 +534,7 @@
   "domain": "udio.com",
   "status": "open",
   "firstSeen": "2026-11-23",
-  "lastChecked": "2026-12-24",
+  "lastChecked": "2026-12-31",
   "region": "us",
   "logo": null,
   "checkFailures": 0
@@ -580,7 +582,7 @@
   "domain": "elevenlabs.io",
   "status": "open",
   "firstSeen": "2026-11-23",
-  "lastChecked": "2026-12-24",
+  "lastChecked": "2026-12-31",
   "region": "uk",
   "logo": "/logos/elevenlabs.io.svg",
   "checkFailures": 0
@@ -603,7 +605,7 @@
   "domain": "cartesia.ai",
   "status": "open",
   "firstSeen": "2026-11-23",
-  "lastChecked": "2026-12-24",
+  "lastChecked": "2026-12-31",
   "region": "us",
   "logo": "/logos/cartesia.ai.svg",
   "checkFailures": 0
@@ -626,7 +628,7 @@
   "domain": "harvey.ai",
   "status": "open",
   "firstSeen": "2026-11-23",
-  "lastChecked": "2026-12-24",
+  "lastChecked": "2026-12-31",
   "region": "asia",
   "logo": "/logos/harvey.ai.png",
   "checkFailures": 0
@@ -724,7 +726,7 @@
   "domain": "appier.com",
   "status": "open",
   "firstSeen": "2026-11-23",
-  "lastChecked": "2026-12-24",
+  "lastChecked": "2026-12-31",
   "region": "tw",
   "logo": "/logos/appier.com.ico",
   "checkFailures": 0
@@ -745,12 +747,14 @@
   "quote": "AI agents that reason, plan, and use tools to solve real-world problems",
   "related_emerging": "ai-ml-researcher",
   "domain": "appier.com",
-  "status": "open",
+  "status": "closed",
   "firstSeen": "2026-11-23",
   "lastChecked": "2026-12-24",
   "region": "tw",
   "logo": "/logos/appier.com.ico",
-  "checkFailures": 0
+  "checkFailures": 0,
+  "closedOn": "2026-12-31",
+  "closedReason": "轉到 error=true（Greenhouse 已關閉）"
  },
  {
   "id": "dcard-gntc-ai-product-manager",
@@ -770,7 +774,7 @@
   "domain": "dcard.tw",
   "status": "open",
   "firstSeen": "2026-11-23",
-  "lastChecked": "2026-12-24",
+  "lastChecked": "2026-12-31",
   "region": "tw",
   "logo": "/logos/dcard.tw.ico",
   "checkFailures": 0
@@ -791,12 +795,14 @@
   "quote": "Define API and MCP tool capabilities that enable AI agents to securely access and interact",
   "related_emerging": "ai-product-manager",
   "domain": "gogolook.com",
-  "status": "open",
+  "status": "closed",
   "firstSeen": "2026-11-23",
   "lastChecked": "2026-12-24",
   "region": "tw",
   "logo": "/logos/gogolook.com.png",
-  "checkFailures": 0
+  "checkFailures": 0,
+  "closedOn": "2026-12-31",
+  "closedReason": "頁面寫著「this job is no longer available」"
  },
  {
   "id": "kkcompany-senior-ai-integration-specialist",
@@ -814,12 +820,14 @@
   "quote": "measurable improvement in productivity and service quality through practical integration rather than heavy development",
   "related_emerging": "ai-integration-specialist",
   "domain": "kkcompany.com",
-  "status": "open",
+  "status": "closed",
   "firstSeen": "2026-11-23",
   "lastChecked": "2026-12-24",
   "region": "tw",
   "logo": "/logos/kkcompany.com.jpg",
-  "checkFailures": 0
+  "checkFailures": 0,
+  "closedOn": "2026-12-31",
+  "closedReason": "頁面寫著「this job is no longer available」"
  },
  {
   "id": "nvidia-senior-co-packaged-optics-process-engineer-hsinchu",
@@ -839,7 +847,7 @@
   "domain": "nvidia.com",
   "status": "open",
   "firstSeen": "2026-11-23",
-  "lastChecked": "2026-12-24",
+  "lastChecked": "2026-12-31",
   "region": "tw",
   "logo": "/logos/nvidia.com.ico",
   "checkFailures": 0
@@ -862,7 +870,7 @@
   "domain": "nvidia.com",
   "status": "open",
   "firstSeen": "2026-11-23",
-  "lastChecked": "2026-12-24",
+  "lastChecked": "2026-12-31",
   "region": "tw",
   "logo": "/logos/nvidia.com.ico",
   "checkFailures": 0
@@ -885,7 +893,7 @@
   "domain": "micron.com",
   "status": "open",
   "firstSeen": "2026-11-23",
-  "lastChecked": "2026-12-24",
+  "lastChecked": "2026-12-31",
   "region": "tw",
   "logo": "/logos/micron.com.png",
   "checkFailures": 0
@@ -906,12 +914,14 @@
   "quote": "현장의 가장 깊숙한 곳에 투입되어, AI로 비즈니스 병목을 파괴하는 스페셜리스트",
   "related_emerging": "forward-deployed-engineer",
   "domain": "krafton.com",
-  "status": "open",
+  "status": "closed",
   "firstSeen": "2026-11-23",
   "lastChecked": "2026-12-24",
   "region": "asia",
   "logo": null,
-  "checkFailures": 0
+  "checkFailures": 0,
+  "closedOn": "2026-12-31",
+  "closedReason": "轉到 error=true（Greenhouse 已關閉）"
  },
  {
   "id": "nyt-manager-ai-strategy-enablement",
@@ -956,7 +966,7 @@
   "domain": "nytimes.com",
   "status": "open",
   "firstSeen": "2026-11-23",
-  "lastChecked": "2026-12-24",
+  "lastChecked": "2026-12-31",
   "region": "us",
   "logo": "/logos/nytimes.com.ico",
   "checkFailures": 0
@@ -979,7 +989,7 @@
   "domain": "axios.com",
   "status": "open",
   "firstSeen": "2026-11-23",
-  "lastChecked": "2026-12-24",
+  "lastChecked": "2026-12-31",
   "region": "us",
   "logo": "/logos/axios.com.png",
   "checkFailures": 0
@@ -1002,7 +1012,7 @@
   "domain": "nubank.com.br",
   "status": "open",
   "firstSeen": "2026-11-23",
-  "lastChecked": "2026-12-24",
+  "lastChecked": "2026-12-31",
   "region": "us",
   "logo": "/logos/nubank.com.br.jpg",
   "checkFailures": 0
@@ -1025,7 +1035,7 @@
   "domain": "ambiencehealthcare.com",
   "status": "open",
   "firstSeen": "2026-11-23",
-  "lastChecked": "2026-12-24",
+  "lastChecked": "2026-12-31",
   "region": "us",
   "logo": "/logos/ambiencehealthcare.com.png",
   "checkFailures": 0
@@ -1087,7 +1097,7 @@
   "related_emerging": null,
   "status": "open",
   "firstSeen": "2026-11-26",
-  "lastChecked": "2026-12-24",
+  "lastChecked": "2026-12-31",
   "id": "wayve-vehicle-safety-operator-tokyo",
   "company": "Wayve",
   "company_zh": "Wayve",
@@ -1110,7 +1120,7 @@
   "related_emerging": null,
   "status": "open",
   "firstSeen": "2026-11-26",
-  "lastChecked": "2026-12-24",
+  "lastChecked": "2026-12-31",
   "id": "stability-creative-technologist-audio",
   "company": "Stability AI",
   "company_zh": "Stability AI",
@@ -1133,7 +1143,7 @@
   "related_emerging": null,
   "status": "open",
   "firstSeen": "2026-11-26",
-  "lastChecked": "2026-12-24",
+  "lastChecked": "2026-12-31",
   "id": "apptronik-senior-pm-human-robot-interaction",
   "company": "Apptronik",
   "company_zh": "Apptronik",
@@ -1156,7 +1166,7 @@
   "related_emerging": "ai-governance-specialist",
   "status": "open",
   "firstSeen": "2026-11-26",
-  "lastChecked": "2026-12-24",
+  "lastChecked": "2026-12-31",
   "id": "decagon-senior-counsel-ai-governance",
   "company": "Decagon",
   "company_zh": "Decagon",
@@ -1190,7 +1200,7 @@
   "domain": "aift.io",
   "status": "open",
   "firstSeen": "2026-12-03",
-  "lastChecked": "2026-12-24",
+  "lastChecked": "2026-12-31",
   "region": "tw",
   "logo": "/logos/aift.io.png",
   "checkFailures": 0
@@ -1213,7 +1223,7 @@
   "domain": "surgehq.ai",
   "status": "open",
   "firstSeen": "2026-12-03",
-  "lastChecked": "2026-12-24",
+  "lastChecked": "2026-12-31",
   "region": "us",
   "logo": "/logos/surgehq.ai.png",
   "checkFailures": 0
@@ -1286,7 +1296,7 @@
   "region": "asia",
   "status": "open",
   "firstSeen": "2026-12-10",
-  "lastChecked": "2026-12-24",
+  "lastChecked": "2026-12-31",
   "logo": "/logos/airoa.org.ico",
   "checkFailures": 0
  },
@@ -1308,7 +1318,7 @@
   "region": "tw",
   "status": "open",
   "firstSeen": "2026-12-10",
-  "lastChecked": "2026-12-24",
+  "lastChecked": "2026-12-31",
   "logo": null,
   "checkFailures": 0
  },
@@ -1330,7 +1340,7 @@
   "region": "us",
   "status": "open",
   "firstSeen": "2026-12-10",
-  "lastChecked": "2026-12-24",
+  "lastChecked": "2026-12-31",
   "logo": "/logos/abridge.com.svg",
   "checkFailures": 0
  },
@@ -1352,7 +1362,7 @@
   "region": "us",
   "status": "open",
   "firstSeen": "2026-12-10",
-  "lastChecked": "2026-12-24",
+  "lastChecked": "2026-12-31",
   "logo": "/logos/elicit.com.png",
   "checkFailures": 0
  },
@@ -1375,7 +1385,7 @@
   "region": "us",
   "status": "open",
   "firstSeen": "2026-12-17",
-  "lastChecked": "2026-12-24",
+  "lastChecked": "2026-12-31",
   "logo": "/logos/eleosai.org.svg",
   "checkFailures": 0
  },
@@ -1398,7 +1408,7 @@
   "region": "asia",
   "status": "open",
   "firstSeen": "2026-12-17",
-  "lastChecked": "2026-12-24",
+  "lastChecked": "2026-12-31",
   "logo": "/logos/sierra.ai.svg",
   "checkFailures": 0
  },
@@ -1421,7 +1431,7 @@
   "region": "us",
   "status": "open",
   "firstSeen": "2026-12-17",
-  "lastChecked": "2026-12-24",
+  "lastChecked": "2026-12-31",
   "logo": "/logos/dyna.co.svg",
   "checkFailures": 0
  },
@@ -1444,7 +1454,7 @@
   "region": "tw",
   "status": "open",
   "firstSeen": "2026-12-17",
-  "lastChecked": "2026-12-24",
+  "lastChecked": "2026-12-31",
   "logo": "/logos/welodata.ai.png",
   "checkFailures": 0
  },
@@ -1467,7 +1477,7 @@
   "region": "us",
   "status": "open",
   "firstSeen": "2026-12-17",
-  "lastChecked": "2026-12-24",
+  "lastChecked": "2026-12-31",
   "logo": "/logos/robinhood.com.png",
   "checkFailures": 0
  },
@@ -1489,7 +1499,7 @@
   "domain": "circuscompany.com",
   "status": "open",
   "firstSeen": "2026-12-09",
-  "lastChecked": "2026-12-24",
+  "lastChecked": "2026-12-31",
   "region": "global",
   "logo": "/logos/circuscompany.com.png",
   "checkFailures": 0
@@ -1513,8 +1523,9 @@
   "region": "asia",
   "status": "open",
   "firstSeen": "2026-12-24",
-  "lastChecked": "2026-12-24",
-  "logo": "/logos/wayve.ai.png"
+  "lastChecked": "2026-12-31",
+  "logo": "/logos/wayve.ai.png",
+  "checkFailures": 0
  },
  {
   "id": "appier-creative-content-intern-taipei",
@@ -1533,10 +1544,12 @@
   "related_emerging": "ai-video-creator",
   "domain": "appier.com",
   "region": "tw",
-  "status": "open",
+  "status": "closed",
   "firstSeen": "2026-12-24",
   "lastChecked": "2026-12-24",
-  "logo": "/logos/appier.com.ico"
+  "logo": "/logos/appier.com.ico",
+  "closedOn": "2026-12-31",
+  "closedReason": "轉到 error=true（Greenhouse 已關閉）"
  },
  {
   "id": "slingshot-ai-product-psychologist-london",
@@ -1557,8 +1570,9 @@
   "region": "uk",
   "status": "open",
   "firstSeen": "2026-12-24",
-  "lastChecked": "2026-12-24",
-  "logo": "/logos/slingshotai.com.png"
+  "lastChecked": "2026-12-31",
+  "logo": "/logos/slingshotai.com.png",
+  "checkFailures": 0
  },
  {
   "id": "sunday-robotics-memory-developer-remote",
@@ -1579,8 +1593,9 @@
   "region": "us",
   "status": "open",
   "firstSeen": "2026-12-24",
-  "lastChecked": "2026-12-24",
-  "logo": "/logos/sunday.ai.png"
+  "lastChecked": "2026-12-31",
+  "logo": "/logos/sunday.ai.png",
+  "checkFailures": 0
  },
  {
   "id": "mozilla-ai-policy-manager-remote-us",
@@ -1601,7 +1616,140 @@
   "region": "us",
   "status": "open",
   "firstSeen": "2026-12-24",
-  "lastChecked": "2026-12-24",
-  "logo": "/logos/mozilla.org.png"
+  "lastChecked": "2026-12-31",
+  "logo": "/logos/mozilla.org.png",
+  "checkFailures": 0
+ },
+ {
+  "id": "appier-senior-agentic-technical-writer-taipei",
+  "company": "Appier",
+  "company_zh": "沛星互動科技 Appier",
+  "title": "Senior Agentic Technical Writer",
+  "title_zh": "資深 AI 代理技術文件寫作者",
+  "location": "Taipei, Taiwan",
+  "category": "creative",
+  "url": "https://job-boards.greenhouse.io/appier/jobs/8518401",
+  "posted": "2026-12-29",
+  "salary": null,
+  "why_zh": "產品說明文件由 AI 代理起草和翻譯，這個人決定代理可以自己做什麼、哪些要人確認、哪一頁可以給客戶看。文件有英、日、韓、繁中四種語言，他得自己用過產品，因為讀起來通順的草稿也可能寫錯按鈕。",
+  "why_en": "AI agents draft and translate the product documentation. This person decides what the agents may do alone, what a human must confirm and which pages are ready for customers. The pages come out in four languages, and the writer has to use the products too, because a draft can read well and still name the wrong button.",
+  "quote": "a draft can read well and still name the wrong button",
+  "related_emerging": "ai-content-editor",
+  "domain": "appier.com",
+  "region": "tw",
+  "status": "open",
+  "firstSeen": "2026-12-31",
+  "lastChecked": "2026-12-31",
+  "logo": "/logos/appier.com.ico"
+ },
+ {
+  "id": "rws-voice-recording-taiwanese-mandarin",
+  "company": "RWS",
+  "company_zh": "RWS",
+  "title": "Voice Recording Specialists - Taiwanese Mandarin",
+  "title_zh": "台灣華語錄音員",
+  "location": "Taiwan (Recording at a client-approved studio)",
+  "category": "human-loop",
+  "url": "https://jobs.lever.co/rws/2b9c7795-7f12-4ab2-8e62-be0091176b0a",
+  "posted": "2026-12-23",
+  "salary": "Applicants are invited to submit their proposed rates",
+  "why_zh": "找說台灣華語的人進錄音室，錄大約五小時的聲音給 AI 語音技術用。試音要就指定題目自然地講兩到三分鐘，不能照稿念。按案計酬，價碼由應徵的人自己提。",
+  "why_en": "Native speakers of Taiwanese Mandarin record about five hours of speech in a studio for AI speech technology. The audition is two to three minutes of natural talk on a set topic, with no script. It is freelance project work, and applicants propose their own rate.",
+  "quote": "Ability to speak spontaneously and naturally without reading prepared scripts",
+  "related_emerging": "licensed-ai-voice-talent",
+  "domain": "rws.com",
+  "region": "tw",
+  "status": "open",
+  "firstSeen": "2026-12-31",
+  "lastChecked": "2026-12-31",
+  "logo": null
+ },
+ {
+  "id": "coupang-pay-it-ai-compliance-seoul",
+  "company": "Coupang Pay",
+  "company_zh": "酷澎支付 Coupang Pay",
+  "title": "[쿠팡페이] IT & AI Compliance 담당자",
+  "title_zh": "IT 與 AI 法令遵循專員",
+  "location": "Seoul, South Korea",
+  "category": "governance",
+  "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8497504",
+  "posted": "2026-12-17",
+  "salary": null,
+  "why_zh": "電商旗下的支付公司請人專門看 IT 與 AI 的新法規，建立公司內部的控管制度，定期檢查有沒有照做，也替同事上課。要五年以上相關經驗，律師三年。",
+  "why_en": "The payments arm of an online retailer wants someone to follow new IT and AI rules, build the internal controls, check that they are being kept and train colleagues. It asks for at least five years of related experience, or three for lawyers.",
+  "quote": "IT 및 AI 내부통제 체계 설계 및 구축",
+  "related_emerging": "ai-governance-specialist",
+  "domain": "coupang.com",
+  "region": "asia",
+  "status": "open",
+  "firstSeen": "2026-12-31",
+  "lastChecked": "2026-12-31",
+  "logo": null
+ },
+ {
+  "id": "openai-head-of-ai-transformation-apac",
+  "company": "OpenAI",
+  "company_zh": "OpenAI",
+  "title": "Head of AI Transformation, APAC",
+  "title_zh": "亞太區 AI 轉型負責人",
+  "location": "Singapore",
+  "category": "business",
+  "url": "https://jobs.ashbyhq.com/openai/a419f833-613c-4530-9c34-bcd578cd27c3",
+  "posted": "2026-12-23",
+  "salary": null,
+  "why_zh": "陪亞太大企業的執行長和主管團隊決定 AI 要用在哪裡、從哪裡開始，再跟著做到看得出結果。工作也包含找出公司裡能帶頭改變的人，讓他們之後自己接手。",
+  "why_en": "Works with chief executives and leadership teams at large Asia-Pacific companies to decide where AI fits and where to begin, then stays until there are results. Part of the job is finding the people inside each company who can lead the next change themselves.",
+  "quote": "Help customers lead their own transformation",
+  "related_emerging": "ai-transformation-lead",
+  "domain": "openai.com",
+  "region": "asia",
+  "status": "open",
+  "firstSeen": "2026-12-31",
+  "lastChecked": "2026-12-31",
+  "logo": "/logos/openai.com.svg"
+ },
+ {
+  "id": "anthropic-worker-operations-manager-human-data",
+  "company": "Anthropic",
+  "company_zh": "Anthropic",
+  "title": "Worker Operations Manager, Human Data",
+  "title_zh": "人類資料專家營運經理",
+  "location": "San Francisco, CA | New York City, NY",
+  "category": "data",
+  "url": "https://job-boards.greenhouse.io/anthropic/jobs/5508454008",
+  "posted": "2026-12-22",
+  "salary": "$270,000 — $365,000 USD",
+  "why_zh": "各行各業的外部專家在幫忙教 AI，這個職位照顧其中一群人，從報到、開權限、回答問題到核對資料。專家卡住的時候找他，研究團隊缺人的時候也找他。",
+  "why_en": "Outside experts from many fields help shape what the AI can do, and this role looks after one group of them, from onboarding and access to questions and data checks. Experts come to this person when they are blocked, and research teams come when they need more experts ready.",
+  "quote": "the person those experts come to when they're blocked",
+  "related_emerging": "domain-expert-ai-trainer",
+  "domain": "anthropic.com",
+  "region": "us",
+  "status": "open",
+  "firstSeen": "2026-12-31",
+  "lastChecked": "2026-12-31",
+  "logo": "/logos/anthropic.com.png"
+ },
+ {
+  "id": "perplexity-mts-ai-policy-strategic-initiatives",
+  "company": "Perplexity",
+  "company_zh": "Perplexity",
+  "title": "Member of Technical Staff (Software Engineer, AI Policy and Strategic Initiatives)",
+  "title_zh": "技術人員（軟體工程師，AI 政策與策略專案）",
+  "location": "San Francisco / Washington D.C.",
+  "category": "governance",
+  "url": "https://jobs.ashbyhq.com/Perplexity/7e730968-12e8-44b6-a8d6-2b9dbfeff725",
+  "posted": "2026-12-28",
+  "salary": "$220K – $405K • Offers Equity",
+  "why_zh": "坐在政策與法務旁邊的工程師。用 AI 代理查法規，替訴訟和專利做工具，寫隱私與法遵系統，有時也要去跟國會和政府官員開會，解釋技術怎麼運作。",
+  "why_en": "An engineer who sits with the policy and legal teams: using AI agents to research regulation, building tools for patents and litigation, and writing privacy and compliance systems. Some days include meetings with Congress and government officials as the technical expert in the room.",
+  "quote": "no two days will be the same",
+  "related_emerging": "ai-governance-specialist",
+  "domain": "perplexity.ai",
+  "region": "us",
+  "status": "open",
+  "firstSeen": "2026-12-31",
+  "lastChecked": "2026-12-31",
+  "logo": "/logos/perplexity.ai.png"
  }
 ]
